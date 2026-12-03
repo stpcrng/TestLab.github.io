@@ -2878,5 +2878,1157 @@
     "correctAnswers": [
       "d) bank fraud / identity theft"
     ]
+  },
+  {
+    "question": "Вопрос 241. The company that produces Macs and other computing products.",
+    "choices": [
+      "a) Apple",
+      "b) Windows",
+      "c) OS X",
+      "d) Microsoft"
+    ],
+    "correctAnswers": [
+      "a) Apple"
+    ]
+  },
+  {
+    "question": "Вопрос 242. The company that produces the Windows operating system among other products.",
+    "choices": [
+      "a) Apple",
+      "b) Windows",
+      "c) OS X",
+      "d) Microsoft"
+    ],
+    "correctAnswers": [
+      "d) Microsoft"
+    ]
+  },
+  {
+    "question": "Вопрос 243. It is an operating system from Apple for Mac computers.",
+    "choices": [
+      "a) Apple",
+      "b) Windows",
+      "c) OS X",
+      "d) Microsoft"
+    ],
+    "correctAnswers": [
+      "c) OS X"
+    ]
+  },
+  {
+    "question": "Вопрос 244. It’s an operating system created by Microsoft that is used on many PCs.",
+    "choices": [
+      "a) Apple",
+      "b) Windows",
+      "c) OS X",
+      "d) Microsoft"
+    ],
+    "correctAnswers": [
+      "b) Windows"
+    ]
+  },
+  {
+    "question": "Вопрос 245. You have to enter a _________ to make the system do anything.",
+    "choices": [
+      "a) Microsoft Office",
+      "b) TCP / IP protocol",
+      "c) command line",
+      "d) free software license"
+    ],
+    "correctAnswers": [
+      "c) command line"
+    ]
+  },
+  {
+    "question": "Вопрос 246. This program has a __________, so anyone can use it.",
+    "choices": [
+      "a) Microsoft Office",
+      "b) TCP / IP protocol",
+      "c) command line",
+      "d) free software license"
+    ],
+    "correctAnswers": [
+      "d) free software license"
+    ]
+  },
+  {
+    "question": "Вопрос 247. ______ has an excellent word processing program.",
+    "choices": [
+      "a) Microsoft Office",
+      "b) TCP / IP protocol",
+      "c) command line",
+      "d) free software license"
+    ],
+    "correctAnswers": [
+      "a) Microsoft Office"
+    ]
+  },
+  {
+    "question": "Вопрос 248. You need to reconfigure the computer’s __________ to get online.",
+    "choices": [
+      "a) Microsoft Office",
+      "b) TCP / IP protocol",
+      "c) command line",
+      "d) free software license"
+    ],
+    "correctAnswers": [
+      "b) TCP / IP protocol"
+    ]
+  },
+  {
+    "question": "Вопрос 249. There is no doubt that people of our information-dependent society ________ computer-literate.",
+    "choices": [
+      "a) may be",
+      "b) can be",
+      "c) should be",
+      "d) might be"
+    ],
+    "correctAnswers": [
+      "c) should be"
+    ]
+  },
+  {
+    "question": "Вопрос 250. Thanks to the Internet, people _______ communicate 24/7!",
+    "choices": [
+      "a) can",
+      "b) may",
+      "c) must",
+      "d) have to"
+    ],
+    "correctAnswers": [
+      "d) have to"
+    ]
+  },
+  {
+    "question": "Вопрос 251. Zhenya spoke to Lena yesterday. They _______ talk again today.",
+    "choices": [
+      "a) mustn’t",
+      "b) cannot",
+      "c) may not",
+      "d) needn’t"
+    ],
+    "correctAnswers": [
+      "a) mustn’t"
+    ]
+  },
+  {
+    "question": "Вопрос 252. It’s nearly 1pm! You ________ be late.",
+    "choices": [
+      "a) needn’t",
+      "b) mustn’t",
+      "c) cannot",
+      "d) may not"
+    ],
+    "correctAnswers": [
+      "d) may not"
+    ]
+  },
+  {
+    "question": "Вопрос 253. _______ the coat on, she started to the door.",
+    "choices": [
+      "a) putting",
+      "b) put",
+      "c) when put",
+      "d) being put"
+    ],
+    "correctAnswers": [
+      "a) putting"
+    ]
+  },
+  {
+    "question": "Вопрос 254. The ________ coffee smelt delicious.",
+    "choices": [
+      "a) roasting",
+      "b) roasted",
+      "c) having roasted",
+      "d) having been roasted"
+    ],
+    "correctAnswers": [
+      "b) roasted"
+    ]
+  },
+  {
+    "question": "Вопрос 255. I know the man entering the room.",
+    "choices": [
+      "a) войдя",
+      "b) входящего",
+      "c) вошедшего",
+      "d) входит"
+    ],
+    "correctAnswers": [
+      "b) входящего"
+    ]
+  },
+  {
+    "question": "Вопрос 256. Having finished the essay he stood up to make up some coffee.",
+    "choices": [
+      "a) заканчивая",
+      "b) законченный",
+      "c) закончив",
+      "d) заканчивающий"
+    ],
+    "correctAnswers": [
+      "c) закончив"
+    ]
+  },
+  {
+    "question": "Вопрос 257. ______ is the use of a computer to design things such as machines or buildings.",
+    "choices": [
+      "a) CAD",
+      "b) CBT",
+      "c) FAQ",
+      "d) DVD"
+    ],
+    "correctAnswers": [
+      "a) CAD"
+    ]
+  },
+  {
+    "question": "Вопрос 258. ______ is the use of a computer to train employees.",
+    "choices": [
+      "a) CAD",
+      "b) CBT",
+      "c) FAQ",
+      "d) DVD"
+    ],
+    "correctAnswers": [
+      "b) CBT"
+    ]
+  },
+  {
+    "question": "Вопрос 259. It is a list of common questions with their answers.",
+    "choices": [
+      "a) CAD",
+      "b) CBT",
+      "c) FAQ",
+      "d) DVD"
+    ],
+    "correctAnswers": [
+      "c) FAQ"
+    ]
+  },
+  {
+    "question": "Вопрос 260. It is a storage disc that is read by a laser and can store media files such as videos and images.",
+    "choices": [
+      "a) CAD",
+      "b) CBT",
+      "c) FAQ",
+      "d) DVD"
+    ],
+    "correctAnswers": [
+      "d) DVD"
+    ]
+  },
+  {
+    "question": "Вопрос 261. Computer science ________ computable processes and structures with the help of computers.",
+    "choices": [
+      "a) studies",
+      "b) study",
+      "c) studys",
+      "d) studied"
+    ],
+    "correctAnswers": [
+      "a) studies"
+    ]
+  },
+  {
+    "question": "Вопрос 262. Three foreign languages ________ in Switzerland.",
+    "choices": [
+      "a) speak",
+      "b) is spoken",
+      "c) are spoken",
+      "d) spoke"
+    ],
+    "correctAnswers": [
+      "c) are spoken"
+    ]
+  },
+  {
+    "question": "Вопрос 263. Many calculators ____________ by engineers.",
+    "choices": [
+      "a) was invented",
+      "b) were invented",
+      "c) invented",
+      "d) are invented"
+    ],
+    "correctAnswers": [
+      "b) were invented"
+    ]
+  },
+  {
+    "question": "Вопрос 264. Examinations _________ in June.",
+    "choices": [
+      "a) will be taken",
+      "b) will take",
+      "c) will have taken",
+      "d) take"
+    ],
+    "correctAnswers": [
+      "a) will be taken"
+    ]
+  },
+  {
+    "question": "Вопрос 265. It is the combination of multiple GIF files in one advertisement to create animation.",
+    "choices": [
+      "a) commission",
+      "b) click tracking",
+      "c) geo targeting",
+      "d) animated GIF"
+    ],
+    "correctAnswers": [
+      "d) animated GIF"
+    ]
+  },
+  {
+    "question": "Вопрос 266. It is the amount of money charged by a website for hosting advertisements.",
+    "choices": [
+      "a) commission",
+      "b) click tracking",
+      "c) geo targeting",
+      "d) animated GIF"
+    ],
+    "correctAnswers": [
+      "a) commission"
+    ]
+  },
+  {
+    "question": "Вопрос 267. It is the process of counting and keeping track of the number of clicks an advertisement receives.",
+    "choices": [
+      "a) commission",
+      "b) click tracking",
+      "c) geo targeting",
+      "d) animated GIF"
+    ],
+    "correctAnswers": [
+      "b) click tracking"
+    ]
+  },
+  {
+    "question": "Вопрос 268. It is the process of showing advertisements in geographical areas where they are relevant.",
+    "choices": [
+      "a) commission",
+      "b) click tracking",
+      "c) geo targeting",
+      "d) animated GIF"
+    ],
+    "correctAnswers": [
+      "c) geo targeting"
+    ]
+  },
+  {
+    "question": "Вопрос 269. The car is there now and __________ a lot of attention from Joe and the other mechanics at his shop.",
+    "choices": [
+      "a) is receiving",
+      "b) is received",
+      "c) receive",
+      "d) receives"
+    ],
+    "correctAnswers": [
+      "a) is receiving"
+    ]
+  },
+  {
+    "question": "Вопрос 270. The engine ______________.",
+    "choices": [
+      "a) is tuned",
+      "b) is being tuned",
+      "c) tunes",
+      "d) tuned"
+    ],
+    "correctAnswers": [
+      "b) is being tuned"
+    ]
+  },
+  {
+    "question": "Вопрос 271. I ________ coffee at the moment.",
+    "choices": [
+      "a) drink",
+      "b) am drink",
+      "c) am drinking",
+      "d) am being drunk"
+    ],
+    "correctAnswers": [
+      "c) am drinking"
+    ]
+  },
+  {
+    "question": "Вопрос 272. The battery _______________.",
+    "choices": [
+      "a) charged",
+      "b) is charged",
+      "c) is being charging",
+      "d) is being charged"
+    ],
+    "correctAnswers": [
+      "d) is being charged"
+    ]
+  },
+  {
+    "question": "Вопрос 273. At last we ________ this difficult problem.",
+    "choices": [
+      "a) will have solved",
+      "b) had solved",
+      "c) have solved",
+      "d) have been solving"
+    ],
+    "correctAnswers": [
+      "c) have solved"
+    ]
+  },
+  {
+    "question": "Вопрос 274. The detective reported that he ________ everywhere for thief without success.",
+    "choices": [
+      "a) has looked",
+      "b) had been looking",
+      "c) has been looking",
+      "d) had looked"
+    ],
+    "correctAnswers": [
+      "d) had looked"
+    ]
+  },
+  {
+    "question": "Вопрос 275. We ________ this work by six o’clock tomorrow.",
+    "choices": [
+      "a) have done",
+      "b) will have done",
+      "c) will do",
+      "d) will have been doing"
+    ],
+    "correctAnswers": [
+      "b) will have done"
+    ]
+  },
+  {
+    "question": "Вопрос 276. They were very tired because they __________ all day.",
+    "choices": [
+      "a) had travelled",
+      "b) have travelled",
+      "c) have been travelling",
+      "d) had been travelling"
+    ],
+    "correctAnswers": [
+      "d) had been travelling"
+    ]
+  },
+  {
+    "question": "Вопрос 277. Надо было предупредить меня, что вы придете, я бы испекла пирог.",
+    "choices": [
+      "a) must have told",
+      "b) should have told",
+      "c) had to tell",
+      "d) can tell"
+    ],
+    "correctAnswers": [
+      "b) should have told"
+    ]
+  },
+  {
+    "question": "Вопрос 278. Напрасно ты послал этот документ по факсу, им необходим оригинал.",
+    "choices": [
+      "a) needn’t have sent",
+      "b) shouldn’t have sent",
+      "c) mustn’t have sent",
+      "d) cannot send"
+    ],
+    "correctAnswers": [
+      "a) needn’t have sent"
+    ]
+  },
+  {
+    "question": "Вопрос 279. Зря ты пришел. Лекцию отменили.",
+    "choices": [
+      "a) didn’t have to come",
+      "b) needn’t have come",
+      "c) mustn’t come",
+      "d) cannot come"
+    ],
+    "correctAnswers": [
+      "b) needn’t have come"
+    ]
+  },
+  {
+    "question": "Вопрос 280. Тебе не следовало так невежливо разговаривать с ней, она обиделась.",
+    "choices": [
+      "a) shouldn’t have spoken",
+      "b) shouldn’t speak",
+      "c) didn’t have to speak",
+      "d) cannot speak"
+    ],
+    "correctAnswers": [
+      "a) shouldn’t have spoken"
+    ]
+  },
+  {
+    "question": "Вопрос 281. To switch from one file to another.",
+    "choices": [
+      "a) automation",
+      "b) telecommute",
+      "c) toggle",
+      "d) fault tolerant"
+    ],
+    "correctAnswers": [
+      "c) toggle"
+    ]
+  },
+  {
+    "question": "Вопрос 282. To work away from an office using technology.",
+    "choices": [
+      "a) automation",
+      "b) telecommute",
+      "c) toggle",
+      "d) fault tolerant"
+    ],
+    "correctAnswers": [
+      "b) telecommute"
+    ]
+  },
+  {
+    "question": "Вопрос 283. The use of machines to perform tasks without human assistance.",
+    "choices": [
+      "a) automation",
+      "b) telecommute",
+      "c) toggle",
+      "d) fault tolerant"
+    ],
+    "correctAnswers": [
+      "a) automation"
+    ]
+  },
+  {
+    "question": "Вопрос 284. The ability to continue functioning after an error.",
+    "choices": [
+      "a) automation",
+      "b) telecommute",
+      "c) toggle",
+      "d) fault tolerant"
+    ],
+    "correctAnswers": [
+      "d) fault tolerant"
+    ]
+  },
+  {
+    "question": "Вопрос 285. Alice and Mike _________ to the seaside this summer.",
+    "choices": [
+      "a) went",
+      "b) go",
+      "c) have gone",
+      "d) had gone"
+    ],
+    "correctAnswers": [
+      "c) have gone"
+    ]
+  },
+  {
+    "question": "Вопрос 286. The golf course was the most wonderful they ________ on.",
+    "choices": [
+      "a) had ever played",
+      "b) have ever played",
+      "c) had played ever",
+      "d) ever had played"
+    ],
+    "correctAnswers": [
+      "a) had ever played"
+    ]
+  },
+  {
+    "question": "Вопрос 287. I’m sure they _________ back only by the end of August.",
+    "choices": [
+      "a) come",
+      "b) will come",
+      "c) will have come",
+      "d) came"
+    ],
+    "correctAnswers": [
+      "c) will have come"
+    ]
+  },
+  {
+    "question": "Вопрос 288. I think it is the best vacation they __________.",
+    "choices": [
+      "a) have taken ever",
+      "b) ever have taken",
+      "c) ever taken",
+      "d) have ever taken"
+    ],
+    "correctAnswers": [
+      "d) have ever taken"
+    ]
+  },
+  {
+    "question": "Вопрос 289. The process of stealing another person’s personal information and using it for personal gain.",
+    "choices": [
+      "a) pretexting",
+      "b) phishing",
+      "c) pharming",
+      "d) identity theft"
+    ],
+    "correctAnswers": [
+      "d) identity theft"
+    ]
+  },
+  {
+    "question": "Вопрос 290. The process wherein thieves trick people into giving away their personal information over the phone.",
+    "choices": [
+      "a) pretexting",
+      "b) phishing",
+      "c) pharming",
+      "d) identity theft"
+    ],
+    "correctAnswers": [
+      "a) pretexting"
+    ]
+  },
+  {
+    "question": "Вопрос 291. The process wherein thieves trick people into giving away their personal information through email.",
+    "choices": [
+      "a) pretexting",
+      "b) phishing",
+      "c) pharming",
+      "d) identity theft"
+    ],
+    "correctAnswers": [
+      "b) phishing"
+    ]
+  },
+  {
+    "question": "Вопрос 292. The process wherein thieves reroute people to a fake website that appears to be legitimate in order to trick them into giving away their personal information.",
+    "choices": [
+      "a) pretexting",
+      "b) phishing",
+      "c) pharming",
+      "d) identity theft"
+    ],
+    "correctAnswers": [
+      "c) pharming"
+    ]
+  },
+  {
+    "question": "Вопрос 293. A keylogger ________ your passwords.",
+    "choices": [
+      "a) will record",
+      "b) record",
+      "c) is recorded",
+      "d) is record"
+    ],
+    "correctAnswers": [
+      "a) will record"
+    ]
+  },
+  {
+    "question": "Вопрос 294. Without antivirus software, computers ________ to an attack.",
+    "choices": [
+      "a) opens",
+      "b) opened",
+      "c) are open",
+      "d) is open"
+    ],
+    "correctAnswers": [
+      "c) are open"
+    ]
+  },
+  {
+    "question": "Вопрос 295. The man was arrested and went to jail for committing ________.",
+    "choices": [
+      "a) cyber",
+      "b) worm",
+      "c) scanner",
+      "d) fraud"
+    ],
+    "correctAnswers": [
+      "d) fraud"
+    ]
+  },
+  {
+    "question": "Вопрос 296. Avoid _______ crime by being safe on your computer.",
+    "choices": [
+      "a) cyber",
+      "b) worm",
+      "c) scanner",
+      "d) fraud"
+    ],
+    "correctAnswers": [
+      "a) cyber"
+    ]
+  },
+  {
+    "question": "Вопрос 297. I heard they ________ for our department for three months.",
+    "choices": [
+      "a) worked",
+      "b) have worked",
+      "c) had been working",
+      "d) are working"
+    ],
+    "correctAnswers": [
+      "c) had been working"
+    ]
+  },
+  {
+    "question": "Вопрос 298. It was obvious that he ________ lonely here, with no relatives or friends.",
+    "choices": [
+      "a) is feeling",
+      "b) was feeling",
+      "c) feels",
+      "d) had felt"
+    ],
+    "correctAnswers": [
+      "b) was feeling"
+    ]
+  },
+  {
+    "question": "Вопрос 299. A week ago Joe thought that he never _____ in love again. But now it happened.",
+    "choices": [
+      "a) fell",
+      "b) would fall",
+      "c) falls",
+      "d) will fall"
+    ],
+    "correctAnswers": [
+      "b) would fall"
+    ]
+  },
+  {
+    "question": "Вопрос 300. I felt he ________ what he had told.",
+    "choices": [
+      "a) regrets",
+      "b) will regret",
+      "c) regretted",
+      "d) had been regretted"
+    ],
+    "correctAnswers": [
+      "c) regretted"
+    ]
+  },
+  {
+    "question": "Вопрос 301. A(n) _______ will record your password.",
+    "choices": [
+      "a) attack",
+      "b) firewall",
+      "c) patch",
+      "d) keylogger"
+    ],
+    "correctAnswers": [
+      "d) keylogger"
+    ]
+  },
+  {
+    "question": "Вопрос 302. Without antivirus software, computers are open to a(n) ________.",
+    "choices": [
+      "a) attack",
+      "b) firewall",
+      "c) patch",
+      "d) keylogger"
+    ],
+    "correctAnswers": [
+      "a) attack"
+    ]
+  },
+  {
+    "question": "Вопрос 303. Put up a(n) __________ to keep hackers out of your computer.",
+    "choices": [
+      "a) attack",
+      "b) firewall",
+      "c) patch",
+      "d) keylogger"
+    ],
+    "correctAnswers": [
+      "b) firewall"
+    ]
+  },
+  {
+    "question": "Вопрос 304. Download the _________ to make the program work correctly.",
+    "choices": [
+      "a) attack",
+      "b) firewall",
+      "c) patch",
+      "d) keylogger"
+    ],
+    "correctAnswers": [
+      "c) patch"
+    ]
+  },
+  {
+    "question": "Вопрос 305. When antivirus software incorrectly indicates that an infected file is clean.",
+    "choices": [
+      "a) false positive",
+      "b) false negative",
+      "c) rootkit",
+      "d) cyber criminal"
+    ],
+    "correctAnswers": [
+      "b) false negative"
+    ]
+  },
+  {
+    "question": "Вопрос 306. When antivirus software incorrectly indicates that a clean file has been infected",
+    "choices": [
+      "a) false positive",
+      "b) false negative",
+      "c) rootkit",
+      "d) cyber criminal"
+    ],
+    "correctAnswers": [
+      "a) false positive"
+    ]
+  },
+  {
+    "question": "Вопрос 307. A type of computer virus that is created to gain total control over a computer system by",
+    "choices": [
+      "a) false positive",
+      "b) false negative",
+      "c) rootkit",
+      "d) cyber criminal"
+    ],
+    "correctAnswers": [
+      "c) rootkit"
+    ]
+  },
+  {
+    "question": "Вопрос 308. A person who uses computers and the Internet to commit crimes such as identity theft",
+    "choices": [
+      "a) false positive",
+      "b) false negative",
+      "c) rootkit",
+      "d) cyber criminal"
+    ],
+    "correctAnswers": [
+      "d) cyber criminal"
+    ]
+  },
+  {
+    "question": "Вопрос 309. If she _________ finished work by 4 o’clock, she will go home.",
+    "choices": [
+      "a) will",
+      "b) is",
+      "c) has",
+      "d) -----"
+    ],
+    "correctAnswers": [
+      "c) has"
+    ]
+  },
+  {
+    "question": "Вопрос 310. If they understood the problem, they _______ find a solution, now.",
+    "choices": [
+      "a) will",
+      "b) would",
+      "c) would have",
+      "d) can"
+    ],
+    "correctAnswers": [
+      "b) would"
+    ]
+  },
+  {
+    "question": "Вопрос 311. If she _______ known the facts, she could have told us what to do.",
+    "choices": [
+      "a) have",
+      "b) will have",
+      "c) would have",
+      "d) had"
+    ],
+    "correctAnswers": [
+      "d) had"
+    ]
+  },
+  {
+    "question": "Вопрос 312. You’d better come by noon tomorrow. If you go by train, you _____ get there earlier.",
+    "choices": [
+      "a) will",
+      "b) would",
+      "c) -----",
+      "d) would have"
+    ],
+    "correctAnswers": [
+      "a) will"
+    ]
+  },
+  {
+    "question": "Вопрос 313. Thanks to _______ pricing, we’re only billed when we use it.",
+    "choices": [
+      "a) pay as you go",
+      "b) elasticity",
+      "c) SaaS",
+      "d) deployment"
+    ],
+    "correctAnswers": [
+      "a) pay as you go"
+    ]
+  },
+  {
+    "question": "Вопрос 314. Cloud computing increases the __________ of our computer systems.",
+    "choices": [
+      "a) pay as you go",
+      "b) elasticity",
+      "c) SaaS",
+      "d) deployment"
+    ],
+    "correctAnswers": [
+      "b) elasticity"
+    ]
+  },
+  {
+    "question": "Вопрос 315. Use __________ to avoid installing new programs on each computer.",
+    "choices": [
+      "a) pay as you go",
+      "b) elasticity",
+      "c) SaaS",
+      "d) deployment"
+    ],
+    "correctAnswers": [
+      "c) SaaS"
+    ]
+  },
+  {
+    "question": "Вопрос 316. Cloud computing makes ________ of new software much easier.",
+    "choices": [
+      "a) pay as you go",
+      "b) elasticity",
+      "c) SaaS",
+      "d) deployment"
+    ],
+    "correctAnswers": [
+      "d) deployment"
+    ]
+  },
+  {
+    "question": "Вопрос 317. A tiny device in a person’s body that releases specific amounts of medicine.",
+    "choices": [
+      "a) implanted microchip",
+      "b) micro robotic tweezers",
+      "c) lab-on-a-chip",
+      "d) bar coding"
+    ],
+    "correctAnswers": [
+      "a) implanted microchip"
+    ]
+  },
+  {
+    "question": "Вопрос 318. A very tiny device that allows a doctor to operate in extremely small or delicate areas.",
+    "choices": [
+      "a) implanted microchip",
+      "b) micro robotic tweezers",
+      "c) lab-on-a-chip",
+      "d) bar coding"
+    ],
+    "correctAnswers": [
+      "b) micro robotic tweezers"
+    ]
+  },
+  {
+    "question": "Вопрос 319. A tiny device that holds cells and fluid that a doctor can analyze easily.",
+    "choices": [
+      "a) implanted microchip",
+      "b) micro robotic tweezers",
+      "c) lab-on-a-chip",
+      "d) bar coding"
+    ],
+    "correctAnswers": [
+      "c) lab-on-a-chip"
+    ]
+  },
+  {
+    "question": "Вопрос 320. A system in which doctors scan medicines and match them to patients.",
+    "choices": [
+      "a) implanted microchip",
+      "b) micro robotic tweezers",
+      "c) lab-on-a-chip",
+      "d) bar coding"
+    ],
+    "correctAnswers": [
+      "d) bar coding"
+    ]
+  },
+  {
+    "question": "Вопрос 321. Mrs. Dashkova is reported __________ a new novel now.",
+    "choices": [
+      "a) to write",
+      "b) to be writing",
+      "c) to have written",
+      "d) to be written"
+    ],
+    "correctAnswers": [
+      "b) to be writing"
+    ]
+  },
+  {
+    "question": "Вопрос 322. He is said __________ for his visa for two months, not less.",
+    "choices": [
+      "a) to wait",
+      "b) to be waiting",
+      "c) to have waited",
+      "d) to have been waiting"
+    ],
+    "correctAnswers": [
+      "d) to have been waiting"
+    ]
+  },
+  {
+    "question": "Вопрос 323. I don’t expect him _________for Germany for good.",
+    "choices": [
+      "a) to leave",
+      "b) to be leaving",
+      "c) to be left",
+      "d) to have been leaving"
+    ],
+    "correctAnswers": [
+      "a) to leave"
+    ]
+  },
+  {
+    "question": "Вопрос 324. she didn’t seem _________ in gardening.",
+    "choices": [
+      "a) to interest",
+      "b) to be interested",
+      "c) to be interesting",
+      "d) to have been interested"
+    ],
+    "correctAnswers": [
+      "b) to be interested"
+    ]
+  },
+  {
+    "question": "Вопрос 325. To add a new component or program to a computer or system.",
+    "choices": [
+      "a) install",
+      "b) troubleshooting",
+      "c) file archiving",
+      "d) purge"
+    ],
+    "correctAnswers": [
+      "a) install"
+    ]
+  },
+  {
+    "question": "Вопрос 326. The process of identifying and fixing technical problems.",
+    "choices": [
+      "a) install",
+      "b) troubleshooting",
+      "c) file archiving",
+      "d) purge"
+    ],
+    "correctAnswers": [
+      "b) troubleshooting"
+    ]
+  },
+  {
+    "question": "Вопрос 327. The process of organizing computer files in an orderly way. This lets you retrieve them easily.",
+    "choices": [
+      "a) install",
+      "b) troubleshooting",
+      "c) file archiving",
+      "d) purge"
+    ],
+    "correctAnswers": [
+      "c) file archiving"
+    ]
+  },
+  {
+    "question": "Вопрос 328. To delete files or data from a computer.",
+    "choices": [
+      "a) install",
+      "b) troubleshooting",
+      "c) file archiving",
+      "d) purge"
+    ],
+    "correctAnswers": [
+      "d) purge"
+    ]
+  },
+  {
+    "question": "Вопрос 329. Someone who builds a website.",
+    "choices": [
+      "a) web developer",
+      "b) vendor",
+      "c) system administrator",
+      "d) programmer"
+    ],
+    "correctAnswers": [
+      "a) web developer"
+    ]
+  },
+  {
+    "question": "Вопрос 330. Someone who distributes programs and utilities.",
+    "choices": [
+      "a) web developer",
+      "b) vendor",
+      "c) system administrator",
+      "d) programmer"
+    ],
+    "correctAnswers": [
+      "b) vendor"
+    ]
+  },
+  {
+    "question": "Вопрос 331. Someone whose job is to manage and maintain a computer system.",
+    "choices": [
+      "a) web developer",
+      "b) vendor",
+      "c) system administrator",
+      "d) programmer"
+    ],
+    "correctAnswers": [
+      "c) system administrator"
+    ]
+  },
+  {
+    "question": "Вопрос 332. Someone who writes computer programs.",
+    "choices": [
+      "a) web developer",
+      "b) vendor",
+      "c) system administrator",
+      "d) programmer"
+    ],
+    "correctAnswers": [
+      "d) programmer"
+    ]
+  },
+  {
+    "question": "Вопрос 333. If she had passed the driving test, I ________ given her my car.",
+    "choices": [
+      "a) had",
+      "b) would",
+      "c) would have",
+      "d) will have"
+    ],
+    "correctAnswers": [
+      "c) would have"
+    ]
+  },
+  {
+    "question": "Вопрос 334. If I _________ busy, I’ll visit you.",
+    "choices": [
+      "a) isn’t",
+      "b) will be",
+      "c) won’t be",
+      "d) am not"
+    ],
+    "correctAnswers": [
+      "d) am not"
+    ]
+  },
+  {
+    "question": "Вопрос 335. If I had left three weeks ago, I _____________ be home now.",
+    "choices": [
+      "a) will",
+      "b) would have",
+      "c) would",
+      "d) have"
+    ],
+    "correctAnswers": [
+      "c) would"
+    ]
+  },
+  {
+    "question": "Вопрос 336. If I hadn’t worked hard when I was young I _________ own the firm now.",
+    "choices": [
+      "a) ------",
+      "b) wouldn’t",
+      "c) won’t",
+      "d) had"
+    ],
+    "correctAnswers": [
+      "b) wouldn’t"
+    ]
   }
 ]

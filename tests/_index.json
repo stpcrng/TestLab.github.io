@@ -6,5 +6,9 @@
     {
         "name": "Английский",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Английский.json"
+    },
+    {
+        "name": "Комов",
+        "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Комов.json"
     }
 ]

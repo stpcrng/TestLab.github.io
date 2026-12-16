@@ -99,6 +99,28 @@
         }
         .dropdown { position: relative; display: inline-block; margin-right: 10px; }
         .dropbtn { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; background-color: #6b6b6b; color: white; }
+        .toolbar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px 12px;
+        }
+        .toolbar .dropdown { margin-right: 0; }
+        #range-selection {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 !important;
+        }
+        #range-selection input[type="number"] {
+            box-sizing: border-box;
+            width: 100px;
+            max-width: 100%;
+        }
+        #range-preview:empty { display: none; }
+        #range-preview:not(:empty) { flex-basis: 100%; }
+        #toggleEditorBtn { margin-top: 0 !important; }
         .dropdown-content { display: none; position: absolute; background-color: #f9f9f9; min-width: 220px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 2; }
         .dropdown:hover .dropdown-content { display: block; }
         .dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; cursor: pointer; }
@@ -218,38 +240,39 @@
 <div class="container">
     <button class="theme-toggle">Тема</button>
 
-    <div class="dropdown">
-    <button class="dropbtn" id="fileDropbtn">Выберите файл ▼</button>
-        <div class="dropdown-content" id="fileDropdownContent">
-            <a href="#" id="localUploadLink"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7.5h7l2 2H21v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 17V11m-3 3 3-3 3 3"/></svg> Загрузить с устройства</a>
+    <div class="toolbar">
+        <div class="dropdown">
+            <button class="dropbtn" id="fileDropbtn">Выберите файл ▼</button>
+            <div class="dropdown-content" id="fileDropdownContent">
+                <a href="#" id="localUploadLink"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7.5h7l2 2H21v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 17V11m-3 3 3-3 3 3"/></svg> Загрузить с устройства</a>
+            </div>
         </div>
-    </div>
-    <div class="dropdown">
-        <button class="dropbtn" id="modeDropbtn">Режим ▼</button>
-        <div class="dropdown-content">
-            <a id="normalModeBtn" class="active">Обычный режим</a>
-            <a id="testModeBtn">Тест-кабинет</a>
-            <a id="quickReviewModeBtn">Быстрое повторение</a>
-            <a id="rangeModeBtn">Диапазон</a>
+        <div class="dropdown">
+            <button class="dropbtn" id="modeDropbtn">Режим ▼</button>
+            <div class="dropdown-content">
+                <a id="normalModeBtn" class="active">Обычный режим</a>
+                <a id="testModeBtn">Тест-кабинет</a>
+                <a id="quickReviewModeBtn">Быстрое повторение</a>
+                <a id="rangeModeBtn">Диапазон</a>
+            </div>
         </div>
-    </div>
 
-    <!-- Панель диапазона -->
-    <div id="range-selection" style="display:none; margin: 10px 0;">
-        <input type="number" id="range-start" placeholder="От" min="1" style="width:100px;">
-        <input type="number" id="range-end" placeholder="До" min="1" style="width:100px;">
-        <button id="apply-range-btn" class="dropbtn">Применить</button>
-        <button id="randomize-range-btn" class="dropbtn" style="display:none;">Рандом</button>
-        <div id="range-preview" style="margin-top:10px; font-size:14px;"></div>
+        <!-- Панель диапазона -->
+        <div id="range-selection" style="display:none;">
+            <input type="number" id="range-start" placeholder="От" min="1">
+            <input type="number" id="range-end" placeholder="До" min="1">
+            <button id="apply-range-btn" class="dropbtn">Применить</button>
+            <button id="randomize-range-btn" class="dropbtn" style="display:none;">Рандом</button>
+            <div id="range-preview" style="margin-top:10px; font-size:14px;"></div>
+        </div>
+
+        <button id="toggleEditorBtn" class="dropbtn">Редактор вопросов</button>
     </div>
 
     <div id="searchField" class="search-field" style="display:none;">
         <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
         <input type="text" id="searchInput" placeholder="Поиск вопросов (мин. 2 символа)">
     </div>
-
-    <!-- Кнопка показа редактора вопросов -->
-    <button id="toggleEditorBtn" class="dropbtn" style="margin-top:10px;">Редактор вопросов</button>
     
     <!-- ПАНЕЛЬ РЕДАКТИРОВАНИЯ (скрыта) -->
     <div id="editorPanel" style="display: none;" class="editor-panel">
@@ -871,7 +894,7 @@
     normalModeBtn.addEventListener('click', () => { setActiveMode(normalModeBtn); rangeSelectionDiv.style.display = "none"; searchField.style.display = "none"; searchInput.style.display = "none"; searchInput.value=""; restartTest(); modeDropbtn.textContent = 'Обычный режим ▼'; });
     testModeBtn.addEventListener('click', () => { setActiveMode(testModeBtn); rangeSelectionDiv.style.display = "none"; searchField.style.display = "none"; searchInput.style.display = "none"; restartTest(); modeDropbtn.textContent = 'Тест-кабинет ▼'; });
     quickReviewModeBtn.addEventListener('click', () => { setActiveMode(quickReviewModeBtn); rangeSelectionDiv.style.display = "none"; searchField.style.display = "block"; searchInput.style.display = "block"; restartTest(); modeDropbtn.textContent = 'Быстрое повторение ▼'; });
-    rangeModeBtn.addEventListener('click', () => { setActiveMode(rangeModeBtn); rangeSelectionDiv.style.display = "block"; searchField.style.display = "none"; searchInput.style.display = "none"; randomizeRangeBtn.style.display = "none"; nextBtn.style.display = "none"; questionContainer.innerHTML = '<p>Выберите диапазон.</p>'; modeDropbtn.textContent = 'Диапазон ▼'; });
+    rangeModeBtn.addEventListener('click', () => { setActiveMode(rangeModeBtn); rangeSelectionDiv.style.display = "flex"; searchField.style.display = "none"; searchInput.style.display = "none"; randomizeRangeBtn.style.display = "none"; nextBtn.style.display = "none"; questionContainer.innerHTML = '<p>Выберите диапазон.</p>'; modeDropbtn.textContent = 'Диапазон ▼'; });
     
     function startRangeTest() {
         const start = parseInt(rangeStartInput.value), end = parseInt(rangeEndInput.value);

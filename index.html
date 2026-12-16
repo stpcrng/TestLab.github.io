@@ -8,7 +8,7 @@
     <link rel="apple-touch-icon" href="logo.png">
     <meta name="msapplication-TileImage" content="logo.png">
     <style>
-        /* ========== Оригинальные стили (сохранены) ========== */
+        /* ========== Theme and base layout ========== */
         body {
             font-family: Arial, sans-serif;
             background-color: #f0f0f0;
@@ -17,15 +17,26 @@
             transition: background-color 0.3s ease, color 0.3s ease;
             touch-action: manipulation;
         }
+        :focus-visible { outline: 3px solid #4388e8; outline-offset: 2px; }
         body.dark-mode {
-            background-color: #202020;
-            color: #f0f0f0;
+            color-scheme: dark;
+            background-color: #0b1120;
+            color: #e6edf7;
         }
         .container.dark-mode {
-            background-color: #181818;
+            background-color: #111a2a;
+            border-color: #273449;
+            box-shadow: 0 16px 48px rgba(0,0,0,.32);
         }
-        .dark-mode h1, .dark-mode #result-container h2 {
-            color: #f0f0f0;
+        .dark-mode h1, .dark-mode h2, .dark-mode h3, .dark-mode h4, .dark-mode h5 {
+            color: #edf3fc;
+        }
+        .dark-mode hr { border-color: #2a374b; }
+        .dark-mode .file-info { color: #aab7ca; }
+        .dark-mode .theme-toggle {
+            background-color: #202c3e;
+            color: #e6edf7;
+            border: 1px solid #34445b;
         }
         .theme-toggle {
             position: absolute;
@@ -64,18 +75,79 @@
         .btn button:not(.active) { background-color: #6b6b6b; color: white; }
         #nextBtn { background-color: green; color: white; }
         #nextBtn:hover { background-color: rgb(0, 90, 0); }
+        .dark-mode .dropbtn, .dark-mode .btn button:not(#nextBtn) {
+            background-color: #263449;
+            color: #e6edf7;
+            border: 1px solid #394b64;
+        }
+        .dark-mode .dropbtn:hover, .dark-mode .btn button:not(#nextBtn):hover {
+            background-color: #34445b;
+        }
+        .dark-mode #nextBtn {
+            background-color: #187653;
+            color: #f0fff8;
+        }
+        .dark-mode #nextBtn:hover { background-color: #21916a; }
+        .dark-mode .btn button.active { background-color: #415777; }
         input[type="radio"], input[type="checkbox"] { margin-right: 10px; }
+        input[type="radio"], input[type="checkbox"] { accent-color: #4388e8; }
         #result-container { margin-top: 20px; padding: 10px; border: 1px solid #ccc; border-radius: 5px; background-color: #f0f0f0; }
+        .dark-mode #result-container {
+            background-color: #182337;
+            border-color: #2c3c53;
+            color: #dce6f4;
+        }
         .dropdown { position: relative; display: inline-block; margin-right: 10px; }
         .dropbtn { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; background-color: #6b6b6b; color: white; }
         .dropdown-content { display: none; position: absolute; background-color: #f9f9f9; min-width: 220px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 2; }
         .dropdown:hover .dropdown-content { display: block; }
         .dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; cursor: pointer; }
         .dropdown-content a:hover { background-color: #f1f1f1; }
+        .dark-mode .dropdown-content {
+            background-color: #182337;
+            border: 1px solid #34445b;
+            box-shadow: 0 12px 28px rgba(0,0,0,.4);
+        }
+        .dark-mode .dropdown-content a { color: #e6edf7; }
+        .dark-mode .dropdown-content a:hover { background-color: #26364d; }
         .incorrect-answer { background-color: #e14c4c; border-radius: 6px; padding: 1px; }
         .correct-answer { background-color: #81C784; border-radius: 6px; padding: 1px; }
         .partially-correct-answer { background-color: #64B5F6; border-radius: 6px; padding: 1px; }
+        .dark-mode .incorrect-answer { background-color: #542a32; color: #ffd9df; }
+        .dark-mode .correct-answer { background-color: #1d493b; color: #c9f3dc; }
+        .dark-mode .partially-correct-answer { background-color: #1b4058; color: #d3ecff; }
+        .dark-mode #question-container label:hover { background-color: #1b2940; }
+        .dark-mode #question-container input:disabled { accent-color: #8ba3c4; }
         #searchInput { width: 100%; padding: 10px; margin-top: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px; display: none; }
+        .dark-mode input:not([type="radio"]):not([type="checkbox"]), .dark-mode textarea, .dark-mode select {
+            background-color: #0e1726;
+            color: #e6edf7;
+            border-color: #3a4b63;
+        }
+        .dark-mode input::placeholder, .dark-mode textarea::placeholder { color: #91a0b5; opacity: 1; }
+        .dark-mode .search-field > .ui-icon { color: #aab7ca; }
+        .dark-mode .editor-panel {
+            background: #182337;
+            border-color: #34445b;
+            color: #dce6f4;
+        }
+        .dark-mode .editor-panel button { background-color: #315b83; color: #f3f8ff; }
+        .dark-mode .editor-panel button:hover { background-color: #3e709f; }
+        .dark-mode .editor-panel .btn-remove-img { background-color: #71343d; }
+        .dark-mode .editor-panel .btn-remove-img:hover { background-color: #8a414c; }
+        .dark-mode .editor-panel .btn-save { background-color: #206344; }
+        .dark-mode .editor-panel .btn-save:hover { background-color: #287c55; }
+        .dark-mode .editor-status { color: #8ee0ad; }
+        .dark-mode .choice-number { color: #d0dced; }
+        .dark-mode .keyboard-hint { color: #aab7ca; }
+        .dark-mode .keyboard-selected { background: rgba(67,136,232,.2); }
+        .dark-mode .keyboard-toast { background: #4a3b1e; color: #ffe4a3; }
+        .dark-mode .highlight { background: #66521e; color: #fff2c2; }
+        .dark-mode #streakCounter {
+            background: #3a2f1e;
+            color: #f5d28a;
+            border: 1px solid #6c5431;
+        }
         .ui-icon { width: 1em; height: 1em; vertical-align: -0.15em; flex: 0 0 auto; }
         .editor-status-content { display: inline-flex; align-items: center; gap: 6px; }
         .search-field { position: relative; }
@@ -100,10 +172,6 @@
             padding: 15px;
             background: #f5f5f5;
             border-radius: 12px;
-        }
-        .dark-mode .editor-panel {
-            background: #2c2c2c;
-            border-color: #666;
         }
         .editor-panel h3 { margin-top: 0; display: flex; align-items: center; gap: 10px; }
         .editor-panel select, .editor-panel input, .editor-panel textarea {
@@ -310,8 +378,6 @@
             let streakSpan = document.getElementById('streakText');
             if (!streakSpan) { streakSpan = document.createElement('span'); streakSpan.id = 'streakText'; streakEl.prepend(streakSpan); }
             streakSpan.innerHTML = `${currentStreak >= 8 ? iconSvg('flame') + ' ' : ''}${text} `;
-            streakEl.style.background = 'linear-gradient(135deg, #fff6b7, #fcd271)';
-            setTimeout(() => streakEl.style.background = 'linear-gradient(135deg, #ffe29f, #ffa99f)', 300);
         } else { currentStreak = 0; streakEl.style.display = 'none'; }
     }
     function arraysEqual(arr1, arr2) {

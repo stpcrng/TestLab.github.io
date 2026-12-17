@@ -1,6 +1,6 @@
 [
   {
-    "question": "Вопрос 1. A very fast computer that runs powerful work programs.",
+    "question": "A very fast computer that runs powerful work programs.",
     "choices": [
       "A) Laptop",
       "B) Desktop computer",
@@ -12,7 +12,7 @@
     ]
   },
   {
-    "question": "Вопрос 2. A large computer that is built to process large amounts of information at a higher speed than other computers can handle.",
+    "question": "A large computer that is built to process large amounts of information at a higher speed than other computers can handle.",
     "choices": [
       "A) Laptop",
       "B) Supercomputer",
@@ -24,7 +24,7 @@
     ]
   },
   {
-    "question": "Вопрос 3. A computer that is small enough for you to carry around and use anywhere.",
+    "question": "A computer that is small enough for you to carry around and use anywhere.",
     "choices": [
       "A) Desktop computer",
       "B) Supercomputer",
@@ -36,7 +36,7 @@
     ]
   },
   {
-    "question": "Вопрос 4. A computer that is small enough to use at a desk, but too big to carry around.",
+    "question": "A computer that is small enough to use at a desk, but too big to carry around.",
     "choices": [
       "A) Desktop computer",
       "B) Laptop",
@@ -48,7 +48,7 @@
     ]
   },
   {
-    "question": "Вопрос 5. Employees _________ laptops when they work outside of the office.",
+    "question": "Employees _________ laptops when they work outside of the office.",
     "choices": [
       "A) usually uses",
       "B) usually using",
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "question": "Вопрос 6. A cell phone is a device that ________ and ________ calls.",
+    "question": "A cell phone is a device that ________ and ________ calls.",
     "choices": [
       "A) make / receive",
       "B) makes / receive",
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "question": "Вопрос 7. Diplomats ________ English in their work as a rule.",
+    "question": "Diplomats ________ English in their work as a rule.",
     "choices": [
       "A) use",
       "B) uses",
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "question": "Вопрос 8. Professor Higgins _________ his reports in that hall.",
+    "question": "Professor Higgins _________ his reports in that hall.",
     "choices": [
       "A) usually make",
       "B) usually makes",
@@ -96,7 +96,7 @@
     ]
   },
   {
-    "question": "Вопрос 9. Yesterday Jack _______ on some powerful programs.",
+    "question": "Yesterday Jack _______ on some powerful programs.",
     "choices": [
       "A) had worked",
       "B) works",
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "question": "Вопрос 10. Last week Mary ______ valuable software.",
+    "question": "Last week Mary ______ valuable software.",
     "choices": [
       "A) created",
       "B) creates",
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "question": "Вопрос 11. They _______ the abacus more than 2000 years ago.",
+    "question": "They _______ the abacus more than 2000 years ago.",
     "choices": [
       "A) invent",
       "B) will invent",
@@ -132,7 +132,7 @@
     ]
   },
   {
-    "question": "Вопрос 12. She _______ you a message by e-mail yesterday.",
+    "question": "She _______ you a message by e-mail yesterday.",
     "choices": [
       "A) sent",
       "B) send",
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "question": "Вопрос 13. The company _________ a mainframe next month.",
+    "question": "The company _________ a mainframe next month.",
     "choices": [
       "A) has",
       "B) have",
@@ -156,7 +156,7 @@
     ]
   },
   {
-    "question": "Вопрос 14. I don’t think the exam _______ very difficult.",
+    "question": "I don’t think the exam _______ very difficult.",
     "choices": [
       "A) will be",
       "B) will",
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "question": "Вопрос 15. The students ________ that problem at the next meeting.",
+    "question": "The students ________ that problem at the next meeting.",
     "choices": [
       "A) discuss",
       "B) discussed",
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "question": "Вопрос 16. They ________ a new computer in a week.",
+    "question": "They ________ a new computer in a week.",
     "choices": [
       "A) buy",
       "B) will buy",
@@ -192,7 +192,7 @@
     ]
   },
   {
-    "question": "Вопрос 17. Scientists ________ speeches at international conferences.",
+    "question": "Scientists ________ speeches at international conferences.",
     "choices": [
       "A) often makes",
       "B) make often",
@@ -204,7 +204,7 @@
     ]
   },
   {
-    "question": "Вопрос 18. I ________ many mistakes in my control paper the day before yesterday.",
+    "question": "I ________ many mistakes in my control paper the day before yesterday.",
     "choices": [
       "A) don’t make",
       "B) won’t make",
@@ -216,7 +216,7 @@
     ]
   },
   {
-    "question": "Вопрос 19. ______ worry, everything ______ OK.",
+    "question": "______ worry, everything ______ OK.",
     "choices": [
       "A) Not, will be",
       "B) Don’t, will be",
@@ -228,7 +228,7 @@
     ]
   },
   {
-    "question": "Вопрос 20. Computer operators _______ instructions in English as a rule.",
+    "question": "Computer operators _______ instructions in English as a rule.",
     "choices": [
       "A) read",
       "B) reads",
@@ -240,7 +240,7 @@
     ]
   },
   {
-    "question": "Вопрос 21. Extra circuit boards that are used to increase the functions of a computer.",
+    "question": "Extra circuit boards that are used to increase the functions of a computer.",
     "choices": [
       "A) heat sink",
       "B) expansion cards",
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "question": "Вопрос 22. A firm slotted board onto which computer circuitry is attached.",
+    "question": "A firm slotted board onto which computer circuitry is attached.",
     "choices": [
       "A) motherboard",
       "B) expansion cards",
@@ -264,7 +264,7 @@
     ]
   },
   {
-    "question": "Вопрос 23. It delivers electricity to all parts of a computer.",
+    "question": "It delivers electricity to all parts of a computer.",
     "choices": [
       "A) motherboard",
       "B) expansion cards",
@@ -276,7 +276,7 @@
     ]
   },
   {
-    "question": "Вопрос 24. It transfers heat away from nearby components of a computer.",
+    "question": "It transfers heat away from nearby components of a computer.",
     "choices": [
       "A) power supply",
       "B) motherboard",
@@ -288,7 +288,7 @@
     ]
   },
   {
-    "question": "Вопрос 25. The computer ___________ at the moment.",
+    "question": "The computer ___________ at the moment.",
     "choices": [
       "A) is functioning",
       "B) function",
@@ -300,7 +300,7 @@
     ]
   },
   {
-    "question": "Вопрос 26. Several of my colleagues __________ at home this week.",
+    "question": "Several of my colleagues __________ at home this week.",
     "choices": [
       "A) is working",
       "B) are working",
@@ -312,7 +312,7 @@
     ]
   },
   {
-    "question": "Вопрос 27. How _________ on?",
+    "question": "How _________ on?",
     "choices": [
       "A) are you getting",
       "B) you are getting",
@@ -324,7 +324,7 @@
     ]
   },
   {
-    "question": "Вопрос 28. It’s a fine day. It ________.",
+    "question": "It’s a fine day. It ________.",
     "choices": [
       "A) doesn’t rain",
       "B) doesn’t raining",
@@ -336,7 +336,7 @@
     ]
   },
   {
-    "question": "Вопрос 29. When I came into the office, the employees _________ data.",
+    "question": "When I came into the office, the employees _________ data.",
     "choices": [
       "A) are encoding",
       "B) were encoding",
@@ -348,7 +348,7 @@
     ]
   },
   {
-    "question": "Вопрос 30. A software engineer _______ the program when we came in.",
+    "question": "A software engineer _______ the program when we came in.",
     "choices": [
       "A) was repairing",
       "B) is repairing",
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "question": "Вопрос 31. We saw an accident while we _________ for the bus.",
+    "question": "We saw an accident while we _________ for the bus.",
     "choices": [
       "A) was waiting",
       "B) waited",
@@ -372,7 +372,7 @@
     ]
   },
   {
-    "question": "Вопрос 32. The doorbell rang while I _______ a shower.",
+    "question": "The doorbell rang while I _______ a shower.",
     "choices": [
       "A) were having",
       "B) had",
@@ -384,7 +384,7 @@
     ]
   },
   {
-    "question": "Вопрос 33. Tomorrow at 6 p.m. the programmer __________ a new program.",
+    "question": "Tomorrow at 6 p.m. the programmer __________ a new program.",
     "choices": [
       "A) will write",
       "B) writes",
@@ -396,7 +396,7 @@
     ]
   },
   {
-    "question": "Вопрос 34. This time next week I ____________ email.",
+    "question": "This time next week I ____________ email.",
     "choices": [
       "A) will answer",
       "B) am answering",
@@ -408,7 +408,7 @@
     ]
   },
   {
-    "question": "Вопрос 35. This time next week I ________ on a beach or _______ in the sea.",
+    "question": "This time next week I ________ on a beach or _______ in the sea.",
     "choices": [
       "A) will be lying, swimming",
       "B) will lie, swim",
@@ -420,7 +420,7 @@
     ]
   },
   {
-    "question": "Вопрос 36. Do you think _________ the same job in ten years’ time?",
+    "question": "Do you think _________ the same job in ten years’ time?",
     "choices": [
       "A) are you still doing",
       "B) will you still be doing",
@@ -432,7 +432,7 @@
     ]
   },
   {
-    "question": "Вопрос 37. A system for computer network to receive IP addresses and other configuration information.",
+    "question": "A system for computer network to receive IP addresses and other configuration information.",
     "choices": [
       "A) LAN",
       "B) WLAN",
@@ -444,7 +444,7 @@
     ]
   },
   {
-    "question": "Вопрос 38. A network that connects a small group of computers.",
+    "question": "A network that connects a small group of computers.",
     "choices": [
       "A) LAN",
       "B) WLAN",
@@ -456,7 +456,7 @@
     ]
   },
   {
-    "question": "Вопрос 39. The standard cables that connect computers to networks.",
+    "question": "The standard cables that connect computers to networks.",
     "choices": [
       "A) LAN",
       "B) WLAN",
@@ -468,7 +468,7 @@
     ]
   },
   {
-    "question": "Вопрос 40. A network that connects computers to a network without cables.",
+    "question": "A network that connects computers to a network without cables.",
     "choices": [
       "A) LAN",
       "B) WLAN",
@@ -480,7 +480,7 @@
     ]
   },
   {
-    "question": "Вопрос 41. A method that allows computer users to receive email from a server.",
+    "question": "A method that allows computer users to receive email from a server.",
     "choices": [
       "A) POP 3",
       "B) domain name",
@@ -492,7 +492,7 @@
     ]
   },
   {
-    "question": "Вопрос 42. A method that allows computer users to send emails to other users.",
+    "question": "A method that allows computer users to send emails to other users.",
     "choices": [
       "A) POP 3",
       "B) SMTP",
@@ -504,7 +504,7 @@
     ]
   },
   {
-    "question": "Вопрос 43. A file that is sent with an email.",
+    "question": "A file that is sent with an email.",
     "choices": [
       "A) domain name",
       "B) SMTP",
@@ -516,7 +516,7 @@
     ]
   },
   {
-    "question": "Вопрос 44. A set of words and letters that identify company or address on the Internet.",
+    "question": "A set of words and letters that identify company or address on the Internet.",
     "choices": [
       "A) SMTP",
       "B) attachment",
@@ -528,7 +528,7 @@
     ]
   },
   {
-    "question": "Вопрос 45. When I _________ her, she _________ the phone.",
+    "question": "When I _________ her, she _________ the phone.",
     "choices": [
       "A) see / answered",
       "B) saw / was answering",
@@ -540,7 +540,7 @@
     ]
   },
   {
-    "question": "Вопрос 46. He ________ coffee when she ________ him to modify the program.",
+    "question": "He ________ coffee when she ________ him to modify the program.",
     "choices": [
       "A) was drinking / was asking",
       "B) drank / was asking",
@@ -552,7 +552,7 @@
     ]
   },
   {
-    "question": "Вопрос 47. Our computer engineers and system analysts __________ software programs now.",
+    "question": "Our computer engineers and system analysts __________ software programs now.",
     "choices": [
       "A) are designing",
       "B) were designing",
@@ -564,7 +564,7 @@
     ]
   },
   {
-    "question": "Вопрос 48. At the moment Jack ___________ on updating the program.",
+    "question": "At the moment Jack ___________ on updating the program.",
     "choices": [
       "A) work",
       "B) is working",
@@ -576,7 +576,7 @@
     ]
   },
   {
-    "question": "Вопрос 49. The ability of one program or file to work with a different program.",
+    "question": "The ability of one program or file to work with a different program.",
     "choices": [
       "A) macro",
       "B) spell check",
@@ -588,7 +588,7 @@
     ]
   },
   {
-    "question": "Вопрос 50. The way that items are arranged on a document.",
+    "question": "The way that items are arranged on a document.",
     "choices": [
       "A) macro",
       "B) spell check",
@@ -600,7 +600,7 @@
     ]
   },
   {
-    "question": "Вопрос 51. A function that reviews a document for spelling errors.",
+    "question": "A function that reviews a document for spelling errors.",
     "choices": [
       "A) macro",
       "B) spell check",
@@ -612,7 +612,7 @@
     ]
   },
   {
-    "question": "Вопрос 52. A short keystroke that performs a predetermined action.",
+    "question": "A short keystroke that performs a predetermined action.",
     "choices": [
       "A) macro",
       "B) spell check",
@@ -624,7 +624,7 @@
     ]
   },
   {
-    "question": "Вопрос 53. A computer language that is used to construct web sites on the Internet.",
+    "question": "A computer language that is used to construct web sites on the Internet.",
     "choices": [
       "A) http",
       "B) URL",
@@ -636,7 +636,7 @@
     ]
   },
   {
-    "question": "Вопрос 54. Text that is used in the codes of a web page to provide information about the site to search engine.",
+    "question": "Text that is used in the codes of a web page to provide information about the site to search engine.",
     "choices": [
       "A) http",
       "B) URL",
@@ -648,7 +648,7 @@
     ]
   },
   {
-    "question": "Вопрос 55. A part of an Internet address that allows a computer to connect to the site.",
+    "question": "A part of an Internet address that allows a computer to connect to the site.",
     "choices": [
       "A) http",
       "B) URL",
@@ -660,7 +660,7 @@
     ]
   },
   {
-    "question": "Вопрос 56. The text and symbols that form a web address.",
+    "question": "The text and symbols that form a web address.",
     "choices": [
       "A) http",
       "B) URL",
@@ -672,7 +672,7 @@
     ]
   },
   {
-    "question": "Вопрос 57. He _________ a new laptop today.",
+    "question": "He _________ a new laptop today.",
     "choices": [
       "A) has bought",
       "B) have bought",
@@ -684,7 +684,7 @@
     ]
   },
   {
-    "question": "Вопрос 58. He ________ in programming since his childhood.",
+    "question": "He ________ in programming since his childhood.",
     "choices": [
       "A) has been interesting",
       "B) was interested",
@@ -696,7 +696,7 @@
     ]
   },
   {
-    "question": "Вопрос 59. Alice and Mike ________ to the seaside this summer.",
+    "question": "Alice and Mike ________ to the seaside this summer.",
     "choices": [
       "A) has gone",
       "B) have gone",
@@ -708,7 +708,7 @@
     ]
   },
   {
-    "question": "Вопрос 60. I think it is the best vacation they ________.",
+    "question": "I think it is the best vacation they ________.",
     "choices": [
       "A) ever took",
       "B) ever have taken",
@@ -720,7 +720,7 @@
     ]
   },
   {
-    "question": "Вопрос 61. We weren’t hungry. We ___________ lunch.",
+    "question": "We weren’t hungry. We ___________ lunch.",
     "choices": [
       "A) just had",
       "B) have just had",
@@ -732,7 +732,7 @@
     ]
   },
   {
-    "question": "Вопрос 62. They _________ their suitcases before I came.",
+    "question": "They _________ their suitcases before I came.",
     "choices": [
       "A) have packed",
       "B) had packed",
@@ -744,7 +744,7 @@
     ]
   },
   {
-    "question": "Вопрос 63. I _____________ to test a new program by 6 p.m.",
+    "question": "I _____________ to test a new program by 6 p.m.",
     "choices": [
       "A) will finish",
       "B) will be finishing",
@@ -756,7 +756,7 @@
     ]
   },
   {
-    "question": "Вопрос 64. The film________ by the time we get to the cinema.",
+    "question": "The film________ by the time we get to the cinema.",
     "choices": [
       "A) will already have started",
       "B) will already start",
@@ -768,7 +768,7 @@
     ]
   },
   {
-    "question": "Вопрос 65. Jack ________ a desktop computer last month, but now he _______ it down.",
+    "question": "Jack ________ a desktop computer last month, but now he _______ it down.",
     "choices": [
       "A) bought / has broken",
       "B) has bought / broke",
@@ -780,7 +780,7 @@
     ]
   },
   {
-    "question": "Вопрос 66. Shakespeare ________ many plays. My sister is a writer. She _______ many books.",
+    "question": "Shakespeare ________ many plays. My sister is a writer. She _______ many books.",
     "choices": [
       "A) has written / wrote",
       "B) wrote / has written",
@@ -792,7 +792,7 @@
     ]
   },
   {
-    "question": "Вопрос 67. I _________ golf. (in my life)",
+    "question": "I _________ golf. (in my life)",
     "choices": [
       "A) never played",
       "B) played never",
@@ -804,7 +804,7 @@
     ]
   },
   {
-    "question": "Вопрос 68. I ________ golf when I was on holiday last summer.",
+    "question": "I ________ golf when I was on holiday last summer.",
     "choices": [
       "A) don’t play",
       "B) didn’t played",
@@ -816,7 +816,7 @@
     ]
   },
   {
-    "question": "Вопрос 69. When Sarah _______ at the party, Paul ________ home.",
+    "question": "When Sarah _______ at the party, Paul ________ home.",
     "choices": [
       "A) arrived / already went",
       "B) had arrived / already went",
@@ -828,7 +828,7 @@
     ]
   },
   {
-    "question": "Вопрос 70. When I ______ into the office, everyone ________ to work.",
+    "question": "When I ______ into the office, everyone ________ to work.",
     "choices": [
       "A) came / has already finished",
       "B) came / had already finished",
@@ -840,7 +840,7 @@
     ]
   },
   {
-    "question": "Вопрос 71. When we got home last night, we found that somebody _______ into the flat.",
+    "question": "When we got home last night, we found that somebody _______ into the flat.",
     "choices": [
       "A) broke",
       "B) has broken",
@@ -852,7 +852,7 @@
     ]
   },
   {
-    "question": "Вопрос 72. Karen didn’t want to come to the cinema with us because she _______ the film.",
+    "question": "Karen didn’t want to come to the cinema with us because she _______ the film.",
     "choices": [
       "A) had already seen",
       "B) already saw",
@@ -864,7 +864,7 @@
     ]
   },
   {
-    "question": "Вопрос 73. I _________ for you for the last half hour.",
+    "question": "I _________ for you for the last half hour.",
     "choices": [
       "A) am looking",
       "B) have looked",
@@ -876,7 +876,7 @@
     ]
   },
   {
-    "question": "Вопрос 74. She ________ English since her childhood.",
+    "question": "She ________ English since her childhood.",
     "choices": [
       "A) is learning",
       "B) has been learning",
@@ -888,7 +888,7 @@
     ]
   },
   {
-    "question": "Вопрос 75. It ________ since lunchtime.",
+    "question": "It ________ since lunchtime.",
     "choices": [
       "A) is raining",
       "B) has raining",
@@ -900,7 +900,7 @@
     ]
   },
   {
-    "question": "Вопрос 76. My hands are very dirty. I __________ the car.",
+    "question": "My hands are very dirty. I __________ the car.",
     "choices": [
       "A) have been repairing",
       "B) repair",
@@ -912,7 +912,7 @@
     ]
   },
   {
-    "question": "Вопрос 77. The car is OK again now. I ________ it.",
+    "question": "The car is OK again now. I ________ it.",
     "choices": [
       "A) repaired",
       "B) repair",
@@ -924,7 +924,7 @@
     ]
   },
   {
-    "question": "Вопрос 78. Ken gave up smoking two years ago. He _______ for 30 years.",
+    "question": "Ken gave up smoking two years ago. He _______ for 30 years.",
     "choices": [
       "A) had been smoking",
       "B) smokes",
@@ -936,7 +936,7 @@
     ]
   },
   {
-    "question": "Вопрос 79. I was very tired when I arrived home. I ________ hard all day.",
+    "question": "I was very tired when I arrived home. I ________ hard all day.",
     "choices": [
       "A) worked",
       "B) work",
@@ -948,7 +948,7 @@
     ]
   },
   {
-    "question": "Вопрос 80. How long _________ Jane?",
+    "question": "How long _________ Jane?",
     "choices": [
       "A) do you know",
       "B) have you known",
@@ -960,7 +960,7 @@
     ]
   },
   {
-    "question": "Вопрос 81. A large group of data organized in a computer system. It allows you to search and find information easily.",
+    "question": "A large group of data organized in a computer system. It allows you to search and find information easily.",
     "choices": [
       "A) spreadsheet",
       "B) worksheet",
@@ -972,7 +972,7 @@
     ]
   },
   {
-    "question": "Вопрос 82. A computer program that organizes information and perform calculations.",
+    "question": "A computer program that organizes information and perform calculations.",
     "choices": [
       "A) worksheet",
       "B) spreadsheet",
@@ -984,7 +984,7 @@
     ]
   },
   {
-    "question": "Вопрос 83. A single page of a spreadsheet.",
+    "question": "A single page of a spreadsheet.",
     "choices": [
       "A) spreadsheet",
       "B) worksheet",
@@ -996,7 +996,7 @@
     ]
   },
   {
-    "question": "Вопрос 84. A unit of a spreadsheet that holds a piece of information.",
+    "question": "A unit of a spreadsheet that holds a piece of information.",
     "choices": [
       "A) spreadsheet",
       "B) worksheet",
@@ -1008,7 +1008,7 @@
     ]
   },
   {
-    "question": "Вопрос 85. An icon that has been moved to a desktop to make opening a file or program easier.",
+    "question": "An icon that has been moved to a desktop to make opening a file or program easier.",
     "choices": [
       "A) pointer",
       "B) shortcut",
@@ -1020,7 +1020,7 @@
     ]
   },
   {
-    "question": "Вопрос 86. An operating system that uses icons to represent programs and files and allow users to access to them.",
+    "question": "An operating system that uses icons to represent programs and files and allow users to access to them.",
     "choices": [
       "A) pointer",
       "B) shortcut",
@@ -1032,7 +1032,7 @@
     ]
   },
   {
-    "question": "Вопрос 87. It holds and organizes files and documents on a computer.",
+    "question": "It holds and organizes files and documents on a computer.",
     "choices": [
       "A) pointer",
       "B) shortcut",
@@ -1044,7 +1044,7 @@
     ]
   },
   {
-    "question": "Вопрос 88. A small arrow that lets a user choose what to do on a computer.",
+    "question": "A small arrow that lets a user choose what to do on a computer.",
     "choices": [
       "A) pointer",
       "B) shortcut",
@@ -1056,7 +1056,7 @@
     ]
   },
   {
-    "question": "Вопрос 89. To move files, folders or icons around on a desktop.",
+    "question": "To move files, folders or icons around on a desktop.",
     "choices": [
       "A) drag",
       "B) cycle",
@@ -1068,7 +1068,7 @@
     ]
   },
   {
-    "question": "Вопрос 90. A search that locates all information of a specific type in a database.",
+    "question": "A search that locates all information of a specific type in a database.",
     "choices": [
       "A) drag",
       "B) cycle",
@@ -1080,7 +1080,7 @@
     ]
   },
   {
-    "question": "Вопрос 91. To arrange the information in a database in a specific way.",
+    "question": "To arrange the information in a database in a specific way.",
     "choices": [
       "A) drag",
       "B) cycle",
@@ -1092,7 +1092,7 @@
     ]
   },
   {
-    "question": "Вопрос 92. To turn a device on a network off and then turn it on again or to unplug from its power source.",
+    "question": "To turn a device on a network off and then turn it on again or to unplug from its power source.",
     "choices": [
       "A) drag",
       "B) cycle",
@@ -1104,7 +1104,7 @@
     ]
   },
   {
-    "question": "Вопрос 93. It’s hard to see the details of this picture. Please_________ it so that it is bigger.",
+    "question": "It’s hard to see the details of this picture. Please_________ it so that it is bigger.",
     "choices": [
       "A) contrast",
       "B) resize",
@@ -1116,7 +1116,7 @@
     ]
   },
   {
-    "question": "Вопрос 94. I want to edit my pictures. I need a _____________.",
+    "question": "I want to edit my pictures. I need a _____________.",
     "choices": [
       "A) contrast",
       "B) resize",
@@ -1128,7 +1128,7 @@
     ]
   },
   {
-    "question": "Вопрос 95. I don’t like the background of this picture. Let’s __________ it out.",
+    "question": "I don’t like the background of this picture. Let’s __________ it out.",
     "choices": [
       "A) contrast",
       "B) resize",
@@ -1140,7 +1140,7 @@
     ]
   },
   {
-    "question": "Вопрос 96. This picture is too dark. Make the __________ a little lighter.",
+    "question": "This picture is too dark. Make the __________ a little lighter.",
     "choices": [
       "A) contrast",
       "B) resize",
@@ -1152,7 +1152,7 @@
     ]
   },
   {
-    "question": "Вопрос 97. There is no doubt that computer operators ________ have basic computer skills.",
+    "question": "There is no doubt that computer operators ________ have basic computer skills.",
     "choices": [
       "A) should",
       "B) must",
@@ -1164,7 +1164,7 @@
     ]
   },
   {
-    "question": "Вопрос 98. A real professional ________ do without knowledge of English.",
+    "question": "A real professional ________ do without knowledge of English.",
     "choices": [
       "A) should",
       "B) must",
@@ -1176,7 +1176,7 @@
     ]
   },
   {
-    "question": "Вопрос 99. To get a good job a person _______ speak English well.",
+    "question": "To get a good job a person _______ speak English well.",
     "choices": [
       "A) should",
       "B) must",
@@ -1188,7 +1188,7 @@
     ]
   },
   {
-    "question": "Вопрос 100. N. Lunacharsky ________ speak almost all European languages.",
+    "question": "N. Lunacharsky ________ speak almost all European languages.",
     "choices": [
       "A) should",
       "B) must",
@@ -1200,7 +1200,7 @@
     ]
   },
   {
-    "question": "Вопрос 101. I’m so tired. I _______ for a week.",
+    "question": "I’m so tired. I _______ for a week.",
     "choices": [
       "A) could sleep",
       "B) could have slept",
@@ -1212,7 +1212,7 @@
     ]
   },
   {
-    "question": "Вопрос 102. I was so tired yesterday. I ________ for a week.",
+    "question": "I was so tired yesterday. I ________ for a week.",
     "choices": [
       "A) could sleep",
       "B) could have slept",
@@ -1224,7 +1224,7 @@
     ]
   },
   {
-    "question": "Вопрос 103. I’m feeling sick. I ________ so much chocolate.",
+    "question": "I’m feeling sick. I ________ so much chocolate.",
     "choices": [
       "A) shouldn’t eat",
       "B) should eat",
@@ -1236,7 +1236,7 @@
     ]
   },
   {
-    "question": "Вопрос 104. You look tired. You _______ to bed now.",
+    "question": "You look tired. You _______ to bed now.",
     "choices": [
       "A) should go",
       "B) should have gone",
@@ -1248,7 +1248,7 @@
     ]
   },
   {
-    "question": "Вопрос 105. We haven’t got much time. We ______ hurry.",
+    "question": "We haven’t got much time. We ______ hurry.",
     "choices": [
       "A) needn’t",
       "B) may",
@@ -1260,7 +1260,7 @@
     ]
   },
   {
-    "question": "Вопрос 106. We’ve got plenty of time. We _______ hurry.",
+    "question": "We’ve got plenty of time. We _______ hurry.",
     "choices": [
       "A) needn’t",
       "B) must",
@@ -1272,7 +1272,7 @@
     ]
   },
   {
-    "question": "Вопрос 107. She’s a really nice person. You _______ meet her.",
+    "question": "She’s a really nice person. You _______ meet her.",
     "choices": [
       "A) have to",
       "B) must",
@@ -1284,7 +1284,7 @@
     ]
   },
   {
-    "question": "Вопрос 108. My eyesight isn’t very good. I _______ wear glasses for reading.",
+    "question": "My eyesight isn’t very good. I _______ wear glasses for reading.",
     "choices": [
       "A) can",
       "B) may",
@@ -1296,7 +1296,7 @@
     ]
   },
   {
-    "question": "Вопрос 109. Shortcuts _______ on the desktop, and you can click them to get to a program quickly.",
+    "question": "Shortcuts _______ on the desktop, and you can click them to get to a program quickly.",
     "choices": [
       "A) place",
       "B) is placed",
@@ -1308,7 +1308,7 @@
     ]
   },
   {
-    "question": "Вопрос 110. Databases and spreadsheets __________ by employees incorrectly.",
+    "question": "Databases and spreadsheets __________ by employees incorrectly.",
     "choices": [
       "A) often use",
       "B) are often used",
@@ -1320,7 +1320,7 @@
     ]
   },
   {
-    "question": "Вопрос 111. An attachment is a file that _______ with an email.",
+    "question": "An attachment is a file that _______ with an email.",
     "choices": [
       "A) is sent",
       "B) is send",
@@ -1332,7 +1332,7 @@
     ]
   },
   {
-    "question": "Вопрос 112. RAM is memory that __________.",
+    "question": "RAM is memory that __________.",
     "choices": [
       "A) can be quickly access",
       "B) can quickly access",
@@ -1344,7 +1344,7 @@
     ]
   },
   {
-    "question": "Вопрос 113. A printer is a device that _______ by a computer to transfer ink onto paper.",
+    "question": "A printer is a device that _______ by a computer to transfer ink onto paper.",
     "choices": [
       "A) uses",
       "B) are used",
@@ -1356,7 +1356,7 @@
     ]
   },
   {
-    "question": "Вопрос 114. Layout is the way that items __________ on a document.",
+    "question": "Layout is the way that items __________ on a document.",
     "choices": [
       "A) arranged",
       "B) are arranged",
@@ -1368,7 +1368,7 @@
     ]
   },
   {
-    "question": "Вопрос 115. The battery _________ at the moment.",
+    "question": "The battery _________ at the moment.",
     "choices": [
       "A) is being charged",
       "B) is charging",
@@ -1380,7 +1380,7 @@
     ]
   },
   {
-    "question": "Вопрос 116. The oil __________ now.",
+    "question": "The oil __________ now.",
     "choices": [
       "A) is changing",
       "B) is being change",
@@ -1392,7 +1392,7 @@
     ]
   },
   {
-    "question": "Вопрос 117. The balcony door ________ before the thunderstorm broke out.",
+    "question": "The balcony door ________ before the thunderstorm broke out.",
     "choices": [
       "A) hadn’t closed",
       "B) didn’t close",
@@ -1404,7 +1404,7 @@
     ]
   },
   {
-    "question": "Вопрос 118. They had repaired the TV set but the player _______ by the New Year.",
+    "question": "They had repaired the TV set but the player _______ by the New Year.",
     "choices": [
       "A) hadn’t repaired",
       "B) hadn’t been repaired",
@@ -1416,7 +1416,7 @@
     ]
   },
   {
-    "question": "Вопрос 119. The hardware devices attached to the computer _________ peripheral equipment.",
+    "question": "The hardware devices attached to the computer _________ peripheral equipment.",
     "choices": [
       "A) is called",
       "B) were called",
@@ -1428,7 +1428,7 @@
     ]
   },
   {
-    "question": "Вопрос 120. Software __________ into two categories: System Software and Application Software.",
+    "question": "Software __________ into two categories: System Software and Application Software.",
     "choices": [
       "A) can be classified",
       "B) can classify",
@@ -1440,7 +1440,7 @@
     ]
   },
   {
-    "question": "Вопрос 121. It is a group of disk drives that are connected and used as a single unit.",
+    "question": "It is a group of disk drives that are connected and used as a single unit.",
     "choices": [
       "A) USB flash drive",
       "B) zip drive",
@@ -1452,7 +1452,7 @@
     ]
   },
   {
-    "question": "Вопрос 122. It is a flexible magnetic storage disk encased in a square plastic shell that is used to transfer data.",
+    "question": "It is a flexible magnetic storage disk encased in a square plastic shell that is used to transfer data.",
     "choices": [
       "A) USB flash drive",
       "B) zip drive",
@@ -1464,7 +1464,7 @@
     ]
   },
   {
-    "question": "Вопрос 123. It is a portable flash memory system that uses a USB interface to connect to a computer and transfer information.",
+    "question": "It is a portable flash memory system that uses a USB interface to connect to a computer and transfer information.",
     "choices": [
       "A) USB flash drive",
       "B) zip drive",
@@ -1476,7 +1476,7 @@
     ]
   },
   {
-    "question": "Вопрос 124. It is a removable disk storage system that is typically used to transfer data.",
+    "question": "It is a removable disk storage system that is typically used to transfer data.",
     "choices": [
       "A) USB flash drive",
       "B) zip drive",
@@ -1488,7 +1488,7 @@
     ]
   },
   {
-    "question": "Вопрос 125. Using ________ blurs a photo’s detail.",
+    "question": "Using ________ blurs a photo’s detail.",
     "choices": [
       "A) digital zoom",
       "B) optical zoom",
@@ -1500,7 +1500,7 @@
     ]
   },
   {
-    "question": "Вопрос 126. A thicker lens will increase your camera’s _________.",
+    "question": "A thicker lens will increase your camera’s _________.",
     "choices": [
       "A) digital zoom",
       "B) optical zoom",
@@ -1512,7 +1512,7 @@
     ]
   },
   {
-    "question": "Вопрос 127. Did you _________ the file yet?",
+    "question": "Did you _________ the file yet?",
     "choices": [
       "A) digital zoom",
       "B) optical zoom",
@@ -1524,7 +1524,7 @@
     ]
   },
   {
-    "question": "Вопрос 128. Computers _________ when too many programs are open.",
+    "question": "Computers _________ when too many programs are open.",
     "choices": [
       "A) digital zoom",
       "B) optical zoom",
@@ -1536,7 +1536,7 @@
     ]
   },
   {
-    "question": "Вопрос 129. Every day Johnny ___ to a street corner and _____ for the school bus.",
+    "question": "Every day Johnny ___ to a street corner and _____ for the school bus.",
     "choices": [
       "A) walks…waits",
       "B) is walking…waits",
@@ -1548,7 +1548,7 @@
     ]
   },
   {
-    "question": "Вопрос 130. Ann _____ like her friend’s dog; she thinks hers is better.",
+    "question": "Ann _____ like her friend’s dog; she thinks hers is better.",
     "choices": [
       "A) does",
       "B) don't",
@@ -1560,7 +1560,7 @@
     ]
   },
   {
-    "question": "Вопрос 131. Kate is a vegetarian, she ______ meat.",
+    "question": "Kate is a vegetarian, she ______ meat.",
     "choices": [
       "A) isn’t eating",
       "B) hasn’t been eating",
@@ -1572,7 +1572,7 @@
     ]
   },
   {
-    "question": "Вопрос 132. _____ you believe that Nick will go to London next month?",
+    "question": "_____ you believe that Nick will go to London next month?",
     "choices": [
       "A) Are",
       "B) Do",
@@ -1584,7 +1584,7 @@
     ]
   },
   {
-    "question": "Вопрос 133. My sister _____ some new clothes last week.",
+    "question": "My sister _____ some new clothes last week.",
     "choices": [
       "A) had bought",
       "B) bought",
@@ -1596,7 +1596,7 @@
     ]
   },
   {
-    "question": "Вопрос 134. When ______ from his business trip?",
+    "question": "When ______ from his business trip?",
     "choices": [
       "A) has he returned",
       "B) did he return",
@@ -1608,7 +1608,7 @@
     ]
   },
   {
-    "question": "Вопрос 135. I _______ to Mr. Lloyds yesterday.",
+    "question": "I _______ to Mr. Lloyds yesterday.",
     "choices": [
       "A) speak",
       "B) spoke",
@@ -1620,7 +1620,7 @@
     ]
   },
   {
-    "question": "Вопрос 136. The room was empty. There _______ nobody.",
+    "question": "The room was empty. There _______ nobody.",
     "choices": [
       "A) were",
       "B) was",
@@ -1632,7 +1632,7 @@
     ]
   },
   {
-    "question": "Вопрос 137. Her son ______ a computer soon. His father has given money for it.",
+    "question": "Her son ______ a computer soon. His father has given money for it.",
     "choices": [
       "A) have",
       "B) will have",
@@ -1644,7 +1644,7 @@
     ]
   },
   {
-    "question": "Вопрос 138. ______ people work better if they are given complete freedom and responsibility?",
+    "question": "______ people work better if they are given complete freedom and responsibility?",
     "choices": [
       "A) Will",
       "B) Were",
@@ -1656,7 +1656,7 @@
     ]
   },
   {
-    "question": "Вопрос 139. Who ___ Phil with his homework tomorrow?",
+    "question": "Who ___ Phil with his homework tomorrow?",
     "choices": [
       "A) will help",
       "B) helps",
@@ -1668,7 +1668,7 @@
     ]
   },
   {
-    "question": "Вопрос 140. Boris ______ a new CPU in two days.",
+    "question": "Boris ______ a new CPU in two days.",
     "choices": [
       "A) buy",
       "B) buys",
@@ -1680,7 +1680,7 @@
     ]
   },
   {
-    "question": "Вопрос 141. The computer has a ________ of 64 bits.",
+    "question": "The computer has a ________ of 64 bits.",
     "choices": [
       "A) bus speed",
       "B) MB",
@@ -1692,7 +1692,7 @@
     ]
   },
   {
-    "question": "Вопрос 142. The computer’s CPU has a__________ of 800 MHz.",
+    "question": "The computer’s CPU has a__________ of 800 MHz.",
     "choices": [
       "A) bus speed",
       "B) MB",
@@ -1704,7 +1704,7 @@
     ]
   },
   {
-    "question": "Вопрос 143. The computer comes with 900 _________ of RAM.",
+    "question": "The computer comes with 900 _________ of RAM.",
     "choices": [
       "A) bus speed",
       "B) MB",
@@ -1716,7 +1716,7 @@
     ]
   },
   {
-    "question": "Вопрос 144. Install additional ________ into the motherboard.",
+    "question": "Install additional ________ into the motherboard.",
     "choices": [
       "A) bus speed",
       "B) MB",
@@ -1728,7 +1728,7 @@
     ]
   },
   {
-    "question": "Вопрос 145. It is a programming language that is used to program operating systems.",
+    "question": "It is a programming language that is used to program operating systems.",
     "choices": [
       "A) Assembler",
       "B) C",
@@ -1740,7 +1740,7 @@
     ]
   },
   {
-    "question": "Вопрос 146. It is a programming language that adds object-oriented programming capabilities to C.",
+    "question": "It is a programming language that adds object-oriented programming capabilities to C.",
     "choices": [
       "A) Assembler",
       "B) C",
@@ -1752,7 +1752,7 @@
     ]
   },
   {
-    "question": "Вопрос 147. It is a low level programming language that translates between computer programs.",
+    "question": "It is a low level programming language that translates between computer programs.",
     "choices": [
       "A) Assembler",
       "B) C",
@@ -1764,7 +1764,7 @@
     ]
   },
   {
-    "question": "Вопрос 148. It is an object-oriented programming language.",
+    "question": "It is an object-oriented programming language.",
     "choices": [
       "A) Assembler",
       "B) C",
@@ -1776,7 +1776,7 @@
     ]
   },
   {
-    "question": "Вопрос 149. This coffee shop has a(n) _________ so customers can go online.",
+    "question": "This coffee shop has a(n) _________ so customers can go online.",
     "choices": [
       "A) antivirus software",
       "B) ISP",
@@ -1788,7 +1788,7 @@
     ]
   },
   {
-    "question": "Вопрос 150. Contact your _______ to get in touch with tech support.",
+    "question": "Contact your _______ to get in touch with tech support.",
     "choices": [
       "A) antivirus software",
       "B) ISP",
@@ -1800,7 +1800,7 @@
     ]
   },
   {
-    "question": "Вопрос 151. You need a(n) _________ to get a Wi-Fi network.",
+    "question": "You need a(n) _________ to get a Wi-Fi network.",
     "choices": [
       "A) antivirus software",
       "B) ISP",
@@ -1812,7 +1812,7 @@
     ]
   },
   {
-    "question": "Вопрос 152. Using _________ protects your computer.",
+    "question": "Using _________ protects your computer.",
     "choices": [
       "A) antivirus software",
       "B) ISP",
@@ -1824,7 +1824,7 @@
     ]
   },
   {
-    "question": "Вопрос 153. A feature of some cell phones that lets you dial a number by voice instead of by hand.",
+    "question": "A feature of some cell phones that lets you dial a number by voice instead of by hand.",
     "choices": [
       "A) voice activation",
       "B) voicemail",
@@ -1836,7 +1836,7 @@
     ]
   },
   {
-    "question": "Вопрос 154. A feature that lets you listen to or leave an electronic spoken message on a cell phone.",
+    "question": "A feature that lets you listen to or leave an electronic spoken message on a cell phone.",
     "choices": [
       "A) voice activation",
       "B) voicemail",
@@ -1848,7 +1848,7 @@
     ]
   },
   {
-    "question": "Вопрос 155. A feature of some cell phones that tells you the name and the number of person calling you.",
+    "question": "A feature of some cell phones that tells you the name and the number of person calling you.",
     "choices": [
       "A) voice activation",
       "B) voicemail",
@@ -1860,7 +1860,7 @@
     ]
   },
   {
-    "question": "Вопрос 156. A feature of some cell phones which alerts you that someone is calling while you are on the line with someone else.",
+    "question": "A feature of some cell phones which alerts you that someone is calling while you are on the line with someone else.",
     "choices": [
       "A) voice activation",
       "B) voicemail",
@@ -1872,7 +1872,7 @@
     ]
   },
   {
-    "question": "Вопрос 157. Tom can ___ tennis well but he wasn't able ___ a game yesterday because he was ill.",
+    "question": "Tom can ___ tennis well but he wasn't able ___ a game yesterday because he was ill.",
     "choices": [
       "A) play, to play",
       "B) to play, to play",
@@ -1884,7 +1884,7 @@
     ]
   },
   {
-    "question": "Вопрос 158. It's high time for you __ working.",
+    "question": "It's high time for you __ working.",
     "choices": [
       "A) to start",
       "B) start",
@@ -1896,7 +1896,7 @@
     ]
   },
   {
-    "question": "Вопрос 159. He promised _______ late.",
+    "question": "He promised _______ late.",
     "choices": [
       "A) not be",
       "B) not to be",
@@ -1908,7 +1908,7 @@
     ]
   },
   {
-    "question": "Вопрос 160. We asked how ______ to the station.",
+    "question": "We asked how ______ to the station.",
     "choices": [
       "A) get",
       "B) getting",
@@ -1920,7 +1920,7 @@
     ]
   },
   {
-    "question": "Вопрос 161. We saw ______ out.",
+    "question": "We saw ______ out.",
     "choices": [
       "A) them go",
       "B) them to go",
@@ -1932,7 +1932,7 @@
     ]
   },
   {
-    "question": "Вопрос 162. I’ve never seen ________.",
+    "question": "I’ve never seen ________.",
     "choices": [
       "A) she dances",
       "B) she to dance",
@@ -1944,7 +1944,7 @@
     ]
   },
   {
-    "question": "Вопрос 163. I didn’t hear ______ in.",
+    "question": "I didn’t hear ______ in.",
     "choices": [
       "A) he comes",
       "B) he to come",
@@ -1956,7 +1956,7 @@
     ]
   },
   {
-    "question": "Вопрос 164. Do you want ______ the router?",
+    "question": "Do you want ______ the router?",
     "choices": [
       "A) me to check",
       "B) I to check",
@@ -1968,7 +1968,7 @@
     ]
   },
   {
-    "question": "Вопрос 165. Известно, что он хороший программист.",
+    "question": "Известно, что он хороший программист.",
     "choices": [
       "A) He knows to be a good programmer.",
       "B) He is known to be a good programmer.",
@@ -1980,7 +1980,7 @@
     ]
   },
   {
-    "question": "Вопрос 166. Говорят, что он закончил университет.",
+    "question": "Говорят, что он закончил университет.",
     "choices": [
       "A) He has graduated from the University.",
       "B) He says to graduate from the University.",
@@ -1992,7 +1992,7 @@
     ]
   },
   {
-    "question": "Вопрос 167. Ожидалось, что гости приедут утром.",
+    "question": "Ожидалось, что гости приедут утром.",
     "choices": [
       "A) The guests were expected to arrive in the morning.",
       "B) They expected to arrive in the morning.",
@@ -2004,7 +2004,7 @@
     ]
   },
   {
-    "question": "Вопрос 168. Казалось, что погода улучшилась.",
+    "question": "Казалось, что погода улучшилась.",
     "choices": [
       "A) The weather is appeared has improved.",
       "B) The weather appeared to improve.",
@@ -2016,7 +2016,7 @@
     ]
   },
   {
-    "question": "Вопрос 169. Stop _________! You are too loud.",
+    "question": "Stop _________! You are too loud.",
     "choices": [
       "A) to talk",
       "B) talk",
@@ -2028,7 +2028,7 @@
     ]
   },
   {
-    "question": "Вопрос 170. I think ______ should be forbidden in the workplace.",
+    "question": "I think ______ should be forbidden in the workplace.",
     "choices": [
       "A) to smoke",
       "B) smoke",
@@ -2040,7 +2040,7 @@
     ]
   },
   {
-    "question": "Вопрос 171. We went _______ last holiday.",
+    "question": "We went _______ last holiday.",
     "choices": [
       "A) to hike",
       "B) hiking",
@@ -2052,7 +2052,7 @@
     ]
   },
   {
-    "question": "Вопрос 172. He enjoys ________ to music.",
+    "question": "He enjoys ________ to music.",
     "choices": [
       "A) to listen",
       "B) listening",
@@ -2064,7 +2064,7 @@
     ]
   },
   {
-    "question": "Вопрос 173. All of Joe’s contacts are saved on his _________.",
+    "question": "All of Joe’s contacts are saved on his _________.",
     "choices": [
       "A) barcode",
       "B) data plan",
@@ -2076,7 +2076,7 @@
     ]
   },
   {
-    "question": "Вопрос 174. To track the package you must scan its _________.",
+    "question": "To track the package you must scan its _________.",
     "choices": [
       "A) barcode",
       "B) data plan",
@@ -2088,7 +2088,7 @@
     ]
   },
   {
-    "question": "Вопрос 175. A(n) ___________ allows users to browse the Internet on smartphones.",
+    "question": "A(n) ___________ allows users to browse the Internet on smartphones.",
     "choices": [
       "A) barcode",
       "B) data plan",
@@ -2100,7 +2100,7 @@
     ]
   },
   {
-    "question": "Вопрос 176. Please send a(n) __________ with the receipt attached.",
+    "question": "Please send a(n) __________ with the receipt attached.",
     "choices": [
       "A) barcode",
       "B) data plan",
@@ -2112,7 +2112,7 @@
     ]
   },
   {
-    "question": "Вопрос 177. An object’s location east or west of the Prime Meridian.",
+    "question": "An object’s location east or west of the Prime Meridian.",
     "choices": [
       "A) latitude",
       "B) longitude",
@@ -2124,7 +2124,7 @@
     ]
   },
   {
-    "question": "Вопрос 178. An object’s location north or south of the Equator.",
+    "question": "An object’s location north or south of the Equator.",
     "choices": [
       "A) latitude",
       "B) longitude",
@@ -2136,7 +2136,7 @@
     ]
   },
   {
-    "question": "Вопрос 179. Locations that you can mark or record in your GPS.",
+    "question": "Locations that you can mark or record in your GPS.",
     "choices": [
       "A) latitude",
       "B) longitude",
@@ -2148,7 +2148,7 @@
     ]
   },
   {
-    "question": "Вопрос 180. The act of creating a route to a destination.",
+    "question": "The act of creating a route to a destination.",
     "choices": [
       "A) latitude",
       "B) longitude",
@@ -2160,7 +2160,7 @@
     ]
   },
   {
-    "question": "Вопрос 181. The ________ site helps you meet other professionals.",
+    "question": "The ________ site helps you meet other professionals.",
     "choices": [
       "A) feed",
       "B) MMORPG",
@@ -2172,7 +2172,7 @@
     ]
   },
   {
-    "question": "Вопрос 182. Sarah enjoys ________ and spends all her money on games.",
+    "question": "Sarah enjoys ________ and spends all her money on games.",
     "choices": [
       "A) feed",
       "B) MMORPG",
@@ -2184,7 +2184,7 @@
     ]
   },
   {
-    "question": "Вопрос 183. Shadow of Doubt is a(n) ________ with many players.",
+    "question": "Shadow of Doubt is a(n) ________ with many players.",
     "choices": [
       "A) feed",
       "B) MMORPG",
@@ -2196,7 +2196,7 @@
     ]
   },
   {
-    "question": "Вопрос 184. I receive updates about products through a news ___________.",
+    "question": "I receive updates about products through a news ___________.",
     "choices": [
       "A) feed",
       "B) MMORPG",
@@ -2208,7 +2208,7 @@
     ]
   },
   {
-    "question": "Вопрос 185. _________ he will never agree to this plan is absolutely clear.",
+    "question": "_________ he will never agree to this plan is absolutely clear.",
     "choices": [
       "A) that",
       "B) what",
@@ -2220,7 +2220,7 @@
     ]
   },
   {
-    "question": "Вопрос 186. _________ is elected Prime Minister, lives at 10, Downing Street.",
+    "question": "_________ is elected Prime Minister, lives at 10, Downing Street.",
     "choices": [
       "A) that",
       "B) what",
@@ -2232,7 +2232,7 @@
     ]
   },
   {
-    "question": "Вопрос 187. _________ her mother was, was the question.",
+    "question": "_________ her mother was, was the question.",
     "choices": [
       "A) that",
       "B) what",
@@ -2244,7 +2244,7 @@
     ]
   },
   {
-    "question": "Вопрос 188. _________ was done could not be underdone.",
+    "question": "_________ was done could not be underdone.",
     "choices": [
       "A) that",
       "B) what",
@@ -2256,7 +2256,7 @@
     ]
   },
   {
-    "question": "Вопрос 189. The decision is ________ we have been hoping for.",
+    "question": "The decision is ________ we have been hoping for.",
     "choices": [
       "A) that",
       "B) what",
@@ -2268,7 +2268,7 @@
     ]
   },
   {
-    "question": "Вопрос 190. But his chief trouble was _________ he didn’t know any editor or writer.",
+    "question": "But his chief trouble was _________ he didn’t know any editor or writer.",
     "choices": [
       "A) that",
       "B) what",
@@ -2280,7 +2280,7 @@
     ]
   },
   {
-    "question": "Вопрос 191. Time will show _______ I’m right or wrong.",
+    "question": "Time will show _______ I’m right or wrong.",
     "choices": [
       "A) that",
       "B) what",
@@ -2292,7 +2292,7 @@
     ]
   },
   {
-    "question": "Вопрос 192. I’m always ready to listen to ________ you may say.",
+    "question": "I’m always ready to listen to ________ you may say.",
     "choices": [
       "A) that",
       "B) what",
@@ -2304,7 +2304,7 @@
     ]
   },
   {
-    "question": "Вопрос 193. The man _______ wants to buy my house is your friend.",
+    "question": "The man _______ wants to buy my house is your friend.",
     "choices": [
       "A) who",
       "B) that",
@@ -2316,7 +2316,7 @@
     ]
   },
   {
-    "question": "Вопрос 194. The letter ________ arrived this morning was wrongly addressed.",
+    "question": "The letter ________ arrived this morning was wrongly addressed.",
     "choices": [
       "A) who",
       "B) that",
@@ -2328,7 +2328,7 @@
     ]
   },
   {
-    "question": "Вопрос 195. We visited the town ______ I was born.",
+    "question": "We visited the town ______ I was born.",
     "choices": [
       "a) who",
       "b) that",
@@ -2340,7 +2340,7 @@
     ]
   },
   {
-    "question": "Вопрос 196. There must be a reason ________ you said that.",
+    "question": "There must be a reason ________ you said that.",
     "choices": [
       "a) who",
       "b) that",
@@ -2352,7 +2352,7 @@
     ]
   },
   {
-    "question": "Вопрос 197. I have drawn a diagram _______ my explanation will be clear.",
+    "question": "I have drawn a diagram _______ my explanation will be clear.",
     "choices": [
       "a) so that",
       "b) as if",
@@ -2364,7 +2364,7 @@
     ]
   },
   {
-    "question": "Вопрос 198. She acts _______ she owns the place.",
+    "question": "She acts _______ she owns the place.",
     "choices": [
       "a) so that",
       "b) as if",
@@ -2376,7 +2376,7 @@
     ]
   },
   {
-    "question": "Вопрос 199. ______ I had no money with me, I didn’t pay him.",
+    "question": "______ I had no money with me, I didn’t pay him.",
     "choices": [
       "a) so that",
       "b) as if",
@@ -2388,7 +2388,7 @@
     ]
   },
   {
-    "question": "Вопрос 200. They did it _______ I had never seen before.",
+    "question": "They did it _______ I had never seen before.",
     "choices": [
       "a) so that",
       "b) as if",
@@ -2400,7 +2400,7 @@
     ]
   },
   {
-    "question": "Вопрос 201. The scientific study of robots and their structure and movement.",
+    "question": "The scientific study of robots and their structure and movement.",
     "choices": [
       "a) robotics",
       "b) end-effector",
@@ -2412,7 +2412,7 @@
     ]
   },
   {
-    "question": "Вопрос 202. The hand or tool at the end of a robot’s manipulator.",
+    "question": "The hand or tool at the end of a robot’s manipulator.",
     "choices": [
       "a) robotics",
       "b) end-effector",
@@ -2424,7 +2424,7 @@
     ]
   },
   {
-    "question": "Вопрос 203. The arm of a robot.",
+    "question": "The arm of a robot.",
     "choices": [
       "a) robotics",
       "b) end-effector",
@@ -2436,7 +2436,7 @@
     ]
   },
   {
-    "question": "Вопрос 204. A piece of equipment that makes a robot move.",
+    "question": "A piece of equipment that makes a robot move.",
     "choices": [
       "a) robotics",
       "b) end-effector",
@@ -2448,7 +2448,7 @@
     ]
   },
   {
-    "question": "Вопрос 205. Books or magazines produced by a publishing company.",
+    "question": "Books or magazines produced by a publishing company.",
     "choices": [
       "a) PDF reader",
       "b) offline",
@@ -2460,7 +2460,7 @@
     ]
   },
   {
-    "question": "Вопрос 206. A program that opens text documents.",
+    "question": "A program that opens text documents.",
     "choices": [
       "a) PDF reader",
       "b) offline",
@@ -2472,7 +2472,7 @@
     ]
   },
   {
-    "question": "Вопрос 207. Being available for use even when not connected to the Internet.",
+    "question": "Being available for use even when not connected to the Internet.",
     "choices": [
       "a) PDF reader",
       "b) offline",
@@ -2484,7 +2484,7 @@
     ]
   },
   {
-    "question": "Вопрос 208. The software or hardware that is needed to run a program.",
+    "question": "The software or hardware that is needed to run a program.",
     "choices": [
       "a) PDF reader",
       "b) offline",
@@ -2496,7 +2496,7 @@
     ]
   },
   {
-    "question": "Вопрос 209. A library server program that allows remote users to access the library’s electronic materials.",
+    "question": "A library server program that allows remote users to access the library’s electronic materials.",
     "choices": [
       "a) EZ proxy",
       "b) VPN",
@@ -2508,7 +2508,7 @@
     ]
   },
   {
-    "question": "Вопрос 210. A way to encrypt a connection using when you use remote access.",
+    "question": "A way to encrypt a connection using when you use remote access.",
     "choices": [
       "a) EZ proxy",
       "b) VPN",
@@ -2520,7 +2520,7 @@
     ]
   },
   {
-    "question": "Вопрос 211. The agreement to use something, often requiring a fee.",
+    "question": "The agreement to use something, often requiring a fee.",
     "choices": [
       "a) EZ proxy",
       "b) VPN",
@@ -2532,7 +2532,7 @@
     ]
   },
   {
-    "question": "Вопрос 212. The ability to use online library resources from outside the library.",
+    "question": "The ability to use online library resources from outside the library.",
     "choices": [
       "a) EZ proxy",
       "b) VPN",
@@ -2544,7 +2544,7 @@
     ]
   },
   {
-    "question": "Вопрос 213. The process of classifying objects by examining their visual appearance.",
+    "question": "The process of classifying objects by examining their visual appearance.",
     "choices": [
       "a) pattern recognition",
       "b) computer vision",
@@ -2556,7 +2556,7 @@
     ]
   },
   {
-    "question": "Вопрос 214. The field and technology of making computers that have the ability to see.",
+    "question": "The field and technology of making computers that have the ability to see.",
     "choices": [
       "a) pattern recognition",
       "b) computer vision",
@@ -2568,7 +2568,7 @@
     ]
   },
   {
-    "question": "Вопрос 215. The state of being aware of oneself and one’s actions.",
+    "question": "The state of being aware of oneself and one’s actions.",
     "choices": [
       "a) pattern recognition",
       "b) computer vision",
@@ -2580,7 +2580,7 @@
     ]
   },
   {
-    "question": "Вопрос 216. A rule or set of rules that provides steps to take or questions to ask in order to solve a problem.",
+    "question": "A rule or set of rules that provides steps to take or questions to ask in order to solve a problem.",
     "choices": [
       "a) pattern recognition",
       "b) computer vision",
@@ -2592,7 +2592,7 @@
     ]
   },
   {
-    "question": "Вопрос 217. If it _________ like rain, we _________at home.",
+    "question": "If it _________ like rain, we _________at home.",
     "choices": [
       "a) look / will stay",
       "b) looks / will stay",
@@ -2604,7 +2604,7 @@
     ]
   },
   {
-    "question": "Вопрос 218. If I ________ you, I __________ there myself.",
+    "question": "If I ________ you, I __________ there myself.",
     "choices": [
       "a) was / will go",
       "b) were / will go",
@@ -2616,7 +2616,7 @@
     ]
   },
   {
-    "question": "Вопрос 219. If it ________, I _________.",
+    "question": "If it ________, I _________.",
     "choices": [
       "a) were not raining / could go out",
       "b) was not raining / can go out",
@@ -2628,7 +2628,7 @@
     ]
   },
   {
-    "question": "Вопрос 220. If he _________ on Friday, he ________ to go with us.",
+    "question": "If he _________ on Friday, he ________ to go with us.",
     "choices": [
       "a) is working / isn’t able",
       "b) will be working / won’t be able",
@@ -2640,7 +2640,7 @@
     ]
   },
   {
-    "question": "Вопрос 221. In case I ________ her at home, I ________ her a note.",
+    "question": "In case I ________ her at home, I ________ her a note.",
     "choices": [
       "a) won’t find / will leave",
       "b) don’t find / will leave",
@@ -2652,7 +2652,7 @@
     ]
   },
   {
-    "question": "Вопрос 222. If you knew him better, you __________ so.",
+    "question": "If you knew him better, you __________ so.",
     "choices": [
       "a) won’t think",
       "b) don’t think",
@@ -2664,7 +2664,7 @@
     ]
   },
   {
-    "question": "Вопрос 223. If we don’t hurry, we ______ late.",
+    "question": "If we don’t hurry, we ______ late.",
     "choices": [
       "a) are",
       "b) were",
@@ -2676,7 +2676,7 @@
     ]
   },
   {
-    "question": "Вопрос 224. If his English were good, he __________ English books in the original.",
+    "question": "If his English were good, he __________ English books in the original.",
     "choices": [
       "a) reads",
       "b) will read",
@@ -2688,7 +2688,7 @@
     ]
   },
   {
-    "question": "Вопрос 225. If it hadn’t been so hot last summer, we __________ to the South.",
+    "question": "If it hadn’t been so hot last summer, we __________ to the South.",
     "choices": [
       "a) would have gone",
       "b) would go",
@@ -2700,7 +2700,7 @@
     ]
   },
   {
-    "question": "Вопрос 226. If he had the money, he _______ a car.",
+    "question": "If he had the money, he _______ a car.",
     "choices": [
       "a) will buy",
       "b) would buy",
@@ -2712,7 +2712,7 @@
     ]
   },
   {
-    "question": "Вопрос 227. The view was wonderful. If I’d had a camera, I ____________some photographs.",
+    "question": "The view was wonderful. If I’d had a camera, I ____________some photographs.",
     "choices": [
       "a) will take",
       "b) took",
@@ -2724,7 +2724,7 @@
     ]
   },
   {
-    "question": "Вопрос 228. If I had seen you, I ____________ hello.",
+    "question": "If I had seen you, I ____________ hello.",
     "choices": [
       "a) would have said",
       "b) will say",
@@ -2736,7 +2736,7 @@
     ]
   },
   {
-    "question": "Вопрос 229. Do you ever wish you ________?",
+    "question": "Do you ever wish you ________?",
     "choices": [
       "a) can fly",
       "b) could fly",
@@ -2748,7 +2748,7 @@
     ]
   },
   {
-    "question": "Вопрос 230. It’s very crowded here. I wish there __________ so many people.",
+    "question": "It’s very crowded here. I wish there __________ so many people.",
     "choices": [
       "a) wasn’t",
       "b) weren’t",
@@ -2760,7 +2760,7 @@
     ]
   },
   {
-    "question": "Вопрос 231. I feel sick. I wish I __________ so much cake. (I ate too much cake)",
+    "question": "I feel sick. I wish I __________ so much cake. (I ate too much cake)",
     "choices": [
       "a) hadn’t eaten",
       "b) didn’t eat",
@@ -2772,7 +2772,7 @@
     ]
   },
   {
-    "question": "Вопрос 232. Do you wish you ________ science instead of languages. (you didn’t study science)",
+    "question": "Do you wish you ________ science instead of languages. (you didn’t study science)",
     "choices": [
       "a) studied",
       "b) will study",
@@ -2784,7 +2784,7 @@
     ]
   },
   {
-    "question": "Вопрос 233. It ________ cheaper if we _______ by bus.",
+    "question": "It ________ cheaper if we _______ by bus.",
     "choices": [
       "a) is / will go",
       "b) will be / go",
@@ -2796,7 +2796,7 @@
     ]
   },
   {
-    "question": "Вопрос 234. If you _________ the exam you __________ a certificate.",
+    "question": "If you _________ the exam you __________ a certificate.",
     "choices": [
       "a) pass / will get",
       "b) will pass / will get",
@@ -2808,7 +2808,7 @@
     ]
   },
   {
-    "question": "Вопрос 235. Jane likes living in a city. She ________ happy if she lived in the country.",
+    "question": "Jane likes living in a city. She ________ happy if she lived in the country.",
     "choices": [
       "a) isn’t",
       "b) won’t be",
@@ -2820,7 +2820,7 @@
     ]
   },
   {
-    "question": "Вопрос 236. What would you do if you _________ a lot of money?",
+    "question": "What would you do if you _________ a lot of money?",
     "choices": [
       "a) win",
       "b) won",
@@ -2832,7 +2832,7 @@
     ]
   },
   {
-    "question": "Вопрос 237. Online banking offers _________ to monitor __________.",
+    "question": "Online banking offers _________ to monitor __________.",
     "choices": [
       "a) PINs / identity theft",
       "b) account alerts / bill pay",
@@ -2844,7 +2844,7 @@
     ]
   },
   {
-    "question": "Вопрос 238. Online banks have a(n) _______ and a(n) _______ to secure transactions.",
+    "question": "Online banks have a(n) _______ and a(n) _______ to secure transactions.",
     "choices": [
       "a) SSL connection / site key",
       "b) PIN, electronic statements",
@@ -2856,7 +2856,7 @@
     ]
   },
   {
-    "question": "Вопрос 239. To protect members from fraud, online banks use ______ and ______.",
+    "question": "To protect members from fraud, online banks use ______ and ______.",
     "choices": [
       "a) site keys / account activity",
       "b) lockouts / account alerts",
@@ -2868,7 +2868,7 @@
     ]
   },
   {
-    "question": "Вопрос 240. Online banks protect you from ________ and __________.",
+    "question": "Online banks protect you from ________ and __________.",
     "choices": [
       "a) PINs / electronic funds transfer",
       "b) SSL connection / site key",
@@ -2880,7 +2880,7 @@
     ]
   },
   {
-    "question": "Вопрос 241. The company that produces Macs and other computing products.",
+    "question": "The company that produces Macs and other computing products.",
     "choices": [
       "a) Apple",
       "b) Windows",
@@ -2892,7 +2892,7 @@
     ]
   },
   {
-    "question": "Вопрос 242. The company that produces the Windows operating system among other products.",
+    "question": "The company that produces the Windows operating system among other products.",
     "choices": [
       "a) Apple",
       "b) Windows",
@@ -2904,7 +2904,7 @@
     ]
   },
   {
-    "question": "Вопрос 243. It is an operating system from Apple for Mac computers.",
+    "question": "It is an operating system from Apple for Mac computers.",
     "choices": [
       "a) Apple",
       "b) Windows",
@@ -2916,7 +2916,7 @@
     ]
   },
   {
-    "question": "Вопрос 244. It’s an operating system created by Microsoft that is used on many PCs.",
+    "question": "It’s an operating system created by Microsoft that is used on many PCs.",
     "choices": [
       "a) Apple",
       "b) Windows",
@@ -2928,7 +2928,7 @@
     ]
   },
   {
-    "question": "Вопрос 245. You have to enter a _________ to make the system do anything.",
+    "question": "You have to enter a _________ to make the system do anything.",
     "choices": [
       "a) Microsoft Office",
       "b) TCP / IP protocol",
@@ -2940,7 +2940,7 @@
     ]
   },
   {
-    "question": "Вопрос 246. This program has a __________, so anyone can use it.",
+    "question": "This program has a __________, so anyone can use it.",
     "choices": [
       "a) Microsoft Office",
       "b) TCP / IP protocol",
@@ -2952,7 +2952,7 @@
     ]
   },
   {
-    "question": "Вопрос 247. ______ has an excellent word processing program.",
+    "question": "______ has an excellent word processing program.",
     "choices": [
       "a) Microsoft Office",
       "b) TCP / IP protocol",
@@ -2964,7 +2964,7 @@
     ]
   },
   {
-    "question": "Вопрос 248. You need to reconfigure the computer’s __________ to get online.",
+    "question": "You need to reconfigure the computer’s __________ to get online.",
     "choices": [
       "a) Microsoft Office",
       "b) TCP / IP protocol",
@@ -2976,7 +2976,7 @@
     ]
   },
   {
-    "question": "Вопрос 249. There is no doubt that people of our information-dependent society ________ computer-literate.",
+    "question": "There is no doubt that people of our information-dependent society ________ computer-literate.",
     "choices": [
       "a) may be",
       "b) can be",
@@ -2988,7 +2988,7 @@
     ]
   },
   {
-    "question": "Вопрос 250. Thanks to the Internet, people _______ communicate 24/7!",
+    "question": "Thanks to the Internet, people _______ communicate 24/7!",
     "choices": [
       "a) can",
       "b) may",
@@ -3000,7 +3000,7 @@
     ]
   },
   {
-    "question": "Вопрос 251. Zhenya spoke to Lena yesterday. They _______ talk again today.",
+    "question": "Zhenya spoke to Lena yesterday. They _______ talk again today.",
     "choices": [
       "a) mustn’t",
       "b) cannot",
@@ -3012,7 +3012,7 @@
     ]
   },
   {
-    "question": "Вопрос 252. It’s nearly 1pm! You ________ be late.",
+    "question": "It’s nearly 1pm! You ________ be late.",
     "choices": [
       "a) needn’t",
       "b) mustn’t",
@@ -3024,7 +3024,7 @@
     ]
   },
   {
-    "question": "Вопрос 253. _______ the coat on, she started to the door.",
+    "question": "_______ the coat on, she started to the door.",
     "choices": [
       "a) putting",
       "b) put",
@@ -3036,7 +3036,7 @@
     ]
   },
   {
-    "question": "Вопрос 254. The ________ coffee smelt delicious.",
+    "question": "The ________ coffee smelt delicious.",
     "choices": [
       "a) roasting",
       "b) roasted",
@@ -3048,7 +3048,7 @@
     ]
   },
   {
-    "question": "Вопрос 255. I know the man entering the room.",
+    "question": "I know the man entering the room.",
     "choices": [
       "a) войдя",
       "b) входящего",
@@ -3060,7 +3060,7 @@
     ]
   },
   {
-    "question": "Вопрос 256. Having finished the essay he stood up to make up some coffee.",
+    "question": "Having finished the essay he stood up to make up some coffee.",
     "choices": [
       "a) заканчивая",
       "b) законченный",
@@ -3072,7 +3072,7 @@
     ]
   },
   {
-    "question": "Вопрос 257. ______ is the use of a computer to design things such as machines or buildings.",
+    "question": "______ is the use of a computer to design things such as machines or buildings.",
     "choices": [
       "a) CAD",
       "b) CBT",
@@ -3084,7 +3084,7 @@
     ]
   },
   {
-    "question": "Вопрос 258. ______ is the use of a computer to train employees.",
+    "question": "______ is the use of a computer to train employees.",
     "choices": [
       "a) CAD",
       "b) CBT",
@@ -3096,7 +3096,7 @@
     ]
   },
   {
-    "question": "Вопрос 259. It is a list of common questions with their answers.",
+    "question": "It is a list of common questions with their answers.",
     "choices": [
       "a) CAD",
       "b) CBT",
@@ -3108,7 +3108,7 @@
     ]
   },
   {
-    "question": "Вопрос 260. It is a storage disc that is read by a laser and can store media files such as videos and images.",
+    "question": "It is a storage disc that is read by a laser and can store media files such as videos and images.",
     "choices": [
       "a) CAD",
       "b) CBT",
@@ -3120,7 +3120,7 @@
     ]
   },
   {
-    "question": "Вопрос 261. Computer science ________ computable processes and structures with the help of computers.",
+    "question": "Computer science ________ computable processes and structures with the help of computers.",
     "choices": [
       "a) studies",
       "b) study",
@@ -3132,7 +3132,7 @@
     ]
   },
   {
-    "question": "Вопрос 262. Three foreign languages ________ in Switzerland.",
+    "question": "Three foreign languages ________ in Switzerland.",
     "choices": [
       "a) speak",
       "b) is spoken",
@@ -3144,7 +3144,7 @@
     ]
   },
   {
-    "question": "Вопрос 263. Many calculators ____________ by engineers.",
+    "question": "Many calculators ____________ by engineers.",
     "choices": [
       "a) was invented",
       "b) were invented",
@@ -3156,7 +3156,7 @@
     ]
   },
   {
-    "question": "Вопрос 264. Examinations _________ in June.",
+    "question": "Examinations _________ in June.",
     "choices": [
       "a) will be taken",
       "b) will take",
@@ -3168,7 +3168,7 @@
     ]
   },
   {
-    "question": "Вопрос 265. It is the combination of multiple GIF files in one advertisement to create animation.",
+    "question": "It is the combination of multiple GIF files in one advertisement to create animation.",
     "choices": [
       "a) commission",
       "b) click tracking",
@@ -3180,7 +3180,7 @@
     ]
   },
   {
-    "question": "Вопрос 266. It is the amount of money charged by a website for hosting advertisements.",
+    "question": "It is the amount of money charged by a website for hosting advertisements.",
     "choices": [
       "a) commission",
       "b) click tracking",
@@ -3192,7 +3192,7 @@
     ]
   },
   {
-    "question": "Вопрос 267. It is the process of counting and keeping track of the number of clicks an advertisement receives.",
+    "question": "It is the process of counting and keeping track of the number of clicks an advertisement receives.",
     "choices": [
       "a) commission",
       "b) click tracking",
@@ -3204,7 +3204,7 @@
     ]
   },
   {
-    "question": "Вопрос 268. It is the process of showing advertisements in geographical areas where they are relevant.",
+    "question": "It is the process of showing advertisements in geographical areas where they are relevant.",
     "choices": [
       "a) commission",
       "b) click tracking",
@@ -3216,7 +3216,7 @@
     ]
   },
   {
-    "question": "Вопрос 269. The car is there now and __________ a lot of attention from Joe and the other mechanics at his shop.",
+    "question": "The car is there now and __________ a lot of attention from Joe and the other mechanics at his shop.",
     "choices": [
       "a) is receiving",
       "b) is received",
@@ -3228,7 +3228,7 @@
     ]
   },
   {
-    "question": "Вопрос 270. The engine ______________.",
+    "question": "The engine ______________.",
     "choices": [
       "a) is tuned",
       "b) is being tuned",
@@ -3240,7 +3240,7 @@
     ]
   },
   {
-    "question": "Вопрос 271. I ________ coffee at the moment.",
+    "question": "I ________ coffee at the moment.",
     "choices": [
       "a) drink",
       "b) am drink",
@@ -3252,7 +3252,7 @@
     ]
   },
   {
-    "question": "Вопрос 272. The battery _______________.",
+    "question": "The battery _______________.",
     "choices": [
       "a) charged",
       "b) is charged",
@@ -3264,7 +3264,7 @@
     ]
   },
   {
-    "question": "Вопрос 273. At last we ________ this difficult problem.",
+    "question": "At last we ________ this difficult problem.",
     "choices": [
       "a) will have solved",
       "b) had solved",
@@ -3276,7 +3276,7 @@
     ]
   },
   {
-    "question": "Вопрос 274. The detective reported that he ________ everywhere for thief without success.",
+    "question": "The detective reported that he ________ everywhere for thief without success.",
     "choices": [
       "a) has looked",
       "b) had been looking",
@@ -3288,7 +3288,7 @@
     ]
   },
   {
-    "question": "Вопрос 275. We ________ this work by six o’clock tomorrow.",
+    "question": "We ________ this work by six o’clock tomorrow.",
     "choices": [
       "a) have done",
       "b) will have done",
@@ -3300,7 +3300,7 @@
     ]
   },
   {
-    "question": "Вопрос 276. They were very tired because they __________ all day.",
+    "question": "They were very tired because they __________ all day.",
     "choices": [
       "a) had travelled",
       "b) have travelled",
@@ -3312,7 +3312,7 @@
     ]
   },
   {
-    "question": "Вопрос 277. Надо было предупредить меня, что вы придете, я бы испекла пирог.",
+    "question": "Надо было предупредить меня, что вы придете, я бы испекла пирог.",
     "choices": [
       "a) must have told",
       "b) should have told",
@@ -3324,7 +3324,7 @@
     ]
   },
   {
-    "question": "Вопрос 278. Напрасно ты послал этот документ по факсу, им необходим оригинал.",
+    "question": "Напрасно ты послал этот документ по факсу, им необходим оригинал.",
     "choices": [
       "a) needn’t have sent",
       "b) shouldn’t have sent",
@@ -3336,7 +3336,7 @@
     ]
   },
   {
-    "question": "Вопрос 279. Зря ты пришел. Лекцию отменили.",
+    "question": "Зря ты пришел. Лекцию отменили.",
     "choices": [
       "a) didn’t have to come",
       "b) needn’t have come",
@@ -3348,7 +3348,7 @@
     ]
   },
   {
-    "question": "Вопрос 280. Тебе не следовало так невежливо разговаривать с ней, она обиделась.",
+    "question": "Тебе не следовало так невежливо разговаривать с ней, она обиделась.",
     "choices": [
       "a) shouldn’t have spoken",
       "b) shouldn’t speak",
@@ -3360,7 +3360,7 @@
     ]
   },
   {
-    "question": "Вопрос 281. To switch from one file to another.",
+    "question": "To switch from one file to another.",
     "choices": [
       "a) automation",
       "b) telecommute",
@@ -3372,7 +3372,7 @@
     ]
   },
   {
-    "question": "Вопрос 282. To work away from an office using technology.",
+    "question": "To work away from an office using technology.",
     "choices": [
       "a) automation",
       "b) telecommute",
@@ -3384,7 +3384,7 @@
     ]
   },
   {
-    "question": "Вопрос 283. The use of machines to perform tasks without human assistance.",
+    "question": "The use of machines to perform tasks without human assistance.",
     "choices": [
       "a) automation",
       "b) telecommute",
@@ -3396,7 +3396,7 @@
     ]
   },
   {
-    "question": "Вопрос 284. The ability to continue functioning after an error.",
+    "question": "The ability to continue functioning after an error.",
     "choices": [
       "a) automation",
       "b) telecommute",
@@ -3408,7 +3408,7 @@
     ]
   },
   {
-    "question": "Вопрос 285. Alice and Mike _________ to the seaside this summer.",
+    "question": "Alice and Mike _________ to the seaside this summer.",
     "choices": [
       "a) went",
       "b) go",
@@ -3420,7 +3420,7 @@
     ]
   },
   {
-    "question": "Вопрос 286. The golf course was the most wonderful they ________ on.",
+    "question": "The golf course was the most wonderful they ________ on.",
     "choices": [
       "a) had ever played",
       "b) have ever played",
@@ -3432,7 +3432,7 @@
     ]
   },
   {
-    "question": "Вопрос 287. I’m sure they _________ back only by the end of August.",
+    "question": "I’m sure they _________ back only by the end of August.",
     "choices": [
       "a) come",
       "b) will come",
@@ -3444,7 +3444,7 @@
     ]
   },
   {
-    "question": "Вопрос 288. I think it is the best vacation they __________.",
+    "question": "I think it is the best vacation they __________.",
     "choices": [
       "a) have taken ever",
       "b) ever have taken",
@@ -3456,7 +3456,7 @@
     ]
   },
   {
-    "question": "Вопрос 289. The process of stealing another person’s personal information and using it for personal gain.",
+    "question": "The process of stealing another person’s personal information and using it for personal gain.",
     "choices": [
       "a) pretexting",
       "b) phishing",
@@ -3468,7 +3468,7 @@
     ]
   },
   {
-    "question": "Вопрос 290. The process wherein thieves trick people into giving away their personal information over the phone.",
+    "question": "The process wherein thieves trick people into giving away their personal information over the phone.",
     "choices": [
       "a) pretexting",
       "b) phishing",
@@ -3480,7 +3480,7 @@
     ]
   },
   {
-    "question": "Вопрос 291. The process wherein thieves trick people into giving away their personal information through email.",
+    "question": "The process wherein thieves trick people into giving away their personal information through email.",
     "choices": [
       "a) pretexting",
       "b) phishing",
@@ -3492,7 +3492,7 @@
     ]
   },
   {
-    "question": "Вопрос 292. The process wherein thieves reroute people to a fake website that appears to be legitimate in order to trick them into giving away their personal information.",
+    "question": "The process wherein thieves reroute people to a fake website that appears to be legitimate in order to trick them into giving away their personal information.",
     "choices": [
       "a) pretexting",
       "b) phishing",
@@ -3504,7 +3504,7 @@
     ]
   },
   {
-    "question": "Вопрос 293. A keylogger ________ your passwords.",
+    "question": "A keylogger ________ your passwords.",
     "choices": [
       "a) will record",
       "b) record",
@@ -3516,7 +3516,7 @@
     ]
   },
   {
-    "question": "Вопрос 294. Without antivirus software, computers ________ to an attack.",
+    "question": "Without antivirus software, computers ________ to an attack.",
     "choices": [
       "a) opens",
       "b) opened",
@@ -3528,7 +3528,7 @@
     ]
   },
   {
-    "question": "Вопрос 295. The man was arrested and went to jail for committing ________.",
+    "question": "The man was arrested and went to jail for committing ________.",
     "choices": [
       "a) cyber",
       "b) worm",
@@ -3540,7 +3540,7 @@
     ]
   },
   {
-    "question": "Вопрос 296. Avoid _______ crime by being safe on your computer.",
+    "question": "Avoid _______ crime by being safe on your computer.",
     "choices": [
       "a) cyber",
       "b) worm",
@@ -3552,7 +3552,7 @@
     ]
   },
   {
-    "question": "Вопрос 297. I heard they ________ for our department for three months.",
+    "question": "I heard they ________ for our department for three months.",
     "choices": [
       "a) worked",
       "b) have worked",
@@ -3564,7 +3564,7 @@
     ]
   },
   {
-    "question": "Вопрос 298. It was obvious that he ________ lonely here, with no relatives or friends.",
+    "question": "It was obvious that he ________ lonely here, with no relatives or friends.",
     "choices": [
       "a) is feeling",
       "b) was feeling",
@@ -3576,7 +3576,7 @@
     ]
   },
   {
-    "question": "Вопрос 299. A week ago Joe thought that he never _____ in love again. But now it happened.",
+    "question": "A week ago Joe thought that he never _____ in love again. But now it happened.",
     "choices": [
       "a) fell",
       "b) would fall",
@@ -3588,7 +3588,7 @@
     ]
   },
   {
-    "question": "Вопрос 300. I felt he ________ what he had told.",
+    "question": "I felt he ________ what he had told.",
     "choices": [
       "a) regrets",
       "b) will regret",
@@ -3600,7 +3600,7 @@
     ]
   },
   {
-    "question": "Вопрос 301. A(n) _______ will record your password.",
+    "question": "A(n) _______ will record your password.",
     "choices": [
       "a) attack",
       "b) firewall",
@@ -3612,7 +3612,7 @@
     ]
   },
   {
-    "question": "Вопрос 302. Without antivirus software, computers are open to a(n) ________.",
+    "question": "Without antivirus software, computers are open to a(n) ________.",
     "choices": [
       "a) attack",
       "b) firewall",
@@ -3624,7 +3624,7 @@
     ]
   },
   {
-    "question": "Вопрос 303. Put up a(n) __________ to keep hackers out of your computer.",
+    "question": "Put up a(n) __________ to keep hackers out of your computer.",
     "choices": [
       "a) attack",
       "b) firewall",
@@ -3636,7 +3636,7 @@
     ]
   },
   {
-    "question": "Вопрос 304. Download the _________ to make the program work correctly.",
+    "question": "Download the _________ to make the program work correctly.",
     "choices": [
       "a) attack",
       "b) firewall",
@@ -3648,7 +3648,7 @@
     ]
   },
   {
-    "question": "Вопрос 305. When antivirus software incorrectly indicates that an infected file is clean.",
+    "question": "When antivirus software incorrectly indicates that an infected file is clean.",
     "choices": [
       "a) false positive",
       "b) false negative",
@@ -3660,7 +3660,7 @@
     ]
   },
   {
-    "question": "Вопрос 306. When antivirus software incorrectly indicates that a clean file has been infected",
+    "question": "When antivirus software incorrectly indicates that a clean file has been infected",
     "choices": [
       "a) false positive",
       "b) false negative",
@@ -3672,7 +3672,7 @@
     ]
   },
   {
-    "question": "Вопрос 307. A type of computer virus that is created to gain total control over a computer system by",
+    "question": "A type of computer virus that is created to gain total control over a computer system by",
     "choices": [
       "a) false positive",
       "b) false negative",
@@ -3684,7 +3684,7 @@
     ]
   },
   {
-    "question": "Вопрос 308. A person who uses computers and the Internet to commit crimes such as identity theft",
+    "question": "A person who uses computers and the Internet to commit crimes such as identity theft",
     "choices": [
       "a) false positive",
       "b) false negative",
@@ -3696,7 +3696,7 @@
     ]
   },
   {
-    "question": "Вопрос 309. If she _________ finished work by 4 o’clock, she will go home.",
+    "question": "If she _________ finished work by 4 o’clock, she will go home.",
     "choices": [
       "a) will",
       "b) is",
@@ -3708,7 +3708,7 @@
     ]
   },
   {
-    "question": "Вопрос 310. If they understood the problem, they _______ find a solution, now.",
+    "question": "If they understood the problem, they _______ find a solution, now.",
     "choices": [
       "a) will",
       "b) would",
@@ -3720,7 +3720,7 @@
     ]
   },
   {
-    "question": "Вопрос 311. If she _______ known the facts, she could have told us what to do.",
+    "question": "If she _______ known the facts, she could have told us what to do.",
     "choices": [
       "a) have",
       "b) will have",
@@ -3732,7 +3732,7 @@
     ]
   },
   {
-    "question": "Вопрос 312. You’d better come by noon tomorrow. If you go by train, you _____ get there earlier.",
+    "question": "You’d better come by noon tomorrow. If you go by train, you _____ get there earlier.",
     "choices": [
       "a) will",
       "b) would",
@@ -3744,7 +3744,7 @@
     ]
   },
   {
-    "question": "Вопрос 313. Thanks to _______ pricing, we’re only billed when we use it.",
+    "question": "Thanks to _______ pricing, we’re only billed when we use it.",
     "choices": [
       "a) pay as you go",
       "b) elasticity",
@@ -3756,7 +3756,7 @@
     ]
   },
   {
-    "question": "Вопрос 314. Cloud computing increases the __________ of our computer systems.",
+    "question": "Cloud computing increases the __________ of our computer systems.",
     "choices": [
       "a) pay as you go",
       "b) elasticity",
@@ -3768,7 +3768,7 @@
     ]
   },
   {
-    "question": "Вопрос 315. Use __________ to avoid installing new programs on each computer.",
+    "question": "Use __________ to avoid installing new programs on each computer.",
     "choices": [
       "a) pay as you go",
       "b) elasticity",
@@ -3780,7 +3780,7 @@
     ]
   },
   {
-    "question": "Вопрос 316. Cloud computing makes ________ of new software much easier.",
+    "question": "Cloud computing makes ________ of new software much easier.",
     "choices": [
       "a) pay as you go",
       "b) elasticity",
@@ -3792,7 +3792,7 @@
     ]
   },
   {
-    "question": "Вопрос 317. A tiny device in a person’s body that releases specific amounts of medicine.",
+    "question": "A tiny device in a person’s body that releases specific amounts of medicine.",
     "choices": [
       "a) implanted microchip",
       "b) micro robotic tweezers",
@@ -3804,7 +3804,7 @@
     ]
   },
   {
-    "question": "Вопрос 318. A very tiny device that allows a doctor to operate in extremely small or delicate areas.",
+    "question": "A very tiny device that allows a doctor to operate in extremely small or delicate areas.",
     "choices": [
       "a) implanted microchip",
       "b) micro robotic tweezers",
@@ -3816,7 +3816,7 @@
     ]
   },
   {
-    "question": "Вопрос 319. A tiny device that holds cells and fluid that a doctor can analyze easily.",
+    "question": "A tiny device that holds cells and fluid that a doctor can analyze easily.",
     "choices": [
       "a) implanted microchip",
       "b) micro robotic tweezers",
@@ -3828,7 +3828,7 @@
     ]
   },
   {
-    "question": "Вопрос 320. A system in which doctors scan medicines and match them to patients.",
+    "question": "A system in which doctors scan medicines and match them to patients.",
     "choices": [
       "a) implanted microchip",
       "b) micro robotic tweezers",
@@ -3840,7 +3840,7 @@
     ]
   },
   {
-    "question": "Вопрос 321. Mrs. Dashkova is reported __________ a new novel now.",
+    "question": "Mrs. Dashkova is reported __________ a new novel now.",
     "choices": [
       "a) to write",
       "b) to be writing",
@@ -3852,7 +3852,7 @@
     ]
   },
   {
-    "question": "Вопрос 322. He is said __________ for his visa for two months, not less.",
+    "question": "He is said __________ for his visa for two months, not less.",
     "choices": [
       "a) to wait",
       "b) to be waiting",
@@ -3864,7 +3864,7 @@
     ]
   },
   {
-    "question": "Вопрос 323. I don’t expect him _________for Germany for good.",
+    "question": "I don’t expect him _________for Germany for good.",
     "choices": [
       "a) to leave",
       "b) to be leaving",
@@ -3876,7 +3876,7 @@
     ]
   },
   {
-    "question": "Вопрос 324. she didn’t seem _________ in gardening.",
+    "question": "she didn’t seem _________ in gardening.",
     "choices": [
       "a) to interest",
       "b) to be interested",
@@ -3888,7 +3888,7 @@
     ]
   },
   {
-    "question": "Вопрос 325. To add a new component or program to a computer or system.",
+    "question": "To add a new component or program to a computer or system.",
     "choices": [
       "a) install",
       "b) troubleshooting",
@@ -3900,7 +3900,7 @@
     ]
   },
   {
-    "question": "Вопрос 326. The process of identifying and fixing technical problems.",
+    "question": "The process of identifying and fixing technical problems.",
     "choices": [
       "a) install",
       "b) troubleshooting",
@@ -3912,7 +3912,7 @@
     ]
   },
   {
-    "question": "Вопрос 327. The process of organizing computer files in an orderly way. This lets you retrieve them easily.",
+    "question": "The process of organizing computer files in an orderly way. This lets you retrieve them easily.",
     "choices": [
       "a) install",
       "b) troubleshooting",
@@ -3924,7 +3924,7 @@
     ]
   },
   {
-    "question": "Вопрос 328. To delete files or data from a computer.",
+    "question": "To delete files or data from a computer.",
     "choices": [
       "a) install",
       "b) troubleshooting",
@@ -3936,7 +3936,7 @@
     ]
   },
   {
-    "question": "Вопрос 329. Someone who builds a website.",
+    "question": "Someone who builds a website.",
     "choices": [
       "a) web developer",
       "b) vendor",
@@ -3948,7 +3948,7 @@
     ]
   },
   {
-    "question": "Вопрос 330. Someone who distributes programs and utilities.",
+    "question": "Someone who distributes programs and utilities.",
     "choices": [
       "a) web developer",
       "b) vendor",
@@ -3960,7 +3960,7 @@
     ]
   },
   {
-    "question": "Вопрос 331. Someone whose job is to manage and maintain a computer system.",
+    "question": "Someone whose job is to manage and maintain a computer system.",
     "choices": [
       "a) web developer",
       "b) vendor",
@@ -3972,7 +3972,7 @@
     ]
   },
   {
-    "question": "Вопрос 332. Someone who writes computer programs.",
+    "question": "Someone who writes computer programs.",
     "choices": [
       "a) web developer",
       "b) vendor",
@@ -3984,7 +3984,7 @@
     ]
   },
   {
-    "question": "Вопрос 333. If she had passed the driving test, I ________ given her my car.",
+    "question": "If she had passed the driving test, I ________ given her my car.",
     "choices": [
       "a) had",
       "b) would",
@@ -3996,7 +3996,7 @@
     ]
   },
   {
-    "question": "Вопрос 334. If I _________ busy, I’ll visit you.",
+    "question": "If I _________ busy, I’ll visit you.",
     "choices": [
       "a) isn’t",
       "b) will be",
@@ -4008,7 +4008,7 @@
     ]
   },
   {
-    "question": "Вопрос 335. If I had left three weeks ago, I _____________ be home now.",
+    "question": "If I had left three weeks ago, I _____________ be home now.",
     "choices": [
       "a) will",
       "b) would have",
@@ -4020,7 +4020,7 @@
     ]
   },
   {
-    "question": "Вопрос 336. If I hadn’t worked hard when I was young I _________ own the firm now.",
+    "question": "If I hadn’t worked hard when I was young I _________ own the firm now.",
     "choices": [
       "a) ------",
       "b) wouldn’t",

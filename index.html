@@ -112,6 +112,8 @@
         .dropdown.open .dropdown-content { display: block; }
         .dropdown-content button { width: 100%; color: black; padding: 12px 16px; border: 0; background: transparent; font: inherit; text-align: left; display: block; cursor: pointer; }
         .dropdown-content button:hover { background-color: #f1f1f1; }
+        .theme-picker .dropdown-content button[aria-pressed="true"] { font-weight: 700; }
+        .theme-picker .classic-mode-setting { border-top: 1px solid #ddd; }
         .dropdown-message { padding: 12px 16px; color: #666; font-size: 14px; }
         .dark-mode .dropdown-content {
             background-color: #182337;
@@ -120,6 +122,7 @@
         }
         .dark-mode .dropdown-content button { color: #e6edf7; }
         .dark-mode .dropdown-content button:hover { background-color: #26364d; }
+        .dark-mode .theme-picker .dropdown-content button[aria-pressed="true"] { background-color: #26364d; }
         .dark-mode .dropdown-message { color: #aab7ca; }
         .incorrect-answer { background-color: #e14c4c; border-radius: 6px; padding: 1px; }
         .correct-answer { background-color: #81C784; border-radius: 6px; padding: 1px; }
@@ -214,6 +217,256 @@
         .btn-remove-img { background-color: #b33; margin-left: 10px; }
         .btn-save { background-color: #2c6e2c; }
         .editor-status { font-size: 13px; margin-top: 8px; color: #2c6e2c; }
+        @font-face {
+            font-family: "Golos";
+            src: url("assets/fonts/golos-cyrillic.woff2") format("woff2");
+            font-weight: 400 900;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: "Golos";
+            src: url("assets/fonts/golos-latin.woff2") format("woff2");
+            font-weight: 400 900;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0000-024F;
+        }
+        @font-face {
+            font-family: "Igra Sans";
+            src: url("assets/fonts/igra-sans.woff2") format("woff2");
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: "Banana Brick";
+            src: url("assets/fonts/banana-brick.ttf") format("truetype");
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        body[data-theme="updated"] {
+            --theme-primary: #10b981;
+            --theme-primary-hover: #059669;
+            --theme-text: #0f172a;
+            --theme-muted: #64748b;
+            --theme-border: #e2e8f0;
+            --theme-surface: #ffffff;
+            --theme-subtle: #f1f5f9;
+            background: #f8fafc;
+            color: var(--theme-text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body[data-theme="updated"] .container {
+            box-sizing: border-box;
+            max-width: 720px;
+            margin: 32px auto;
+            padding: 24px;
+            border: 1px solid var(--theme-border);
+            border-radius: 16px;
+            background: var(--theme-surface);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
+        }
+        body[data-theme="updated"] .toolbar {
+            margin-bottom: 20px;
+            padding: 12px;
+            border: 1px solid var(--theme-border);
+            border-radius: 10px;
+            background: var(--theme-subtle);
+        }
+        body[data-theme="updated"] .dropbtn,
+        body[data-theme="updated"] .btn button,
+        body[data-theme="updated"] .editor-panel button {
+            border: 1px solid var(--theme-border);
+            border-radius: 6px;
+            background: var(--theme-surface);
+            color: var(--theme-text);
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+        }
+        body[data-theme="updated"] .dropbtn { padding: 8px 12px; }
+        body[data-theme="updated"] .dropbtn:hover,
+        body[data-theme="updated"] .btn button:not(.active):hover,
+        body[data-theme="updated"] .editor-panel button:hover { background: var(--theme-subtle); }
+        body[data-theme="updated"] .btn button.active {
+            border-color: var(--theme-primary);
+            background: var(--theme-primary);
+            color: #fff;
+        }
+        body[data-theme="updated"] #nextBtn,
+        body[data-theme="updated"] .editor-panel .btn-save {
+            border-color: var(--theme-primary);
+            background: var(--theme-primary);
+            color: #fff;
+        }
+        body[data-theme="updated"] #nextBtn:hover,
+        body[data-theme="updated"] .editor-panel .btn-save:hover { background: var(--theme-primary-hover); }
+        body[data-theme="updated"] .dropdown-content {
+            overflow: hidden;
+            min-width: 180px;
+            border: 1px solid var(--theme-border);
+            border-radius: 8px;
+            background: var(--theme-surface);
+            box-shadow: 0 8px 20px rgba(15, 23, 42, .12);
+        }
+        body[data-theme="updated"] .dropdown-content button { color: var(--theme-text); }
+        body[data-theme="updated"] .dropdown-content button:hover,
+        body[data-theme="updated"] .dropdown-content button.active { background: var(--theme-subtle); }
+        body[data-theme="updated"] #question-container,
+        body[data-theme="updated"] #result-container,
+        body[data-theme="updated"] .editor-panel {
+            border: 1px solid var(--theme-border);
+            border-radius: 10px;
+            background: var(--theme-surface);
+            color: var(--theme-text);
+        }
+        body[data-theme="updated"] #question-container { padding: 20px; }
+        body[data-theme="updated"] #question-container h4 { color: var(--theme-text); }
+        body[data-theme="updated"] #question-container label {
+            padding: 10px 12px;
+            border: 1px solid var(--theme-border);
+            border-radius: 8px;
+            background: var(--theme-surface);
+            cursor: pointer;
+        }
+        body[data-theme="updated"] #question-container label:hover { background: var(--theme-subtle); }
+        body[data-theme="updated"] #question-container input { accent-color: var(--theme-primary); }
+        body[data-theme="updated"] #result-container { background: var(--theme-subtle); }
+        body[data-theme="updated"] .editor-panel {
+            border-top: 1px solid var(--theme-border);
+            background: var(--theme-subtle);
+        }
+        body[data-theme="updated"] .editor-panel input,
+        body[data-theme="updated"] .editor-panel textarea,
+        body[data-theme="updated"] .editor-panel select,
+        body[data-theme="updated"] #searchInput {
+            border: 1px solid var(--theme-border);
+            border-radius: 6px;
+            background: var(--theme-surface);
+            color: var(--theme-text);
+        }
+        body[data-theme="updated"] .file-info,
+        body[data-theme="updated"] .keyboard-hint { color: var(--theme-muted); }
+        body[data-theme="updated"] .correct-answer { background: #d1fae5; color: #065f46; }
+        body[data-theme="updated"] .incorrect-answer { background: #fee2e2; color: #991b1b; }
+        body[data-theme="updated"] .partially-correct-answer { background: #dbeafe; color: #1e40af; }
+
+        body[data-theme="modern"] {
+            background: #efefef;
+            color: #323131;
+            padding: 40px 32px;
+            min-width: 320px;
+            font-size: 14px;
+            font-synthesis: none;
+            font-family: "Igra Sans", "Golos", Arial, sans-serif;
+        }
+        body[data-theme="modern"] .container {
+            box-sizing: border-box;
+            max-width: 1450px;
+            min-height: calc(100vh - 80px);
+            margin: 0 auto;
+            padding: 28px;
+            border: 1px solid #e7e7e7;
+            border-radius: 20px;
+            background: #fff;
+            box-shadow: 0 12px 40px rgba(50, 49, 49, .08);
+        }
+        body[data-theme="modern"] h1,
+        body[data-theme="modern"] h2,
+        body[data-theme="modern"] h3,
+        body[data-theme="modern"] h4,
+        body[data-theme="modern"] h5 {
+            color: #323131;
+            font-family: "Banana Brick", "Igra Sans", "Golos", Arial, sans-serif;
+            font-weight: normal;
+            line-height: 1.2;
+        }
+        body[data-theme="modern"] .toolbar {
+            margin-bottom: 22px;
+            padding: 12px;
+            border: 1px solid #e7e7e7;
+            border-radius: 12px;
+            background: #f7f7f7;
+        }
+        body[data-theme="modern"] .dropbtn,
+        body[data-theme="modern"] .btn button,
+        body[data-theme="modern"] .editor-panel button {
+            border: 1px solid #323131;
+            border-radius: 8px;
+            background: #323131;
+            color: #fff;
+            font-family: inherit;
+            font-size: 14px;
+        }
+        body[data-theme="modern"] .dropbtn:hover,
+        body[data-theme="modern"] .btn button:hover,
+        body[data-theme="modern"] .editor-panel button:hover { background: #505050; }
+        body[data-theme="modern"] .btn button.active { background: #505050; }
+        body[data-theme="modern"] #nextBtn,
+        body[data-theme="modern"] .editor-panel .btn-save { background: #323131; }
+        body[data-theme="modern"] #nextBtn:hover,
+        body[data-theme="modern"] .editor-panel .btn-save:hover { background: #505050; }
+        body[data-theme="modern"] .dropdown-content {
+            overflow: hidden;
+            min-width: 180px;
+            border: 1px solid #e7e7e7;
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 10px 24px rgba(50, 49, 49, .12);
+        }
+        body[data-theme="modern"] .dropdown-content button { color: #323131; }
+        body[data-theme="modern"] .dropdown-content button:hover,
+        body[data-theme="modern"] .dropdown-content button.active { background: #efefef; }
+        body[data-theme="modern"] #question-container,
+        body[data-theme="modern"] #result-container,
+        body[data-theme="modern"] .editor-panel {
+            border: 1px solid #e7e7e7;
+            border-radius: 12px;
+            background: #fff;
+            color: #323131;
+        }
+        body[data-theme="modern"] #question-container { padding: 22px; }
+        body[data-theme="modern"] #question-container label {
+            padding: 10px 12px;
+            border: 1px solid #e7e7e7;
+            border-radius: 8px;
+            background: #fff;
+            cursor: pointer;
+        }
+        body[data-theme="modern"] #question-container label:hover { background: #f7f7f7; }
+        body[data-theme="modern"] #question-container input { accent-color: #323131; }
+        body[data-theme="modern"] #result-container,
+        body[data-theme="modern"] .editor-panel { background: #f7f7f7; }
+        body[data-theme="modern"] .editor-panel { border-top: 1px solid #e7e7e7; }
+        body[data-theme="modern"] .editor-panel input,
+        body[data-theme="modern"] .editor-panel textarea,
+        body[data-theme="modern"] .editor-panel select,
+        body[data-theme="modern"] #searchInput {
+            border: 1px solid #e7e7e7;
+            border-radius: 8px;
+            background: #fff;
+            color: #323131;
+            font-family: inherit;
+        }
+        body[data-theme="modern"] .file-info,
+        body[data-theme="modern"] .keyboard-hint { color: #777; }
+        body[data-theme="modern"] .correct-answer { background: #dcefe4; color: #245c3b; }
+        body[data-theme="modern"] .incorrect-answer { background: #f5dddd; color: #7a3030; }
+        body[data-theme="modern"] .partially-correct-answer { background: #dce8f1; color: #31536a; }
+        @media (max-width: 760px) {
+            body[data-theme="modern"] { padding: 0; }
+            body[data-theme="modern"] .container {
+                width: auto;
+                min-height: 100vh;
+                margin: 0;
+                padding: 20px 16px;
+                border: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+        }
         @media (max-width: 768px) {
             .btn { justify-content: flex-end; }
             .dropbtn, .btn button { padding: 8px 12px; font-size: 14px; }
@@ -265,7 +518,15 @@
         </div>
 
         <button id="toggleEditorBtn" class="dropbtn">Редактор вопросов</button>
-        <button class="dropbtn theme-toggle" type="button" aria-pressed="false">Тема</button>
+        <div class="dropdown theme-picker">
+            <button class="dropbtn" id="themeDropbtn" type="button" aria-haspopup="true" aria-expanded="false">Тема: Classic ▼</button>
+            <div class="dropdown-content" id="themeDropdownContent" role="group" aria-label="Выбор темы">
+                <button type="button" data-theme-option="classic" aria-pressed="true">Classic</button>
+                <button type="button" data-theme-option="updated" aria-pressed="false">Updated</button>
+                <button type="button" data-theme-option="modern" aria-pressed="false">Modern</button>
+                <button type="button" id="classicModeToggle" class="classic-mode-setting" aria-pressed="false" hidden>Тёмный режим Classic: выкл.</button>
+            </div>
+        </div>
     </div>
 
     <div id="searchField" class="search-field" style="display:none;">
@@ -344,6 +605,7 @@
     let editorHasUnsavedChanges = false;
     let removeImageRequested = false;
     let loadedQuestionIndex = null;
+    let classicDarkMode = false;
     let currentBranch = localStorage.getItem('selectedBranch') || 'main';
 
     // DOM элементы
@@ -385,7 +647,9 @@
     const saveQuestionBtn = document.getElementById('saveQuestionBtn');
     const downloadUpdatedJsonBtn = document.getElementById('downloadUpdatedJsonBtn');
     const editorStatus = document.getElementById('editorStatus');
-    const themeToggleButton = document.querySelector('.theme-toggle');
+    const themeDropbtn = document.getElementById('themeDropbtn');
+    const themeOptions = Array.from(document.querySelectorAll('[data-theme-option]'));
+    const classicModeToggle = document.getElementById('classicModeToggle');
 
     function updateNavigationState() {
         const busy = isLoadingTest || isSavingQuestion;
@@ -429,7 +693,7 @@
         button.setAttribute('aria-expanded', String(isOpen));
     }
 
-    [fileDropbtn, modeDropbtn].forEach(button => {
+    [fileDropbtn, modeDropbtn, themeDropbtn].forEach(button => {
         button.addEventListener('click', () => {
             setDropdownOpen(button, !button.closest('.dropdown').classList.contains('open'));
         });
@@ -456,6 +720,35 @@
                 button.focus();
             }
         });
+    });
+
+    function applyTheme(theme, persist = true) {
+        const validTheme = ['classic', 'updated', 'modern'].includes(theme) ? theme : 'classic';
+        document.body.dataset.theme = validTheme;
+        const useClassicDarkMode = validTheme === 'classic' && classicDarkMode;
+        document.body.classList.toggle('dark-mode', useClassicDarkMode);
+        document.querySelector('.container').classList.toggle('dark-mode', useClassicDarkMode);
+        const label = validTheme[0].toUpperCase() + validTheme.slice(1);
+        themeDropbtn.textContent = `Тема: ${label} ▼`;
+        themeOptions.forEach(option => {
+            const isSelected = option.dataset.themeOption === validTheme;
+            option.classList.toggle('active', isSelected);
+            option.setAttribute('aria-pressed', String(isSelected));
+        });
+        classicModeToggle.hidden = validTheme !== 'classic';
+        classicModeToggle.textContent = `Тёмный режим Classic: ${classicDarkMode ? 'вкл.' : 'выкл.'}`;
+        classicModeToggle.setAttribute('aria-pressed', String(classicDarkMode));
+        if (persist) localStorage.setItem('theme', validTheme);
+        if (resultContainer.style.display === 'block') showResult(lastTimeTaken, lastIncorrectCount, currentPoints);
+    }
+
+    themeOptions.forEach(option => {
+        option.addEventListener('click', () => applyTheme(option.dataset.themeOption));
+    });
+    classicModeToggle.addEventListener('click', () => {
+        classicDarkMode = !classicDarkMode;
+        localStorage.setItem('classicMode', classicDarkMode ? 'dark' : 'light');
+        applyTheme('classic');
     });
 
     function iconSvg(name) {
@@ -663,18 +956,17 @@
     /********************** ТЕМА **********************/
     function loadTheme() {
         const saved = localStorage.getItem('theme');
-        if (saved === 'dark') { document.body.classList.add('dark-mode'); document.querySelector('.container').classList.add('dark-mode'); }
-        else { document.body.classList.remove('dark-mode'); document.querySelector('.container').classList.remove('dark-mode'); }
-        themeToggleButton.setAttribute('aria-pressed', String(saved === 'dark'));
+        const validTheme = ['classic', 'updated', 'modern'].includes(saved);
+        if (!validTheme && (saved === 'dark' || saved === 'light')) {
+            classicDarkMode = saved === 'dark';
+            localStorage.setItem('classicMode', saved);
+        } else {
+            classicDarkMode = localStorage.getItem('classicMode') === 'dark';
+        }
+        const theme = validTheme ? saved : 'classic';
+        if (!validTheme) localStorage.setItem('theme', theme);
+        applyTheme(theme, false);
     }
-    themeToggleButton.addEventListener('click', () => {
-        document.body.classList.toggle('dark-mode');
-        document.querySelector('.container').classList.toggle('dark-mode');
-        const isDark = document.body.classList.contains('dark-mode');
-        localStorage.setItem('theme', isDark ? 'dark' : 'light');
-        themeToggleButton.setAttribute('aria-pressed', String(isDark));
-        if (resultContainer.style.display === 'block') showResult(lastTimeTaken, lastIncorrectCount, currentPoints);
-    });
 
     /********************** ОТОБРАЖЕНИЕ ВОПРОСА (с поддержкой image) **********************/
     function showQuestion() {

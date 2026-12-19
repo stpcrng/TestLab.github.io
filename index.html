@@ -14,8 +14,6 @@
             background-color: #f0f0f0;
             margin: 0;
             padding: 0;
-            font-size: clamp(16px, calc(15px + 0.25vw), 18px);
-            line-height: 1.5;
             transition: background-color 0.3s ease, color 0.3s ease;
             touch-action: manipulation;
         }
@@ -37,11 +35,9 @@
         .dark-mode .file-info { color: #aab7ca; }
         .dark-mode .file-info[data-error="true"] { color: #ff9a9a; }
         .container {
-            box-sizing: border-box;
-            width: calc(100% - 32px);
-            max-width: 1000px;
-            margin: clamp(16px, 3vw, 32px) auto;
-            padding: clamp(16px, 2.2vw, 24px);
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
             border: 1px solid #ccc;
             border-radius: 10px;
             background-color: #fff;
@@ -51,17 +47,16 @@
         .custom-file-label {
             background-color: #6b6b6b;
             color: white;
-            padding: 9px 16px;
+            padding: 10px 20px;
             border-radius: 5px;
             cursor: pointer;
             display: inline-block;
-            font-size: inherit;
         }
-        .file-info { margin-top: 8px; font-size: 15px; color: #555; opacity: 0; transition: opacity 0.3s; }
+        .file-info { margin-top: 10px; font-size: 14px; color: #555; opacity: 0; transition: opacity 0.3s; }
         .file-info.show { opacity: 1; }
         .file-info[data-error="true"] { color: #b42318; }
-        .btn { margin: .75rem 0; display: flex; justify-content: flex-start; gap: 8px; flex-wrap: wrap; }
-        .btn button { min-height: 44px; padding: 8px 16px; border: none; border-radius: 5px; font-size: clamp(16px, calc(15px + 0.25vw), 18px); cursor: pointer; transition: 0.2s; }
+        .btn { margin: 1rem 0; display: flex; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
+        .btn button { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; transition: 0.2s; }
         .btn button.active { background-color: #000; color: white; }
         .btn button:not(.active) { background-color: #6b6b6b; color: white; }
         button:disabled { cursor: not-allowed; opacity: .55; }
@@ -81,35 +76,28 @@
         }
         .dark-mode #nextBtn:hover { background-color: #21916a; }
         .dark-mode .btn button.active { background-color: #415777; }
-        input[type="radio"], input[type="checkbox"] { width: 1.15em; height: 1.15em; margin-right: 8px; vertical-align: middle; }
+        input[type="radio"], input[type="checkbox"] { margin-right: 10px; }
         input[type="radio"], input[type="checkbox"] { accent-color: #4388e8; }
-        #result-container { margin-top: 16px; padding: 12px; border: 1px solid #ccc; border-radius: 5px; background-color: #f0f0f0; }
+        #result-container { margin-top: 20px; padding: 10px; border: 1px solid #ccc; border-radius: 5px; background-color: #f0f0f0; }
         .dark-mode #result-container {
             background-color: #182337;
             border-color: #2c3c53;
             color: #dce6f4;
         }
         .dropdown { position: relative; display: inline-block; margin-right: 10px; }
-        .dropbtn { min-height: 44px; padding: 8px 14px; border: none; border-radius: 5px; font-size: clamp(16px, calc(15px + 0.25vw), 18px); cursor: pointer; background-color: #6b6b6b; color: white; }
+        .dropbtn { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; background-color: #6b6b6b; color: white; }
         .toolbar {
-            display: grid;
-            grid-template-columns: minmax(0, 3.15fr) minmax(0, 2.35fr) minmax(0, 2.45fr) minmax(0, 1fr);
-            align-items: stretch;
-            gap: 8px;
-        }
-        .toolbar .dropdown { margin-right: 0; }
-        .toolbar > .dropdown, .toolbar > .dropbtn { min-width: 0; width: 100%; box-sizing: border-box; }
-        .toolbar > .dropdown > .dropbtn {
-            width: 100%;
-            white-space: normal;
-            overflow-wrap: anywhere;
-        }
-        #range-selection {
             display: flex;
-            grid-column: 1 / -1;
             align-items: center;
             flex-wrap: wrap;
-            gap: 6px;
+            gap: 10px 12px;
+        }
+        .toolbar .dropdown { margin-right: 0; }
+        #range-selection {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
             margin: 0 !important;
         }
         #range-selection input[type="number"] {
@@ -122,12 +110,12 @@
         #toggleEditorBtn { margin-top: 0 !important; }
         .dropdown-content { display: none; position: absolute; background-color: #f9f9f9; min-width: 220px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 2; }
         .dropdown.open .dropdown-content { display: block; }
-        .dropdown-content button { width: 100%; color: black; padding: 10px 14px; border: 0; background: transparent; font: inherit; text-align: left; display: block; cursor: pointer; }
+        .dropdown-content button { width: 100%; color: black; padding: 12px 16px; border: 0; background: transparent; font: inherit; text-align: left; display: block; cursor: pointer; }
         .dropdown-content button:hover { background-color: #f1f1f1; }
         .theme-picker .dropdown-content button[aria-pressed="true"] { font-weight: 700; }
         .theme-picker .classic-mode-setting { border-top: 1px solid #ddd; }
         #modeDropbtn + .dropdown-content { right: 0; }
-        .dropdown-message { padding: 10px 14px; color: #666; font-size: 15px; }
+        .dropdown-message { padding: 12px 16px; color: #666; font-size: 14px; }
         .dark-mode .dropdown-content {
             background-color: #182337;
             border: 1px solid #34445b;
@@ -146,8 +134,7 @@
         .dark-mode .partially-correct-answer { background-color: #1b4058; color: #d3ecff; }
         .dark-mode #question-container label:hover { background-color: #1b2940; }
         .dark-mode #question-container input:disabled { accent-color: #8ba3c4; }
-        #searchInput { width: 100%; min-height: 44px; padding: 9px 10px; margin-top: 8px; margin-bottom: 16px; border: 1px solid #ccc; border-radius: 5px; display: none; font-size: inherit; }
-        input:not([type="radio"]):not([type="checkbox"]), select, textarea { font-size: inherit; }
+        #searchInput { width: 100%; padding: 10px; margin-top: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px; display: none; }
         .dark-mode input:not([type="radio"]):not([type="checkbox"]), .dark-mode textarea, .dark-mode select {
             background-color: #0e1726;
             color: #e6edf7;
@@ -183,15 +170,15 @@
         .search-field { position: relative; }
         .search-field > .ui-icon { position: absolute; top: 21px; left: 12px; color: #666; }
         #searchInput { box-sizing: border-box; padding-left: 36px; }
-        .history-chart { margin-top: 18px; }
+        .history-chart { margin-top: 24px; }
         .history-chart h3 { margin-bottom: 8px; }
         #resultsChart { display: block; width: 100%; height: auto; overflow: visible; }
         #resultsChart .chart-grid { stroke: #c8c8c8; stroke-width: 1; }
-        #resultsChart .chart-label { fill: #555; font-size: 13px; }
+        #resultsChart .chart-label { fill: #555; font-size: 12px; }
         #resultsChart .chart-bar { fill: #4f8bc9; }
         .history-table-wrap { overflow-x: auto; margin-top: 12px; }
-        .history-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-        .history-table th, .history-table td { padding: 7px; border-bottom: 1px solid #ddd; text-align: left; }
+        .history-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        .history-table th, .history-table td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
         .history-table th { white-space: nowrap; }
         .dark-mode #resultsChart .chart-grid { stroke: #555; }
         .dark-mode #resultsChart .chart-label { fill: #ddd; }
@@ -202,41 +189,36 @@
 
         /* Стили редактора вопросов (новый блок) */
         .editor-panel {
-            margin-top: 20px;
+            margin-top: 30px;
             border-top: 2px solid #aaa;
-            padding: 14px;
+            padding: 15px;
             background: #f5f5f5;
             border-radius: 12px;
         }
-        .editor-panel h3 { margin-top: 0; display: flex; align-items: center; gap: 8px; font-size: 1.15em; }
+        .editor-panel h3 { margin-top: 0; display: flex; align-items: center; gap: 10px; }
         .editor-panel select, .editor-panel input, .editor-panel textarea {
             width: 100%;
-            min-height: 44px;
-            padding: 9px 10px;
-            margin: 4px 0 10px;
+            padding: 8px;
+            margin: 5px 0 12px;
             border-radius: 6px;
             border: 1px solid #ccc;
             font-family: inherit;
             box-sizing: border-box;
         }
-        .editor-panel textarea { min-height: 3.5em; }
         .editor-panel button {
-            min-height: 44px;
             background-color: #2c6e9e;
             color: white;
             border: none;
             border-radius: 8px;
-            padding: 8px 13px;
+            padding: 8px 15px;
             margin-right: 10px;
             cursor: pointer;
-            font-family: inherit;
-            font-size: inherit;
         }
         .editor-panel button:hover { background-color: #0e4a6e; }
         .image-preview-edit { max-width: 120px; max-height: 120px; margin: 5px 0; border-radius: 8px; border: 1px solid #ccc; }
         .btn-remove-img { background-color: #b33; margin-left: 10px; }
         .btn-save { background-color: #2c6e2c; }
-        .editor-status { font-size: 14px; margin-top: 6px; color: #2c6e2c; }
+        .editor-status { font-size: 13px; margin-top: 8px; color: #2c6e2c; }
         @font-face {
             font-family: "Golos";
             src: url("assets/fonts/golos-cyrillic.woff2") format("woff2");
@@ -272,10 +254,8 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
         body[data-theme="updated"] .container {
-            border: 1px solid var(--theme-border);
-            border-radius: 16px;
+            border-color: var(--theme-border);
             background: var(--theme-surface);
-            box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
         }
         body[data-theme="updated"] .toolbar {
             background: var(--theme-subtle);
@@ -283,7 +263,8 @@
         body[data-theme="updated"] .dropbtn,
         body[data-theme="updated"] .btn button,
         body[data-theme="updated"] .editor-panel button {
-            border: 1px solid var(--theme-border);
+            border: 0;
+            box-shadow: inset 0 0 0 1px var(--theme-border);
             border-radius: 6px;
             background: var(--theme-surface);
             color: var(--theme-text);
@@ -294,13 +275,13 @@
         body[data-theme="updated"] .btn button:not(.active):hover,
         body[data-theme="updated"] .editor-panel button:hover { background: var(--theme-subtle); }
         body[data-theme="updated"] .btn button.active {
-            border-color: var(--theme-primary);
+            box-shadow: inset 0 0 0 1px var(--theme-primary);
             background: var(--theme-primary);
             color: #fff;
         }
         body[data-theme="updated"] #nextBtn,
         body[data-theme="updated"] .editor-panel .btn-save {
-            border-color: var(--theme-primary);
+            box-shadow: inset 0 0 0 1px var(--theme-primary);
             background: var(--theme-primary);
             color: #fff;
         }
@@ -317,9 +298,7 @@
         body[data-theme="updated"] .dropdown-content button:hover,
         body[data-theme="updated"] .dropdown-content button.active { background: var(--theme-subtle); }
         body[data-theme="updated"] #result-container {
-            border: 1px solid var(--theme-border);
-            border-radius: 10px;
-            background: var(--theme-surface);
+            border-color: var(--theme-border);
             color: var(--theme-text);
         }
         body[data-theme="updated"] .editor-panel {
@@ -338,10 +317,6 @@
         body[data-theme="updated"] #question-container label:hover { background: var(--theme-subtle); }
         body[data-theme="updated"] #question-container input { accent-color: var(--theme-primary); }
         body[data-theme="updated"] #result-container { background: var(--theme-subtle); }
-        body[data-theme="updated"] .editor-panel {
-            border-top: 1px solid var(--theme-border);
-            background: var(--theme-subtle);
-        }
         body[data-theme="updated"] .editor-panel input,
         body[data-theme="updated"] .editor-panel textarea,
         body[data-theme="updated"] .editor-panel select,
@@ -364,10 +339,8 @@
             font-family: "Igra Sans", "Golos", Arial, sans-serif;
         }
         body[data-theme="modern"] .container {
-            border: 1px solid #e7e7e7;
-            border-radius: 10px;
+            border-color: #e7e7e7;
             background: #fff;
-            box-shadow: 0 12px 40px rgba(50, 49, 49, .08);
         }
         body[data-theme="modern"] h1,
         body[data-theme="modern"] h2,
@@ -384,7 +357,8 @@
         body[data-theme="modern"] .dropbtn,
         body[data-theme="modern"] .btn button,
         body[data-theme="modern"] .editor-panel button {
-            border: 1px solid #323131;
+            border: 0;
+            box-shadow: inset 0 0 0 1px #323131;
             border-radius: 8px;
             background: #323131;
             color: #fff;
@@ -409,9 +383,7 @@
         body[data-theme="modern"] .dropdown-content button:hover,
         body[data-theme="modern"] .dropdown-content button.active { background: #efefef; }
         body[data-theme="modern"] #result-container {
-            border: 1px solid #e7e7e7;
-            border-radius: 12px;
-            background: #fff;
+            border-color: #e7e7e7;
             color: #323131;
         }
         body[data-theme="modern"] .editor-panel {
@@ -444,18 +416,19 @@
         body[data-theme="modern"] .correct-answer { background: #dcefe4; color: #245c3b; }
         body[data-theme="modern"] .incorrect-answer { background: #f5dddd; color: #7a3030; }
         body[data-theme="modern"] .partially-correct-answer { background: #dce8f1; color: #31536a; }
-        @media (max-width: 900px) {
-            .toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
-            #range-selection { grid-column: 1 / -1; }
-        }
         @media (max-width: 768px) {
+            .toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+            .toolbar > .dropdown, .toolbar > .dropbtn { min-width: 0; width: 100%; box-sizing: border-box; }
+            .toolbar > .dropdown > .dropbtn { width: 100%; }
+            #range-selection { grid-column: 1 / -1; }
             .btn { justify-content: flex-end; }
-            .dropbtn, .btn button { padding: 8px 12px; font-size: clamp(16px, calc(15px + 0.25vw), 17px); }
+            .dropbtn, .btn button { padding: 8px 12px; font-size: 14px; }
             #nextBtn { width: 100%; }
         }
         @media (max-width: 600px) {
-            .container { width: calc(100% - 24px); margin: 12px auto; padding: 16px; }
-            .toolbar { gap: 8px; }
+            .container { margin: 12px; padding: 16px; }
+            .toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+            .toolbar > .dropdown, .toolbar > .dropbtn { min-width: 0; width: 100%; box-sizing: border-box; }
             .toolbar > .dropdown > .dropbtn, .toolbar > .dropbtn { min-height: 44px; width: 100%; }
             .toolbar .dropdown { margin: 0; }
             .dropdown-content { min-width: 100%; max-width: min(90vw, 320px); }
@@ -463,11 +436,6 @@
             .editor-panel { padding: 12px; }
             .editor-buttons { display: grid; gap: 8px; }
             .editor-buttons button { width: 100%; margin: 0; }
-        }
-        @media (max-width: 360px) {
-            .container { width: calc(100% - 16px); margin: 8px auto; padding: 14px; }
-            .toolbar { grid-template-columns: 1fr; }
-            .editor-panel { padding: 10px; }
         }
     </style>
     <!-- removed polyfill.io include (caused auth prompt). Restore if needed: -->
@@ -499,7 +467,7 @@
             <input type="number" id="range-end" placeholder="До" min="1">
             <button id="apply-range-btn" class="dropbtn">Применить</button>
             <button id="randomize-range-btn" class="dropbtn" style="display:none;">Рандом</button>
-            <div id="range-preview" style="margin-top:8px; font-size:15px;"></div>
+            <div id="range-preview" style="margin-top:10px; font-size:14px;"></div>
         </div>
 
         <button id="toggleEditorBtn" class="dropbtn">Редактор вопросов</button>
@@ -1624,7 +1592,7 @@
         s.type = 'text/css';
         s.textContent = `
             .keyboard-selected{outline:2px solid #0b84ff;background:rgba(11,132,255,0.06);border-radius:6px;padding:2px 6px}
-            .keyboard-hint{font-size:15px;color:#666;margin-top:6px}
+            .keyboard-hint{font-size:13px;color:#666;margin-top:6px}
             .choice-number{font-weight:700;margin-right:6px;color:#333}
             .keyboard-invalid{animation: keyboard-shake 150ms}
             @keyframes keyboard-shake{0%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}100%{transform:translateX(0)}}

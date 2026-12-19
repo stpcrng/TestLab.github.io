@@ -1,13 +1,5 @@
 [
     {
-        "name": "ПОПД",
-        "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/ПОПД.json"
-    },
-    {
-        "name": "Английский",
-        "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Английский.json"
-    },
-    {
         "name": "Комов",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Комов.json"
     },
@@ -18,5 +10,9 @@
     {
         "name": "Комова",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Комова.json"
+    },
+    {
+        "name": "Пятовская",
+        "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Пятовская.json"
     }
 ]

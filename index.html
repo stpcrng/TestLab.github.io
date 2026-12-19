@@ -11,6 +11,7 @@
         /* ========== Theme and base layout ========== */
         body {
             font-family: Arial, sans-serif;
+            font-size: 18px;
             background-color: #f0f0f0;
             margin: 0;
             padding: 0;
@@ -56,7 +57,7 @@
         .file-info.show { opacity: 1; }
         .file-info[data-error="true"] { color: #b42318; }
         .btn { margin: 1rem 0; display: flex; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
-        .btn button { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; transition: 0.2s; }
+        .btn button { padding: 10px 20px; border: none; border-radius: 5px; font-size: 17px; cursor: pointer; transition: 0.2s; }
         .btn button.active { background-color: #000; color: white; }
         .btn button:not(.active) { background-color: #6b6b6b; color: white; }
         button:disabled { cursor: not-allowed; opacity: .55; }
@@ -85,20 +86,39 @@
             color: #dce6f4;
         }
         .dropdown { position: relative; display: inline-block; margin-right: 10px; }
-        .dropbtn { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; background-color: #6b6b6b; color: white; }
+        .dropbtn { padding: 10px 20px; border: none; border-radius: 5px; font-size: 17px; cursor: pointer; background-color: #6b6b6b; color: white; }
         .toolbar {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            align-items: stretch;
             gap: 10px 12px;
         }
         .toolbar .dropdown { margin-right: 0; }
+        .toolbar > .dropdown,
+        .toolbar > .dropbtn {
+            min-width: 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .toolbar > .dropdown > .dropbtn,
+        .toolbar > .dropbtn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+        }
         #range-selection {
             display: flex;
             align-items: center;
             flex-wrap: wrap;
+            grid-column: 1 / -1;
             gap: 8px;
             margin: 0 !important;
+            min-width: 0;
+            box-sizing: border-box;
         }
         #range-selection input[type="number"] {
             box-sizing: border-box;
@@ -331,6 +351,59 @@
         body[data-theme="updated"] .correct-answer { background: #d1fae5; color: #065f46; }
         body[data-theme="updated"] .incorrect-answer { background: #fee2e2; color: #991b1b; }
         body[data-theme="updated"] .partially-correct-answer { background: #dbeafe; color: #1e40af; }
+        body[data-theme="updated"] #question-container label.correct-answer,
+        body[data-theme="modern"] #question-container label.correct-answer {
+            padding: 5px 8px;
+            border-left: 5px solid #15803d;
+            border-radius: 6px;
+            background: #a7f3d0;
+            color: #064e3b;
+            font-weight: 700;
+        }
+        body[data-theme="updated"] #question-container label.incorrect-answer,
+        body[data-theme="modern"] #question-container label.incorrect-answer {
+            padding: 5px 8px;
+            border-left: 5px solid #dc2626;
+            border-radius: 6px;
+            background: #fecaca;
+            color: #7f1d1d;
+            font-weight: 700;
+        }
+        body[data-theme="updated"] #question-container label.partially-correct-answer,
+        body[data-theme="modern"] #question-container label.partially-correct-answer {
+            padding: 5px 8px;
+            border-left: 5px solid #2563eb;
+            border-radius: 6px;
+            background: #bfdbfe;
+            color: #1e3a8a;
+            font-weight: 700;
+        }
+        body[data-theme="updated"] #question-container label.correct-answer::after,
+        body[data-theme="modern"] #question-container label.correct-answer::after {
+            content: "✓ Верно";
+        }
+        body[data-theme="updated"] #question-container label.incorrect-answer::after,
+        body[data-theme="modern"] #question-container label.incorrect-answer::after {
+            content: "✕ Неверно";
+        }
+        body[data-theme="updated"] #question-container label.partially-correct-answer::after,
+        body[data-theme="modern"] #question-container label.partially-correct-answer::after {
+            content: "Правильный ответ";
+        }
+        body[data-theme="updated"] #question-container label.correct-answer::after,
+        body[data-theme="updated"] #question-container label.incorrect-answer::after,
+        body[data-theme="updated"] #question-container label.partially-correct-answer::after,
+        body[data-theme="modern"] #question-container label.correct-answer::after,
+        body[data-theme="modern"] #question-container label.incorrect-answer::after,
+        body[data-theme="modern"] #question-container label.partially-correct-answer::after {
+            display: inline-block;
+            margin-left: 8px;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, .65);
+            font-size: .85em;
+            font-weight: 700;
+        }
 
         body[data-theme="modern"] {
             background: #efefef;
@@ -398,7 +471,7 @@
             background: transparent;
             cursor: pointer;
         }
-        body[data-theme="modern"] #question-container label:hover { background: #f7f7f7; }
+        body[data-theme="modern"] #question-container label:not(.correct-answer):not(.incorrect-answer):not(.partially-correct-answer):hover { background: #f7f7f7; }
         body[data-theme="modern"] #question-container input { accent-color: #323131; }
         body[data-theme="modern"] #result-container { background: #f7f7f7; }
         body[data-theme="modern"] .editor-panel input,
@@ -422,10 +495,11 @@
             .toolbar > .dropdown > .dropbtn { width: 100%; }
             #range-selection { grid-column: 1 / -1; }
             .btn { justify-content: flex-end; }
-            .dropbtn, .btn button { padding: 8px 12px; font-size: 14px; }
+            .dropbtn, .btn button { padding: 8px 12px; }
             #nextBtn { width: 100%; }
         }
         @media (max-width: 600px) {
+            body { font-size: 17px; }
             .container { margin: 12px; padding: 16px; }
             .toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
             .toolbar > .dropdown, .toolbar > .dropbtn { min-width: 0; width: 100%; box-sizing: border-box; }
@@ -470,7 +544,7 @@
             <div id="range-preview" style="margin-top:10px; font-size:14px;"></div>
         </div>
 
-        <button id="toggleEditorBtn" class="dropbtn">Редактор вопросов</button>
+        <button id="toggleEditorBtn" class="dropbtn">Редактор</button>
         <div class="dropdown theme-picker">
             <button class="dropbtn" id="themeDropbtn" type="button" aria-haspopup="true" aria-expanded="false">Тема</button>
             <div class="dropdown-content" id="themeDropdownContent" role="group" aria-label="Выбор темы">
@@ -1227,7 +1301,7 @@
         } else {
             if (!confirmDiscardEditorChanges()) return;
             editorPanel.style.display = 'none';
-            toggleEditorBtn.textContent = 'Редактор вопросов';
+            toggleEditorBtn.textContent = 'Редактор';
         }
     });
 

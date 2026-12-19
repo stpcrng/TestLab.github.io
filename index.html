@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Тестирование</title>
     <link rel="icon" href="logo.png" type="image/png">
     <link rel="apple-touch-icon" href="logo.png">
@@ -33,22 +33,7 @@
         }
         .dark-mode hr { border-color: #2a374b; }
         .dark-mode .file-info { color: #aab7ca; }
-        .dark-mode .theme-toggle {
-            background-color: #202c3e;
-            color: #e6edf7;
-            border: 1px solid #34445b;
-        }
-        .theme-toggle {
-            position: absolute;
-            top: 10px;
-            left: 10px;
-            background-color: #6b6b6b;
-            color: white;
-            padding: 10px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
+        .dark-mode .file-info[data-error="true"] { color: #ff9a9a; }
         .container {
             max-width: 800px;
             margin: 50px auto;
@@ -69,10 +54,12 @@
         }
         .file-info { margin-top: 10px; font-size: 14px; color: #555; opacity: 0; transition: opacity 0.3s; }
         .file-info.show { opacity: 1; }
+        .file-info[data-error="true"] { color: #b42318; }
         .btn { margin: 1rem 0; display: flex; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
         .btn button { padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; transition: 0.2s; }
         .btn button.active { background-color: #000; color: white; }
         .btn button:not(.active) { background-color: #6b6b6b; color: white; }
+        button:disabled { cursor: not-allowed; opacity: .55; }
         #nextBtn { background-color: green; color: white; }
         #nextBtn:hover { background-color: rgb(0, 90, 0); }
         .dark-mode .dropbtn, .dark-mode .btn button:not(#nextBtn) {
@@ -122,17 +109,17 @@
         #range-preview:not(:empty) { flex-basis: 100%; }
         #toggleEditorBtn { margin-top: 0 !important; }
         .dropdown-content { display: none; position: absolute; background-color: #f9f9f9; min-width: 220px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 2; }
-        .dropdown:hover .dropdown-content { display: block; }
-        .dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; cursor: pointer; }
-        .dropdown-content a:hover { background-color: #f1f1f1; }
+        .dropdown.open .dropdown-content { display: block; }
+        .dropdown-content button { width: 100%; color: black; padding: 12px 16px; border: 0; background: transparent; font: inherit; text-align: left; display: block; cursor: pointer; }
+        .dropdown-content button:hover { background-color: #f1f1f1; }
         .dropdown-message { padding: 12px 16px; color: #666; font-size: 14px; }
         .dark-mode .dropdown-content {
             background-color: #182337;
             border: 1px solid #34445b;
             box-shadow: 0 12px 28px rgba(0,0,0,.4);
         }
-        .dark-mode .dropdown-content a { color: #e6edf7; }
-        .dark-mode .dropdown-content a:hover { background-color: #26364d; }
+        .dark-mode .dropdown-content button { color: #e6edf7; }
+        .dark-mode .dropdown-content button:hover { background-color: #26364d; }
         .dark-mode .dropdown-message { color: #aab7ca; }
         .incorrect-answer { background-color: #e14c4c; border-radius: 6px; padding: 1px; }
         .correct-answer { background-color: #81C784; border-radius: 6px; padding: 1px; }
@@ -162,6 +149,7 @@
         .dark-mode .editor-panel .btn-save { background-color: #206344; }
         .dark-mode .editor-panel .btn-save:hover { background-color: #287c55; }
         .dark-mode .editor-status { color: #8ee0ad; }
+        .editor-status[role="status"] { min-height: 1.4em; }
         .dark-mode .choice-number { color: #d0dced; }
         .dark-mode .keyboard-hint { color: #aab7ca; }
         .dark-mode .keyboard-selected { background: rgba(67,136,232,.2); }
@@ -231,6 +219,18 @@
             .dropbtn, .btn button { padding: 8px 12px; font-size: 14px; }
             #nextBtn { width: 100%; }
         }
+        @media (max-width: 600px) {
+            .container { margin: 12px; padding: 16px; }
+            .toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+            .toolbar > .dropdown, .toolbar > .dropbtn { min-width: 0; width: 100%; box-sizing: border-box; }
+            .toolbar > .dropdown > .dropbtn, .toolbar > .dropbtn { min-height: 44px; width: 100%; }
+            .toolbar .dropdown { margin: 0; }
+            .dropdown-content { min-width: 100%; max-width: min(90vw, 320px); }
+            #range-selection { grid-column: 1 / -1; width: 100%; }
+            .editor-panel { padding: 12px; }
+            .editor-buttons { display: grid; gap: 8px; }
+            .editor-buttons button { width: 100%; margin: 0; }
+        }
     </style>
     <!-- removed polyfill.io include (caused auth prompt). Restore if needed: -->
     <!-- <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script> -->
@@ -238,22 +238,20 @@
 </head>
 <body>
 <div class="container">
-    <button class="theme-toggle">Тема</button>
-
     <div class="toolbar">
         <div class="dropdown">
-            <button class="dropbtn" id="fileDropbtn">Выберите файл ▼</button>
+            <button class="dropbtn" id="fileDropbtn" type="button" aria-haspopup="true" aria-expanded="false">Выберите файл ▼</button>
             <div class="dropdown-content" id="fileDropdownContent">
-                <a href="#" id="localUploadLink"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7.5h7l2 2H21v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 17V11m-3 3 3-3 3 3"/></svg> Загрузить с устройства</a>
+                <button id="localUploadLink" class="dropdown-item" type="button"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7.5h7l2 2H21v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 17V11m-3 3 3-3 3 3"/></svg> Загрузить с устройства</button>
             </div>
         </div>
         <div class="dropdown">
-            <button class="dropbtn" id="modeDropbtn">Режим ▼</button>
+            <button class="dropbtn" id="modeDropbtn" type="button" aria-haspopup="true" aria-expanded="false">Режим ▼</button>
             <div class="dropdown-content">
-                <a id="normalModeBtn" class="active">Обычный режим</a>
-                <a id="testModeBtn">Тест-кабинет</a>
-                <a id="quickReviewModeBtn">Быстрое повторение</a>
-                <a id="rangeModeBtn">Диапазон</a>
+                <button id="normalModeBtn" class="active" type="button">Обычный режим</button>
+                <button id="testModeBtn" type="button">Тест-кабинет</button>
+                <button id="quickReviewModeBtn" type="button">Быстрое повторение</button>
+                <button id="rangeModeBtn" type="button">Диапазон</button>
             </div>
         </div>
 
@@ -267,6 +265,7 @@
         </div>
 
         <button id="toggleEditorBtn" class="dropbtn">Редактор вопросов</button>
+        <button class="dropbtn theme-toggle" type="button" aria-pressed="false">Тема</button>
     </div>
 
     <div id="searchField" class="search-field" style="display:none;">
@@ -300,15 +299,15 @@
             <button id="saveQuestionBtn" class="btn-save"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h13l3 3v13H4z"/><path d="M8 4v6h8V4M8 20v-6h8v6"/></svg> Сохранить изменения</button>
             <button id="downloadUpdatedJsonBtn"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-4-4 4 4 4-4M4 17v4h16v-4"/></svg> Скачать JSON (со всеми картинками)</button>
         </div>
-        <div id="editorStatus" class="editor-status"></div>
+        <div id="editorStatus" class="editor-status" role="status" aria-live="polite"></div>
     </div>
 
     <hr>
-    <div class="file-info" id="fileInfo"></div>
+    <div class="file-info" id="fileInfo" role="status" aria-live="polite" aria-atomic="true"></div>
     <div id="question-container"></div>
 
     <div class="btn">
-        <button id="nextBtn">Далее</button>
+        <button id="nextBtn" disabled>Далее</button>
         <button id="finishAttemptBtn" style="display: none;">Закончить попытку</button>
     </div>
     <div id="result-container" style="display: none;"></div>
@@ -337,6 +336,14 @@
     let currentPoints = 0;
     let currentStreak = 0;
     let quickReviewOffset = 0;
+    let currentTestName = '';
+    let currentMode = 'normal';
+    let isTestLoaded = false;
+    let isLoadingTest = false;
+    let isSavingQuestion = false;
+    let editorHasUnsavedChanges = false;
+    let removeImageRequested = false;
+    let loadedQuestionIndex = null;
     let currentBranch = localStorage.getItem('selectedBranch') || 'main';
 
     // DOM элементы
@@ -344,6 +351,7 @@
     const fileDropdownContent = document.getElementById('fileDropdownContent');
     const fileDropbtn = document.getElementById('fileDropbtn');
     const localUploadLink = document.getElementById('localUploadLink');
+    const fileInfo = document.getElementById('fileInfo');
     const questionContainer = document.getElementById('question-container');
     const nextBtn = document.getElementById('nextBtn');
     const finishAttemptBtn = document.getElementById('finishAttemptBtn');
@@ -377,6 +385,78 @@
     const saveQuestionBtn = document.getElementById('saveQuestionBtn');
     const downloadUpdatedJsonBtn = document.getElementById('downloadUpdatedJsonBtn');
     const editorStatus = document.getElementById('editorStatus');
+    const themeToggleButton = document.querySelector('.theme-toggle');
+
+    function updateNavigationState() {
+        const busy = isLoadingTest || isSavingQuestion;
+        const disabled = !isTestLoaded || busy;
+        nextBtn.disabled = disabled;
+        finishAttemptBtn.disabled = disabled;
+        fileDropbtn.disabled = busy;
+        modeDropbtn.disabled = busy;
+        toggleEditorBtn.disabled = busy;
+        applyRangeBtn.disabled = busy;
+        fileInput.disabled = busy;
+        fileDropdownContent.querySelectorAll('button').forEach(button => { button.disabled = busy; });
+        editorPanel.querySelectorAll('input, textarea, select, button').forEach(control => { control.disabled = busy; });
+        rangeSelectionDiv.querySelectorAll('input, button').forEach(control => { control.disabled = busy; });
+    }
+
+    function setFileStatus(message, isError = false) {
+        fileInfo.textContent = message;
+        fileInfo.classList.add('show');
+        fileInfo.dataset.error = String(isError);
+    }
+
+    function validateQuestionSet(value) {
+        if (!Array.isArray(value) || value.length === 0) {
+            throw new Error('В файле нет вопросов.');
+        }
+        value.forEach((question, index) => {
+            const validQuestion = question && typeof question.question === 'string' &&
+                Array.isArray(question.choices) && question.choices.length >= 2 &&
+                question.choices.every(choice => typeof choice === 'string') &&
+                Array.isArray(question.correctAnswers) && question.correctAnswers.length > 0 &&
+                question.correctAnswers.every(answer => typeof answer === 'string' && question.choices.includes(answer)) &&
+                (question.image == null || typeof question.image === 'string');
+            if (!validQuestion) throw new Error(`Вопрос ${index + 1} заполнен некорректно.`);
+        });
+    }
+
+    function setDropdownOpen(button, isOpen) {
+        const dropdown = button.closest('.dropdown');
+        dropdown.classList.toggle('open', isOpen);
+        button.setAttribute('aria-expanded', String(isOpen));
+    }
+
+    [fileDropbtn, modeDropbtn].forEach(button => {
+        button.addEventListener('click', () => {
+            setDropdownOpen(button, !button.closest('.dropdown').classList.contains('open'));
+        });
+    });
+
+    document.addEventListener('click', event => {
+        const target = event.target instanceof Element ? event.target : null;
+        const clickedDropdown = target && target.closest('.dropdown');
+        const clickedMenuItem = target && target.closest('.dropdown-content');
+        document.querySelectorAll('.dropdown.open').forEach(dropdown => {
+            if (dropdown !== clickedDropdown || clickedMenuItem) {
+                const button = dropdown.querySelector('[aria-haspopup="true"]');
+                if (button) setDropdownOpen(button, false);
+            }
+        });
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        document.querySelectorAll('.dropdown.open').forEach(dropdown => {
+            const button = dropdown.querySelector('[aria-haspopup="true"]');
+            if (button) {
+                setDropdownOpen(button, false);
+                button.focus();
+            }
+        });
+    });
 
     function iconSvg(name) {
         const paths = {
@@ -425,24 +505,37 @@
         // Первый приоритет — относительный индекс на том же сайте (работает с GitHub Pages и локально при хостинге)
         const localIndex = `tests/_index.json`;
         fileDropdownContent.innerHTML = '';
-        const localOpt = document.createElement('a');
-        localOpt.href = '#';
+        const localOpt = document.createElement('button');
+        localOpt.type = 'button';
+        localOpt.className = 'dropdown-item';
         localOpt.innerHTML = `${iconSvg('file')} Загрузить с устройства`;
-        localOpt.addEventListener('click', (e) => { e.preventDefault(); fileInput.click(); updateFileDropdownText('Загрузить с устройства'); });
+        localOpt.addEventListener('click', () => {
+            if (isLoadingTest || isSavingQuestion) return;
+            if (confirmDiscardEditorChanges()) fileInput.click();
+        });
         fileDropdownContent.appendChild(localOpt);
         try {
             const idxResp = await fetch(localIndex);
             if (idxResp.ok) {
                 const entries = await idxResp.json();
+                if (!Array.isArray(entries)) throw new Error('Список тестов должен быть массивом.');
                 entries.forEach(file => {
-                    const link = document.createElement('a');
-                    link.href = '#';
+                    if (!file || typeof file.name !== 'string') return;
+                    const link = document.createElement('button');
+                    link.type = 'button';
+                    link.className = 'dropdown-item';
                     link.textContent = file.name;
                     const filename = file.filename || `${file.name}.json`;
                     const fileUrl = `tests/${encodeURIComponent(filename)}`;
-                    link.addEventListener('click', (e) => { e.preventDefault(); loadQuestionsFromGitHub(fileUrl); updateFileDropdownText(file.name); });
+                    link.addEventListener('click', () => loadQuestionsFromGitHub(fileUrl, file.name));
                     fileDropdownContent.appendChild(link);
                 });
+                if (entries.length === 0) {
+                    const message = document.createElement('div');
+                    message.className = 'dropdown-message';
+                    message.textContent = 'Список тестов пуст.';
+                    fileDropdownContent.appendChild(message);
+                }
                 return;
             }
         } catch(e) { console.warn('Local index fetch failed', e); }
@@ -453,12 +546,15 @@
             const idxResp2 = await fetch(indexUrl);
             if (idxResp2.ok) {
                 const entries = await idxResp2.json();
+                if (!Array.isArray(entries)) throw new Error('Список тестов должен быть массивом.');
                 entries.forEach(file => {
-                    const link = document.createElement('a');
-                    link.href = '#';
+                    if (!file || typeof file.name !== 'string') return;
+                    const link = document.createElement('button');
+                    link.type = 'button';
+                    link.className = 'dropdown-item';
                     link.textContent = file.name;
                     const rawUrl = file.raw_url || file.download_url || `https://raw.githubusercontent.com/${repoOwner}/${repoName}/${currentBranch}/tests/${encodeURIComponent(file.name)}.json`;
-                    link.addEventListener('click', (e) => { e.preventDefault(); loadQuestionsFromGitHub(rawUrl); updateFileDropdownText(file.name); });
+                    link.addEventListener('click', () => loadQuestionsFromGitHub(rawUrl, file.name));
                     fileDropdownContent.appendChild(link);
                 });
                 return;
@@ -469,35 +565,97 @@
         message.className = 'dropdown-message';
         message.textContent = 'Не удалось загрузить список тестов из tests/_index.json.';
         fileDropdownContent.appendChild(message);
+        setFileStatus('Не удалось загрузить список тестов. Проверьте соединение и попробуйте обновить страницу.', true);
         console.error('Не удалось загрузить список тестов из tests/_index.json');
     }
-    async function loadQuestionsFromGitHub(fileUrl) {
-        localStorage.removeItem('testAppState');
+    function confirmDiscardEditorChanges() {
+        if (!editorHasUnsavedChanges) return true;
+        if (!confirm('Есть несохранённые изменения редактора. Отбросить их?')) return false;
+        if (loadedQuestionIndex !== null) loadQuestionToForm(loadedQuestionIndex);
+        return true;
+    }
+
+    function acceptQuestionSet(contents, displayName) {
+        validateQuestionSet(contents);
+        try {
+            localStorage.removeItem('testAppState');
+        } catch (error) {
+            console.error('Не удалось очистить сохранённую попытку', error);
+        }
+        originalQuestions = contents.map(question => ({
+            ...question,
+            choices: [...question.choices],
+            correctAnswers: [...question.correctAnswers]
+        }));
+        questions = originalQuestions.map(question => ({
+            ...question,
+            choices: [...question.choices],
+            correctAnswers: [...question.correctAnswers]
+        }));
+        currentTestName = displayName;
+        isTestLoaded = true;
+        editorHasUnsavedChanges = false;
+        updateFileDropdownText(displayName);
+        restartTest();
+        populateQuestionSelect();
+        updateNavigationState();
+        const progressSaved = saveAppState();
+        setFileStatus(progressSaved
+            ? `Загружен тест «${displayName}»: ${originalQuestions.length} вопросов.`
+            : `Тест «${displayName}» загружен, но прогресс не удалось сохранить.`, !progressSaved);
+    }
+
+    async function loadQuestionsFromGitHub(fileUrl, displayName) {
+        if (isLoadingTest || isSavingQuestion || !confirmDiscardEditorChanges()) return;
+        isLoadingTest = true;
+        updateNavigationState();
+        setFileStatus(`Загружаю тест «${displayName}»…`);
         try {
             const resp = await fetch(fileUrl);
-            if (!resp.ok) throw new Error();
+            if (!resp.ok) throw new Error(`Сервер ответил ${resp.status}.`);
             const contents = await resp.json();
-            questions = contents;
-            originalQuestions = [...contents];
-            restartTest();
-            populateQuestionSelect();  // обновить список в редакторе
-        } catch (error) { console.error(error); }
+            acceptQuestionSet(contents, displayName);
+        } catch (error) {
+            console.error('Не удалось загрузить тест', error);
+            const fallback = isTestLoaded ? 'Текущий тест сохранён.' : 'Попробуйте выбрать другой тест или загрузить файл.';
+            setFileStatus(`Не удалось загрузить «${displayName}»: ${error.message} ${fallback}`, true);
+        } finally {
+            isLoadingTest = false;
+            updateNavigationState();
+        }
     }
     function updateFileDropdownText(text) { fileDropbtn.textContent = `${text} ▼`; }
     fileInput.addEventListener('change', (event) => {
-        localStorage.removeItem('testAppState');
         const file = event.target.files[0];
         if (!file) return;
+        if (isLoadingTest || isSavingQuestion) {
+            setFileStatus('Дождитесь завершения текущего действия.', true);
+            fileInput.value = '';
+            return;
+        }
+        if (!confirmDiscardEditorChanges()) { fileInput.value = ''; return; }
+        isLoadingTest = true;
+        updateNavigationState();
+        setFileStatus(`Загружаю файл «${file.name}»…`);
         const reader = new FileReader();
         reader.onload = (e) => {
             try {
                 const parsed = JSON.parse(e.target.result);
-                questions = parsed;
-                originalQuestions = [...parsed];
-                restartTest();
-                populateQuestionSelect();
-                updateFileDropdownText(file.name);
-            } catch (err) { console.error('JSON ошибка', err); }
+                acceptQuestionSet(parsed, file.name);
+            } catch (err) {
+                console.error('Не удалось загрузить JSON-файл', err);
+                setFileStatus(`Не удалось загрузить файл «${file.name}»: ${err.message}`, true);
+            } finally {
+                isLoadingTest = false;
+                updateNavigationState();
+                fileInput.value = '';
+            }
+        };
+        reader.onerror = () => {
+            setFileStatus(`Не удалось прочитать файл «${file.name}».`, true);
+            isLoadingTest = false;
+            updateNavigationState();
+            fileInput.value = '';
         };
         reader.readAsText(file);
     });
@@ -507,11 +665,14 @@
         const saved = localStorage.getItem('theme');
         if (saved === 'dark') { document.body.classList.add('dark-mode'); document.querySelector('.container').classList.add('dark-mode'); }
         else { document.body.classList.remove('dark-mode'); document.querySelector('.container').classList.remove('dark-mode'); }
+        themeToggleButton.setAttribute('aria-pressed', String(saved === 'dark'));
     }
-    document.querySelector('.theme-toggle').addEventListener('click', () => {
+    themeToggleButton.addEventListener('click', () => {
         document.body.classList.toggle('dark-mode');
         document.querySelector('.container').classList.toggle('dark-mode');
-        localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        const isDark = document.body.classList.contains('dark-mode');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        themeToggleButton.setAttribute('aria-pressed', String(isDark));
         if (resultContainer.style.display === 'block') showResult(lastTimeTaken, lastIncorrectCount, currentPoints);
     });
 
@@ -555,7 +716,6 @@
     function restartTest() {
         testFinished = false;
         questionContainer.style.display = 'block';
-        nextBtn.style.display = 'block';
         resultContainer.style.display = 'none';
         currentQuestionIndex = 0;
         incorrectQuestions = [];
@@ -564,22 +724,34 @@
         incorrectAnswerCount = 0;
         currentPoints = 0;
         isReviewMode = false;
-        testFinished = false;
-        if (quickReviewModeBtn.classList.contains('active')) {
+        if (currentMode === 'range') {
+            totalQuestionsCount = 0;
+            questionContainer.innerHTML = '<p>Выберите диапазон.</p>';
+            nextBtn.style.display = 'none';
+            finishAttemptBtn.style.display = 'none';
+            randomizeRangeBtn.style.display = 'none';
+            updateNavigationState();
+            return;
+        }
+        if (currentMode === 'quickReview') {
             quickReviewOffset = 0;
             questions = [...originalQuestions];
             totalQuestionsCount = questions.length;
             questionContainer.innerHTML = '';
+            nextBtn.style.display = 'none';
+            finishAttemptBtn.style.display = 'none';
             showQuickReviewMode();
+            updateNavigationState();
+            saveAppState();
             return;
         }
-        if (!rangeModeBtn.classList.contains('active')) {
-            if (testModeBtn.classList.contains('active')) questions = getRandomQuestions(50);
-            else questions = [...originalQuestions];
-        }
+        questions = currentMode === 'test' ? getRandomQuestions(50) : [...originalQuestions];
         totalQuestionsCount = questions.length;
-        randomizeRangeBtn.style.display = rangeModeBtn.classList.contains('active') ? 'inline-block' : 'none';
+        nextBtn.style.display = 'block';
+        randomizeRangeBtn.style.display = 'none';
         showQuestion();
+        updateNavigationState();
+        saveAppState();
     }
     function getRandomQuestions(count) { return [...originalQuestions].sort(()=>Math.random()-0.5).slice(0,count); }
 
@@ -606,7 +778,7 @@
             loadBtn.textContent = 'Показать ещё';
             loadBtn.className = 'dropbtn';
             loadBtn.style.margin = '20px auto';
-            loadBtn.onclick = () => { quickReviewOffset += quickReviewChunkSize; showQuickReviewMode(); };
+            loadBtn.onclick = () => { quickReviewOffset += quickReviewChunkSize; showQuickReviewMode(); saveAppState(); };
             questionContainer.appendChild(loadBtn);
         }
         if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
@@ -637,7 +809,7 @@
     searchInput.addEventListener('input', debounceSearch(() => searchQuestions(), 300));
 
     /********************** РЕДАКТОР ВОПРОСОВ (замена/добавление картинки, изменение полей) **********************/
-    function populateQuestionSelect() {
+    function populateQuestionSelect(selectedIndex = 0) {
         questionSelect.innerHTML = '';
         originalQuestions.forEach((q, idx) => {
             const option = document.createElement('option');
@@ -645,12 +817,19 @@
             option.textContent = `${idx+1}. ${q.question.substring(0, 70)}${q.question.length>70 ? '…' : ''}`;
             questionSelect.appendChild(option);
         });
-        if (originalQuestions.length) loadQuestionToForm(0);
+        if (originalQuestions.length) {
+            const index = Math.min(selectedIndex, originalQuestions.length - 1);
+            questionSelect.value = String(index);
+            loadQuestionToForm(index);
+        }
     }
 
     function loadQuestionToForm(index) {
         const q = originalQuestions[index];
         if (!q) return;
+        loadedQuestionIndex = index;
+        editorHasUnsavedChanges = false;
+        removeImageRequested = false;
         editQuestionText.value = q.question;
         editChoices.value = q.choices.join('\n');
         editCorrect.value = q.correctAnswers.join(', ');
@@ -665,58 +844,93 @@
         editImageInput.value = '';
     }
 
+    function markEditorDirty() {
+        editorHasUnsavedChanges = true;
+        setEditorStatus('Есть несохранённые изменения.', 'edit');
+    }
+
+    [editQuestionText, editChoices, editCorrect].forEach(field => field.addEventListener('input', markEditorDirty));
+    editImageInput.addEventListener('change', markEditorDirty);
+
     questionSelect.addEventListener('change', (e) => {
         const idx = parseInt(e.target.value);
-        if (!isNaN(idx)) loadQuestionToForm(idx);
+        if (isNaN(idx)) return;
+        if (!confirmDiscardEditorChanges()) {
+            questionSelect.value = String(loadedQuestionIndex);
+            return;
+        }
+        loadQuestionToForm(idx);
     });
 
     // Удаление картинки из вопроса
     removeImageBtn.addEventListener('click', () => {
-        const idx = parseInt(questionSelect.value);
-        if (!isNaN(idx) && originalQuestions[idx]) {
-            originalQuestions[idx].image = null;
-            loadQuestionToForm(idx); // обновить превью
-            setEditorStatus('Изображение удалено. Не забудьте сохранить вопрос.', 'check');
+        if (loadedQuestionIndex !== null && originalQuestions[loadedQuestionIndex]) {
+            removeImageRequested = true;
+            editImageInput.value = '';
+            editImagePreview.style.display = 'none';
+            editImagePreview.src = '';
+            markEditorDirty();
         }
     });
 
     // Сохранение изменений (текст, варианты, правильные ответы, новая картинка)
-    saveQuestionBtn.addEventListener('click', () => {
+    function readImageAsDataUrl(file) {
+        return new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.onload = () => typeof reader.result === 'string' ? resolve(reader.result) : reject(new Error('Не удалось прочитать изображение.'));
+            reader.onerror = () => reject(reader.error || new Error('Не удалось прочитать изображение.'));
+            reader.readAsDataURL(file);
+        });
+    }
+
+    saveQuestionBtn.addEventListener('click', async () => {
         const idx = parseInt(questionSelect.value);
         if (isNaN(idx) || !originalQuestions[idx]) { setEditorStatus('Ошибка: вопрос не выбран', 'alert'); return; }
         const newText = editQuestionText.value.trim();
-        const choicesRaw = editChoices.value.split('\n').filter(c => c.trim().length > 0);
+        const choicesRaw = editChoices.value.split('\n').map(c => c.trim()).filter(Boolean);
         const correctRaw = editCorrect.value.split(',').map(s => s.trim()).filter(s => s.length);
         if (!newText) { setEditorStatus('Текст вопроса не может быть пустым', 'alert'); return; }
         if (choicesRaw.length < 2) { setEditorStatus('Нужно минимум 2 варианта ответа', 'alert'); return; }
+        if (correctRaw.length === 0) { setEditorStatus('Укажите хотя бы один правильный ответ', 'alert'); return; }
         const missing = correctRaw.filter(c => !choicesRaw.includes(c));
         if (missing.length) { setEditorStatus(`Правильные ответы отсутствуют в вариантах: ${missing.join(', ')}`, 'alert'); return; }
-        
-        // Обновляем поля
-        originalQuestions[idx].question = newText;
-        originalQuestions[idx].choices = choicesRaw;
-        originalQuestions[idx].correctAnswers = correctRaw;
-        
-        // Обработка новой картинки (если выбрана)
+
         const file = editImageInput.files[0];
+        let image = originalQuestions[idx].image || null;
         if (file && file.type.startsWith('image/')) {
-            const reader = new FileReader();
-            reader.onload = (ev) => {
-                originalQuestions[idx].image = ev.target.result;
-                afterSaveUpdate();
-                setEditorStatus('Вопрос обновлён, картинка заменена.', 'check');
-                loadQuestionToForm(idx); // обновить превью
-            };
-            reader.readAsDataURL(file);
-        } else {
-            // картинка не менялась (оставляем существующую, если не удалили ранее)
-            afterSaveUpdate();
-            setEditorStatus('Вопрос обновлён (изображение не изменено).', 'check');
-            loadQuestionToForm(idx);
+            isSavingQuestion = true;
+            updateNavigationState();
+            try {
+                image = await readImageAsDataUrl(file);
+            } catch (error) {
+                console.error('Не удалось прочитать изображение', error);
+                setEditorStatus(`Не удалось прочитать изображение: ${error.message}`, 'alert');
+                return;
+            } finally {
+                isSavingQuestion = false;
+                updateNavigationState();
+            }
+        } else if (file) {
+            setEditorStatus('Выберите файл изображения.', 'alert');
+            return;
         }
+        if (removeImageRequested && !file) image = null;
+
+        originalQuestions[idx] = {
+            ...originalQuestions[idx],
+            question: newText,
+            choices: choicesRaw,
+            correctAnswers: correctRaw,
+            image
+        };
+        editorHasUnsavedChanges = false;
+        removeImageRequested = false;
+        afterSaveUpdate(idx);
+        setEditorStatus('Изменения применены к попытке. Скачайте JSON, чтобы сохранить их в файл.', 'check');
+        loadQuestionToForm(idx);
     });
 
-    function afterSaveUpdate() {
+    function afterSaveUpdate(selectedIndex) {
         // Синхронизируем текущий рабочий массив в зависимости от режима
         if (rangeModeBtn.classList.contains('active')) {
             // ничего, пользователь сам применит диапазон заново
@@ -737,11 +951,15 @@
         }
         saveAppState();
         // обновить выпадающий список в редакторе
-        populateQuestionSelect();
+        populateQuestionSelect(selectedIndex);
     }
 
     // Скачать JSON с актуальными данными (включая base64 картинки)
     downloadUpdatedJsonBtn.addEventListener('click', () => {
+        if (editorHasUnsavedChanges) {
+            setEditorStatus('Сначала сохраните или отмените изменения в редакторе.', 'alert');
+            return;
+        }
         const dataStr = JSON.stringify(originalQuestions, null, 2);
         const blob = new Blob([dataStr], {type: 'application/json'});
         const url = URL.createObjectURL(blob);
@@ -763,6 +981,7 @@
             toggleEditorBtn.textContent = 'Закрыть редактор';
             populateQuestionSelect(); // обновить список при открытии
         } else {
+            if (!confirmDiscardEditorChanges()) return;
             editorPanel.style.display = 'none';
             toggleEditorBtn.textContent = 'Редактор вопросов';
         }
@@ -770,6 +989,7 @@
 
     /********************** ОСНОВНЫЕ КНОПКИ next/skip **********************/
     nextBtn.addEventListener('click', () => {
+        if (!isTestLoaded || isLoadingTest) return;
         if (!answered) {
             const selected = Array.from(document.querySelectorAll('input[name="answer"]:checked')).map(i=>i.value);
             const corrects = questions[currentQuestionIndex].correctAnswers;
@@ -788,8 +1008,19 @@
             if (incorrectQuestions.length > 0) { currentQuestionIndex = 0; questions = incorrectQuestions; incorrectQuestions = []; isReviewMode = true; showQuestion(); answered = false; }
             else { endTime = new Date(); const timeTaken = (endTime-startTime)/1000; lastTimeTaken = timeTaken; lastIncorrectCount = incorrectAnswerCount; testFinished = true; saveTestResult(timeTaken, incorrectAnswerCount, currentPoints); showResult(timeTaken, incorrectAnswerCount, currentPoints); }
         }
+        saveAppState();
     });
-    finishAttemptBtn.addEventListener('click', () => { endTime = new Date(); const timeTaken = (endTime-startTime)/1000; saveTestResult(timeTaken, incorrectAnswerCount, currentPoints); showResult(timeTaken, incorrectAnswerCount, currentPoints); });
+    finishAttemptBtn.addEventListener('click', () => {
+        if (!isTestLoaded || isLoadingTest) return;
+        endTime = new Date();
+        const timeTaken = (endTime-startTime)/1000;
+        lastTimeTaken = timeTaken;
+        lastIncorrectCount = incorrectAnswerCount;
+        testFinished = true;
+        saveTestResult(timeTaken, incorrectAnswerCount, currentPoints);
+        saveAppState();
+        showResult(timeTaken, incorrectAnswerCount, currentPoints);
+    });
     function getTestResults() {
         const saved = localStorage.getItem(RESULTS_STORAGE_KEY);
         if (!saved) return [];
@@ -812,7 +1043,7 @@
         const results = getTestResults();
         results.push({
             date: new Date().toISOString(),
-            testName: fileDropbtn.textContent.replace(/\s*▼$/, '') || 'Тест без названия',
+            testName: currentTestName || fileDropbtn.textContent.replace(/\s*▼$/, '') || 'Тест без названия',
             mode: getActiveModeName(),
             timeTaken,
             incorrectCount: inc,
@@ -875,6 +1106,7 @@
     function showResult(timeTaken, inc) {
         questionContainer.style.display = 'none';
         nextBtn.style.display = 'none';
+        finishAttemptBtn.style.display = 'none';
         resultContainer.style.display = 'block';
         resultContainer.innerHTML = `<h2>${iconSvg('chart')} Статистика</h2><p>${iconSvg('clock')} Время: ${timeTaken.toFixed(1)} сек</p><p>${iconSvg('alert')} Ошибок: ${inc}</p><p>${iconSvg('file')} Всего: ${totalQuestionsCount}</p><p>${iconSvg('check')} Процент: ${(((totalQuestionsCount-inc)/totalQuestionsCount)*100).toFixed(2)}%</p><section class="history-chart" aria-labelledby="history-chart-title"><h3 id="history-chart-title">История ошибок — последние 7 прохождений</h3><svg id="resultsChart" viewBox="0 0 720 205" role="img" aria-label="График количества ошибок по прохождениям"></svg><p id="resultsChartNote"></p><div id="resultsHistory" class="history-table-wrap"></div></section><button id="restart-result-btn" class="dropbtn">${iconSvg('restart')} Пройти заново</button>`;
         renderResultsChart();
@@ -891,14 +1123,64 @@
         [normalModeBtn, testModeBtn, quickReviewModeBtn, rangeModeBtn].forEach(btn => btn.classList.remove('active'));
         active.classList.add('active');
     }
-    normalModeBtn.addEventListener('click', () => { setActiveMode(normalModeBtn); rangeSelectionDiv.style.display = "none"; searchField.style.display = "none"; searchInput.style.display = "none"; searchInput.value=""; restartTest(); modeDropbtn.textContent = 'Обычный режим ▼'; });
-    testModeBtn.addEventListener('click', () => { setActiveMode(testModeBtn); rangeSelectionDiv.style.display = "none"; searchField.style.display = "none"; searchInput.style.display = "none"; restartTest(); modeDropbtn.textContent = 'Тест-кабинет ▼'; });
-    quickReviewModeBtn.addEventListener('click', () => { setActiveMode(quickReviewModeBtn); rangeSelectionDiv.style.display = "none"; searchField.style.display = "block"; searchInput.style.display = "block"; restartTest(); modeDropbtn.textContent = 'Быстрое повторение ▼'; });
-    rangeModeBtn.addEventListener('click', () => { setActiveMode(rangeModeBtn); rangeSelectionDiv.style.display = "flex"; searchField.style.display = "none"; searchInput.style.display = "none"; randomizeRangeBtn.style.display = "none"; nextBtn.style.display = "none"; questionContainer.innerHTML = '<p>Выберите диапазон.</p>'; modeDropbtn.textContent = 'Диапазон ▼'; });
+    function updateModeInterface(mode, restoring = false) {
+        currentMode = mode;
+        const modeButton = {
+            normal: normalModeBtn,
+            test: testModeBtn,
+            quickReview: quickReviewModeBtn,
+            range: rangeModeBtn
+        }[mode];
+        setActiveMode(modeButton || normalModeBtn);
+        const labels = {
+            normal: 'Обычный режим',
+            test: 'Тест-кабинет',
+            quickReview: 'Быстрое повторение',
+            range: 'Диапазон'
+        };
+        modeDropbtn.textContent = `${labels[mode] || labels.normal} ▼`;
+        const isQuickReview = mode === 'quickReview';
+        const isRange = mode === 'range';
+        rangeSelectionDiv.style.display = isRange ? 'flex' : 'none';
+        searchField.style.display = isQuickReview ? 'block' : 'none';
+        searchInput.style.display = isQuickReview ? 'block' : 'none';
+        if (!isQuickReview) searchInput.value = '';
+        randomizeRangeBtn.style.display = 'none';
+        if (isQuickReview) {
+            nextBtn.style.display = 'none';
+            finishAttemptBtn.style.display = 'none';
+        } else if (isRange) {
+            const rangeStarted = restoring && Boolean(startTime) && questions.length > 0;
+            nextBtn.style.display = rangeStarted ? 'block' : 'none';
+            randomizeRangeBtn.style.display = rangeStarted ? 'inline-block' : 'none';
+            if (!restoring) questionContainer.innerHTML = '<p>Выберите диапазон.</p>';
+        } else {
+            nextBtn.style.display = 'block';
+        }
+    }
+
+    function activateMode(mode) {
+        if (isLoadingTest || isSavingQuestion || !confirmDiscardEditorChanges()) return;
+        updateModeInterface(mode);
+        restartTest();
+        saveAppState();
+    }
+
+    normalModeBtn.addEventListener('click', () => activateMode('normal'));
+    testModeBtn.addEventListener('click', () => activateMode('test'));
+    quickReviewModeBtn.addEventListener('click', () => activateMode('quickReview'));
+    rangeModeBtn.addEventListener('click', () => activateMode('range'));
     
     function startRangeTest() {
+        if (!isTestLoaded || isLoadingTest) {
+            setFileStatus('Сначала выберите или загрузите тест.', true);
+            return;
+        }
         const start = parseInt(rangeStartInput.value), end = parseInt(rangeEndInput.value);
-        if (isNaN(start) || isNaN(end) || start<1 || end>originalQuestions.length || end<start) { alert(`Некорректно. Допустимо 1..${originalQuestions.length}`); return; }
+        if (isNaN(start) || isNaN(end) || start<1 || end>originalQuestions.length || end<start) {
+            setFileStatus(`Укажите диапазон от 1 до ${originalQuestions.length}.`, true);
+            return;
+        }
         questions = originalQuestions.slice(start-1, end);
         totalQuestionsCount = questions.length;
         currentQuestionIndex = 0;
@@ -916,13 +1198,126 @@
         nextBtn.style.display = "block";
         rangePreviewDiv.innerHTML = '';
         showQuestion();
+        updateNavigationState();
+        saveAppState();
     }
     applyRangeBtn.addEventListener('click', startRangeTest);
-    randomizeRangeBtn.addEventListener('click', () => { if(questions.length) { questions = questions.sort(()=>Math.random()-0.5); currentQuestionIndex=0; showQuestion(); } });
+    randomizeRangeBtn.addEventListener('click', () => {
+        if (questions.length) {
+            questions = questions.sort(() => Math.random() - 0.5);
+            currentQuestionIndex = 0;
+            answered = false;
+            showQuestion();
+            saveAppState();
+        }
+    });
 
     /********************** СОХРАНЕНИЕ/ЗАГРУЗКА СОСТОЯНИЯ **********************/
-    function saveAppState() { const state = { version: STATE_VERSION, timestamp: Date.now(), questions, originalQuestions, currentQuestionIndex, startTime: startTime ? startTime.toISOString() : null, answered, incorrectQuestions, incorrectAnswerCount, isReviewMode, totalQuestionsCount, testFinished, lastTimeTaken, lastIncorrectCount, currentPoints }; localStorage.setItem('testAppState', JSON.stringify(state)); }
-    function loadAppState() { const saved = localStorage.getItem('testAppState'); if (saved) { try { const s = JSON.parse(saved); if (s.version===STATE_VERSION && (Date.now()-s.timestamp)<SAVE_EXPIRY) { questions = s.questions; originalQuestions = s.originalQuestions; currentQuestionIndex = s.currentQuestionIndex; startTime = s.startTime ? new Date(s.startTime) : null; answered = s.answered; incorrectQuestions = s.incorrectQuestions; incorrectAnswerCount = s.incorrectAnswerCount; isReviewMode = s.isReviewMode; totalQuestionsCount = s.totalQuestionsCount; testFinished = s.testFinished; lastTimeTaken = s.lastTimeTaken; lastIncorrectCount = s.lastIncorrectCount; currentPoints = s.currentPoints; if (testFinished) showResult(lastTimeTaken, lastIncorrectCount); else if (quickReviewModeBtn.classList.contains('active')) showQuickReviewMode(); else showQuestion(); populateQuestionSelect(); } else restartTest(); } catch(e) { restartTest(); } } else restartTest(); }
+    function saveAppState() {
+        if (!isTestLoaded) return true;
+        const state = {
+            version: STATE_VERSION,
+            timestamp: Date.now(),
+            currentTestName,
+            currentMode,
+            quickReviewOffset,
+            rangeStart: rangeStartInput.value,
+            rangeEnd: rangeEndInput.value,
+            questions,
+            originalQuestions,
+            currentQuestionIndex,
+            startTime: startTime ? startTime.toISOString() : null,
+            answered,
+            incorrectQuestions,
+            incorrectAnswerCount,
+            isReviewMode,
+            totalQuestionsCount,
+            testFinished,
+            lastTimeTaken,
+            lastIncorrectCount,
+            currentPoints
+        };
+        try {
+            localStorage.setItem('testAppState', JSON.stringify(state));
+            return true;
+        } catch (error) {
+            console.error('Не удалось сохранить состояние теста', error);
+            setFileStatus('Не удалось сохранить прогресс в этом браузере. Скачивание или закрытие страницы может привести к потере попытки.', true);
+            return false;
+        }
+    }
+
+    function loadAppState() {
+        try {
+            const saved = localStorage.getItem('testAppState');
+            if (!saved) {
+                restartTest();
+                setFileStatus('Выберите тест, чтобы начать.');
+                return;
+            }
+            const state = JSON.parse(saved);
+            const savedAt = Number(state.timestamp);
+            if (state.version !== STATE_VERSION || !Number.isFinite(savedAt) ||
+                Date.now() - savedAt >= SAVE_EXPIRY || !Array.isArray(state.questions) ||
+                !Array.isArray(state.originalQuestions)) {
+                localStorage.removeItem('testAppState');
+                restartTest();
+                setFileStatus('Сохранённая попытка устарела. Выберите тест, чтобы начать.');
+                return;
+            }
+            validateQuestionSet(state.originalQuestions);
+            validateQuestionSet(state.questions);
+            questions = state.questions;
+            originalQuestions = state.originalQuestions;
+            currentQuestionIndex = Math.min(Math.max(0, Number(state.currentQuestionIndex) || 0), questions.length - 1);
+            startTime = state.startTime ? new Date(state.startTime) : null;
+            answered = Boolean(state.answered);
+            incorrectQuestions = Array.isArray(state.incorrectQuestions) ? state.incorrectQuestions : [];
+            incorrectAnswerCount = Number(state.incorrectAnswerCount) || 0;
+            isReviewMode = Boolean(state.isReviewMode);
+            totalQuestionsCount = Number(state.totalQuestionsCount) || questions.length;
+            testFinished = Boolean(state.testFinished);
+            lastTimeTaken = Number(state.lastTimeTaken) || 0;
+            lastIncorrectCount = Number(state.lastIncorrectCount) || 0;
+            currentPoints = Number(state.currentPoints) || 0;
+            currentTestName = typeof state.currentTestName === 'string' && state.currentTestName
+                ? state.currentTestName
+                : 'Продолженная попытка';
+            quickReviewOffset = Math.max(0, Number(state.quickReviewOffset) || 0);
+            rangeStartInput.value = state.rangeStart || '';
+            rangeEndInput.value = state.rangeEnd || '';
+            currentMode = ['normal', 'test', 'quickReview', 'range'].includes(state.currentMode)
+                ? state.currentMode
+                : 'normal';
+            isTestLoaded = true;
+            updateModeInterface(currentMode, true);
+            updateFileDropdownText(currentTestName);
+            updateNavigationState();
+            if (testFinished) showResult(lastTimeTaken, lastIncorrectCount, currentPoints);
+            else if (currentMode === 'quickReview') showQuickReviewMode();
+            else if (currentMode === 'range' && !startTime) questionContainer.innerHTML = '<p>Выберите диапазон.</p>';
+            else showQuestion();
+            populateQuestionSelect();
+            setFileStatus(testFinished
+                ? `Восстановлен результат теста «${currentTestName}».`
+                : `Продолжена попытка: «${currentTestName}».`);
+        } catch (error) {
+            console.error('Не удалось восстановить сохранённую попытку', error);
+            try { localStorage.removeItem('testAppState'); } catch (storageError) {
+                console.error('Не удалось удалить повреждённое состояние', storageError);
+            }
+            questions = [];
+            originalQuestions = [];
+            currentQuestionIndex = 0;
+            isTestLoaded = false;
+            currentTestName = '';
+            currentMode = 'normal';
+            updateModeInterface(currentMode, true);
+            updateNavigationState();
+            restartTest();
+            setFileStatus('Не удалось восстановить сохранённую попытку. Выберите тест, чтобы начать заново.', true);
+        }
+    }
 
     /********************** ЗАГРУЗКА ВЕТОК GITHUB **********************/
 
@@ -941,11 +1336,8 @@
         const ae = document.activeElement;
         if (!ae) return false;
         const tag = ae.tagName;
-        // Разрешаем обработку клавиш, если фокус на варианте ответа внутри #question-container
-        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
-            if (ae.name === 'answer' || (ae.closest && ae.closest('#question-container'))) return false;
-            return true;
-        }
+        if (ae.closest && ae.closest('#question-container')) return false;
+        if (['INPUT', 'TEXTAREA', 'SELECT', 'BUTTON', 'A'].includes(tag)) return true;
         if (ae.isContentEditable) return true;
         return false;
     }
@@ -1051,7 +1443,13 @@
     });
 
     document.addEventListener('DOMContentLoaded', () => { loadTheme(); loadFilesFromGitHub(); loadAppState(); });
-    window.addEventListener('beforeunload', saveAppState);
+    window.addEventListener('beforeunload', event => {
+        saveAppState();
+        if (editorHasUnsavedChanges) {
+            event.preventDefault();
+            event.returnValue = '';
+        }
+    });
 </script>
 </body>
 </html>

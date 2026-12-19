@@ -1,18 +1,22 @@
 [
     {
         "name": "Экзамен №1. Комова/МДК06.03",
+        "filename": "Комова.json",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Комова.json"
     },
     {
         "name": "Экзамен №2. Пятовская/МДК06.01",
+        "filename": "Пятовская.json",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Пятовская.json"
     },
     {
         "name": "Экзамен №3. Комов/МДК06.02",
+        "filename": "Комов.json",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Комов.json"
     },
     {
         "name": "Экзамен №4. Таррариева/Менеджмент",
+        "filename": "Менеджмент.json",
         "raw_url": "https://raw.githubusercontent.com/stpcrng/TestLab.github.io/main/tests/Менеджмент.json"
     }
 ]

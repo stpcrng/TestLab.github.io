@@ -438,8 +438,8 @@
                     const link = document.createElement('a');
                     link.href = '#';
                     link.textContent = file.name;
-                    // name in the index omits the .json extension
-                    const fileUrl = `tests/${encodeURIComponent(file.name)}.json`;
+                    const filename = file.filename || `${file.name}.json`;
+                    const fileUrl = `tests/${encodeURIComponent(filename)}`;
                     link.addEventListener('click', (e) => { e.preventDefault(); loadQuestionsFromGitHub(fileUrl); updateFileDropdownText(file.name); });
                     fileDropdownContent.appendChild(link);
                 });
